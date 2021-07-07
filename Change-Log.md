@@ -1,3 +1,7 @@
+# [Grossmann](https://en.wikipedia.org/wiki/Marcel_Grossmann)
+
+For more details see all [26](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2021-06-05T18:00:00..2021-07-07T16:59:59+sort%3Acreated-asc) pull requests between Gröbner and Green.
+
 # [Gröbner](https://en.wikipedia.org/wiki/Wolfgang_Gr%C3%B6bner)
 
 ## User-facing features
