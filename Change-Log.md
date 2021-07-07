@@ -1,5 +1,12 @@
 # [Grossmann](https://en.wikipedia.org/wiki/Marcel_Grossmann)
 
+## User-facing features
+
+* Polynomial evaluation now uses [fused multiply-add instructions](https://en.wikipedia.org/wiki/Multiply%E2%80%93accumulate_operation#Fused_multiply%E2%80%93add) on processors that support it (Haswell and later).  This speeds up some computations related to the trajectories of celestials by a factor of 1.5× to 2×.
+
+## Bug fixes
+
+
 For more details see all [26](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2021-06-05T18:00:00..2021-07-07T16:59:59+sort%3Acreated-asc) pull requests between Gröbner and Green.
 
 # [Gröbner](https://en.wikipedia.org/wiki/Wolfgang_Gr%C3%B6bner)
