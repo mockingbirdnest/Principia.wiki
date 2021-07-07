@@ -6,7 +6,9 @@
 
 ## Bug fixes
 
-* The game used to stutter when a vessel changed state from landed to in-flight or vice-versa; this has been fixed by making the fitting of Hermite polynomials interruptible ([#3033](https://github.com/mockingbirdnest/Principia/pull/3033).)
+* The game used to stutter when a vessel changed state from landed to in-flight or vice-versa; this has been fixed by making the fitting of Hermite polynomials interruptible ([#3033](https://github.com/mockingbirdnest/Principia/pull/3033)).
+
+* The progress bar of the orbit analyser used to be stuck at 0% until the end of the analysis, at which point it would flash to 100%; this has been fixed by using floating-point arithmetic instead of integer arithmetic for setting the progress bar (duh!) ([#3041](https://github.com/mockingbirdnest/Principia/pull/3041)).
 
 For more details see all [26](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2021-06-05T18:00:00..2021-07-07T16:59:59+sort%3Acreated-asc) pull requests between Gröbner and Green.
 
