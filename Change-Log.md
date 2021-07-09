@@ -1,7 +1,5 @@
 # [Grossmann](https://en.wikipedia.org/wiki/Marcel_Grossmann)
 
-*This is a draft of the change log; Grossmann is not available yet.*
-
 ## User-facing features
 
 * On Windows, polynomial evaluation now uses [fused multiply-add instructions](https://en.wikipedia.org/wiki/Multiply%E2%80%93accumulate_operation#Fused_multiply%E2%80%93add) on processors that support it (Haswell and later).  This speeds up some computations related to the trajectories of celestials by a factor of 1.5× to 2×.  This change will be ported to *nix in a later version, see [#3019](https://github.com/mockingbirdnest/Principia/issues/3019).
