@@ -24,8 +24,15 @@ As you can see in the above animation, we've actually just missed our launch win
 ![Launch Window](https://ryancaskey.com/public/eveMission/launch_window.png)
 
 
-# Step 3 - Parking Orbit Inclination
-Since Eve and Kerbin have different orbital inclinations, it helps to incline our 
+# Step 3 - Launch! (and parking orbit inclination)
+It's time to launch! However, to be as efficient as possible, it's best to incine our orbit a bit, since we're probably not perfectly aligned with Eve's orbital inclination. I'm planning on packing a bit of an extra punch to get to Eve, and so I'll get there a bit sooner, and thus, earlier, in Eve's orbit. Because of this, if I adjust my ejection angle relative to Kerbin's orbital plane, I can make up for some of the offset between the two planets' inclinations.
+
+Looking at the below animation, we can see that where we plan to intersect Eve (the point on Eve's orbit slightly earlier than directly opposite of Kerbin relative to the sun) is below Kerbin's orbital plane. 
+
+![Orbital Planes](https://ryancaskey.com/public/eveMission/orbital_planes_slower.gif)
+
+Therefore, I'll want to have my parking orbit inclined so that when I'm on the sunny side of Kerbin, I'm traveling slightly south. That means I can launch slightly south at solar noon, or slightly north at solar midnight. 
+
 
 # Step 4 - Transfer Burn
 
