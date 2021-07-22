@@ -9,9 +9,12 @@ We don't need a ton of deltaV for this mission - just enough extra to get to a L
 
 ![Eve Rocket](https://ryancaskey.com/public/eveMission/eve_rocket_small.png)
 Note: this is actually probably a bit overkill - you could ditch two, if not all, of those side boosters.
-
-## A note about science experiments
+<details>
+  <summary>
+    A note about science experiments
+  </summary>
 Kerbalism lets us queue up science experiments while still building our vessel, which is nice, as they'll collect science whenever they're able to, and by default won't run if you've already collected all the science in that area. This is normally fine for things that can be transmitted (temperature scan, telemetry report, etc), but not always desirable for things that have a limited sample supply (like the science container and mystery goo), as you may use them up before you're in the richer science areas. We're going to have to queue up those experiments while we're still in interplanetary space, so unless you've collected those before, you may use up your sample capacity for those before you actually reach Eve. That's partially why it's good to send multiple missions out, because we're not going to collect everything with just a simple flyby (especially since as you'll see, we might not even reach Eve space low)
+</details>
 
 # Step 2 - Launch Window
 Just like normal KSP, we'll need to launch at a good launch window. Since we're going for an inner planet, we'll need to launch around the time that Eve's orbital vector is pointed pretty much at Kerbin. (If we were going to an outer planet - say Duna - we'd want _our_ orbital vector pointing at the planet.) You can also take a look at [this](https://ksp.olex.biz/) site for planning your launch.
