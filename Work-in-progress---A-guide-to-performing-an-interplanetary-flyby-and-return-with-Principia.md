@@ -48,13 +48,20 @@ Are you in orbit? Great, this is the fun part. Right now, we're basically trying
 ### Create prograde maneuver
 The first step is to create a prograde maneuver using Principia's flight planner in Kerbin's non-rotating reference frame. I do this for about 1200m/s, and plan it out for about 200 days:
 
-![Orbital Planes](https://ryancaskey.com/public/eveMission/TEI.gif)
+![Trans-Eve Injection](https://ryancaskey.com/public/eveMission/TEI.gif)
 
 ### Time for Eve intercept
-Next, we're going to focus on Eve and change our viewing reference frame (not our maneuver reference frame) to Eve centered, and adjust the time of our maneuver until we get a close approach.
+Next, we're going to focus on Eve and change our plotting reference frame (not our maneuver reference frame) to Eve centered.
+![Focus on Eve](https://ryancaskey.com/public/eveMission/eve_focus.gif)
+
+Once we're looking at Eve, we can adjust the time of our maneuver until we get a close approach.
+![Rough Intercept](https://ryancaskey.com/public/eveMission/rough_intercept.gif)
+
 
 ### Adjust Binormal
 Then, we're going to adjust the Binormal value of our maneuver until we get closer to an Eve impact. At this point, we can tweak with all the values until we're happy. We're going to be making some more adjustments later, but this is good practice right here to try to get things as close as possible.
+![Eve Intercept](https://ryancaskey.com/public/eveMission/eve_intercept.gif)
+
 
 ### Execute our TEI (Trans-Eve Injection)
 At this point, all that's left is to execute your maneuver. Hopefully it's still in the future, otherwise you'll need to adjust it's time forward again. MechJeb now has the ability to execute Principia maneuvers, so if you have that installed, feel free to use it.
