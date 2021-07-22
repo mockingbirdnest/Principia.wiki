@@ -7,6 +7,7 @@ Prerequisites:
 # Step 1 - The Vessel
 We don't need a ton of deltaV for this mission - just enough extra to get to a LKO parking orbit and then to do our interplanetary transfer burn, with a bit of margin left over for tweaking. Be sure to pack along plenty of science experiments, as well as a return pod with a heat shield. Something like this should do just fine. Take note that I've maxed out the HD space, we're going to be collecting a lot of data while we have no connection, and we won't be able to upload it until we're closer to Kerbin.
 ![Eve Rocket](https://ryancaskey.com/public/eveMission/eve_rocket_small.png)
+Note: this is actually probably a bit overkill - you could ditch two of those side boosters.
 
 
 # Step 2 - Launch Window
@@ -31,7 +32,14 @@ Looking at the below animation, we can see that where we plan to intersect Eve (
 
 ![Orbital Planes](https://ryancaskey.com/public/eveMission/orbital_planes_slower.gif)
 
-Therefore, I'll want to have my parking orbit inclined so that when I'm on the sunny side of Kerbin, I'm traveling slightly south. That means I can launch slightly south at solar noon, or slightly north at solar midnight. 
+Therefore, I'll want to have my parking orbit inclined so that when I'm on the sunny side of Kerbin, I'm traveling slightly south. That means I can launch slightly south at solar noon, or slightly north at solar midnight. For this, I'm going to do about 15°
+
+<details>
+  <summary>
+  Some finer details about this:
+  </summary>
+This is very oversimplified. To be as optimal as possible, we need to account for the fact that we're not actually doing our TEI (trans-Eve injection) burn when we're at solar noon, but actually much before this. Therefore, we should actually be launching either mid-morning or late evening to get the most out of our inclination (the timing adjusts our longitude of ascending node (LAN)). Technically, we could launch at a 0° inclination, and make up for the plane change by burning Binormal. This actually isn't a bad approach to get a feel for what kind of inclination you'd want to launch into, and what LAN you'd like to be at by preparing your TEI burn from a 0° parking orbit. Then you could revert and launch accordingly. More on that when we discuss the transfer burn.
+</details>
 
 
 # Step 4 - Transfer Burn
