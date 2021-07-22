@@ -90,7 +90,7 @@ We'll do this by creating another maneuver node a few hours (or days) out, and p
 Since you'll execute this in interplanetary space, you'll probably want to use your Sun centered reference frame when first setting up the maneuver node. Since passing on the far side of Eve would pull our orbit in (great if we're trying to get to Moho), we probably want to pass on the near side so it swings our orbit out back out and lines us up for another Kerbin intercept. Therefore, let's try to get our planed maneuver so it passes pretty much equitorality on the sunny side of Eve. When planning this, it will seem like we're doing it backwards (by passing on the dark side of Eve), but we need to remember that Eve will near the opposite side of its orbit when we actually pass.
 
 ### Focus on Kerbin
-Now that we have a maneuver that does generally what we want it to do, let's focus on Kerbin again, and do some more tweaking so we get a close intercept.
+Now that we have a maneuver that does generally what we want it to do, let's focus on Kerbin again, and do some more tweaking so we get a close intercept. Again, we don't have to be perfect here, but the closer we can get, the better. Don't forget, we can adjust our pass of Eve to pass more to the north or south (by adjusting binormally) to help do any plane changes we might need to get a close intercept.
 
 ## Execute
 Get ready to timewarp to the next node. Now is a good to make sure your high-gain antenna is extended, otherwise you're going to have a hard time executing the next node.
@@ -100,9 +100,11 @@ This is where we need really good maneuver node execution skills. RCS will come 
 At this point, we'll also want to queue up any other science experiments.
 
 # Step 6 - Flyby
-At this point, we're hands off. We probably won't have a connection to Kerbin, but as long as we set up our science instruments properly, they'll be collecting science even when we don't have a connection.
+At this point, we're hands off. We probably won't have a connection to Kerbin, but as long as we set up our science instruments properly, they'll be collecting science even when we don't have a connection. Enjoy the view, and soon you'll be on the trajectory that's heading back to Kerbin. Be ready to exit timewarp once you've established a connection.
 
 # Step 7 - Return
+Once you've gotten a connection to Kerbin again, it's time to make your final node. Your goal here is to modify your trajectory so it skimms the atmosphere. Perhaps you could pass a moon or asteroid on your way in! Now is also a good time to move any completed science to your storage container.
 
 # Step 8 - Profit 
+Feel free to burn the rest of your fuel before reentry to limit thermal heating, then queue up your parachute and decouple.  (Hopefully you've moved your science by now). sUe your heat shield to 
 
