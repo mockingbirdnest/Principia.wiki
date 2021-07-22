@@ -4,9 +4,10 @@ Before using the mod we recommend that you read the [concepts](https://github.co
 
 Even orbits that are nearly Keplerian are subject to perturbations, which makes them harder to describe than in stock. Principia provides a powerful [orbit analysis tool](https://github.com/mockingbirdnest/Principia/wiki/Orbit-analysis) to help you reach your desired orbit; as it requires a good understanding of the underlying concepts, it has extensive documentation.
 
-You might also want to go through our
-[tutorial](https://github.com/mockingbirdnest/Principia/wiki/A-guide-to-going-to-the-Mun-with-Principia) which shows how 
-to go to the Mun with Principia in an energy-efficient manner.
+To get started, you should take a look at [@rsparkyc](https://github.com/rsparkyc)'s nice [tutorial](https://github.com/mockingbirdnest/Principia/wiki/A-guide-to-performing-an-interplanetary-flyby-and-return-with-Principia) for doing in interplanetary flyby of Eve and returning to Kerbin.  
+
+We also have a [tutorial](https://github.com/mockingbirdnest/Principia/wiki/A-guide-to-going-to-the-Mun-with-Principia) showing how 
+to go to the Mun in an energy-efficient manner.  It uses a rather ancient version of Principia and doesn't have all the bells and whistles of recent versions, but it illustrates how to optimize the Δv.
 
 The [FAQ](https://github.com/mockingbirdnest/Principia/wiki/Installing,-reporting-bugs,-and-frequently-asked-questions) explain how to install, how to report bugs and documents the known issues and limitations.
 
