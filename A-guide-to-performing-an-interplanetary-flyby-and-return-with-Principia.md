@@ -5,7 +5,7 @@ Prerequisites:
 * [Kerbalism](https://github.com/Kerbalism/Kerbalism) (we'll use this to collect science, even when out of comms range)
 
 # Step 1 - The Vessel
-We don't need a ton of deltaV for this mission - just enough extra to get to a LKO parking orbit and then to do our interplanetary transfer burn, with a bit of margin left over for tweaking. Be sure to pack along plenty of science experiments, as well as a return pod with a heat shield. Something like this should do just fine. Take note that I've maxed out the HD space, we're going to be collecting a lot of data while we have no connection, and we won't be able to upload it until we're closer to Kerbin.
+We don't need a ton of deltaV for this mission - just enough extra to get to a LKO parking orbit and then to do our interplanetary transfer burn, with a bit of margin left over for tweaking. (You could even pack some RCS thrusters to do some fine tuning if you'd like.) Be sure to pack along plenty of science experiments, as well as a return pod with a heat shield. Something like this should do just fine. Take note that I've maxed out the HD space, we're going to be collecting a lot of data while we have no connection, and we won't be able to upload it until we're closer to Kerbin.
 ![Eve Rocket](https://ryancaskey.com/public/eveMission/eve_rocket_small.png)
 Note: this is actually probably a bit overkill - you could ditch two of those side boosters.
 
@@ -42,9 +42,25 @@ This is very oversimplified. To be as optimal as possible, we need to account fo
 </details>
 
 
-# Step 4 - Transfer Burn
+# Step 4 - Planning and Executing the Transfer Burn
+Are you in orbit? Great, this is the fun part. Right now, we're basically trying to plot a maneuver that crashes into Eve. We'll worry about tweaking it to get back to kerbin in a bit. To do this, we'll go through a few steps.
+
+### Create prograde maneuver
+The first step is to create a prograde maneuver using Principia's flight planner in Kerbin's non-rotating reference frame. I do this for about 1200m/s, and plan it out for about 200 days:
+
+![Orbital Planes](https://ryancaskey.com/public/eveMission/TEI.gif)
+
+### Time for Eve intercept
+Next, we're going to focus on Eve and change our viewing reference frame (not our maneuver reference frame) to Eve centered, and adjust the time of our maneuver until we get a close approach.
+
+### Adjust Binormal
+Then, we're going to adjust the Binormal value of our maneuver until we get closer to an Eve impact. At this point, we can tweak with all the values until we're happy. We're going to be making some more adjustments later, but this is good practice right here to try to get things as close as possible.
+
+### Execute our TEI (Trans-Eve Injection)
+At this point, all that's left is to execute your maneuver. Hopefully it's still in the future, otherwise you'll need to adjust it's time forward again. MechJeb now has the ability to execute Principia maneuvers, so if you have that installed, feel free to use it.
 
 # Step 5 - Tweak
+Now that we've executed our TEI, we can probably see if we focus in on Eve that we're way off. That's ok. This next part is going to be what gets us back to Kerbin.
 
 # Step 6 - Flyby
 
