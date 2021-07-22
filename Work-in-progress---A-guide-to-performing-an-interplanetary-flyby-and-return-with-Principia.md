@@ -6,9 +6,12 @@ Prerequisites:
 
 # Step 1 - The Vessel
 We don't need a ton of deltaV for this mission - just enough extra to get to a LKO parking orbit and then to do our interplanetary transfer burn, with a bit of margin left over for tweaking. (You could even pack some RCS thrusters to do some fine tuning if you'd like.) Be sure to pack along plenty of science experiments, as well as a return pod with a heat shield. Something like this should do just fine. Take note that I've maxed out the HD space, we're going to be collecting a lot of data while we have no connection, and we won't be able to upload it until we're closer to Kerbin.
-![Eve Rocket](https://ryancaskey.com/public/eveMission/eve_rocket_small.png)
-Note: this is actually probably a bit overkill - you could ditch two of those side boosters.
 
+![Eve Rocket](https://ryancaskey.com/public/eveMission/eve_rocket_small.png)
+Note: this is actually probably a bit overkill - you could ditch two, if not all, of those side boosters.
+
+## A note about science experiments
+Kerbalism lets us queue up science experiments while still building our vessel, which is nice, as they'll collect science whenever they're able to, and by default won't run if you've already collected all the science in that area. This is normally fine for things that can be transmitted (temperature scan, telemetry report, etc), but not always desirable for things that have a limited sample supply (like the science container and mystery goo), as you may use them up before you're in the richer science areas. We're going to have to queue up those experiments while we're still in interplanetary space, so unless you've collected those before, you may use up your sample capacity for those before you actually reach Eve. That's partially why it's good to send multiple missions out, because we're not going to collect everything with just a simple flyby (especially since as you'll see, we might not even reach Eve space low)
 
 # Step 2 - Launch Window
 Just like normal KSP, we'll need to launch at a good launch window. Since we're going for an inner planet, we'll need to launch around the time that Eve's orbital vector is pointed pretty much at Kerbin. (If we were going to an outer planet - say Duna - we'd want _our_ orbital vector pointing at the planet.) You can also take a look at [this](https://ksp.olex.biz/) site for planning your launch.
@@ -19,11 +22,12 @@ How do we arrange that you might ask. At first, zooming out on the map screen pr
 
 ## Introducing your new best friend - reference frames!
 This is where reference frames come in handy. Let's expand out our history, and then switch to our Sun centered reference frame, like this: 
+
 ![Right Reference Frame](https://ryancaskey.com/public/eveMission/reference_frame_change_smaller.gif)
 
 As you can see in the above animation, we've actually just missed our launch window. Let's warp until it looks something like this:
-![Launch Window](https://ryancaskey.com/public/eveMission/launch_window.png)
 
+![Launch Window](https://ryancaskey.com/public/eveMission/launch_window.png)
 
 # Step 3 - Launch! (and parking orbit inclination)
 It's time to launch! However, to be as efficient as possible, it's best to incine our orbit a bit, since we're probably not perfectly aligned with Eve's orbital inclination. I'm planning on packing a bit of an extra punch to get to Eve, and so I'll get there a bit sooner, and thus, earlier, in Eve's orbit. Because of this, if I adjust my ejection angle relative to Kerbin's orbital plane, I can make up for some of the offset between the two planets' inclinations.
@@ -52,14 +56,17 @@ The first step is to create a prograde maneuver using Principia's flight planner
 
 ### Time for Eve intercept
 Next, we're going to focus on Eve and change our plotting reference frame (not our maneuver reference frame) to Eve centered.
+
 ![Focus on Eve](https://ryancaskey.com/public/eveMission/eve_focus.gif)
 
 Once we're looking at Eve, we can adjust the time of our maneuver until we get a close approach.
+
 ![Rough Intercept](https://ryancaskey.com/public/eveMission/rough_intercept.gif)
 
 
 ### Adjust Binormal
 Then, we're going to adjust the Binormal value of our maneuver until we get closer to an Eve impact. At this point, we can tweak with all the values until we're happy. We're going to be making some more adjustments later, but this is good practice right here to try to get things as close as possible.
+
 ![Eve Intercept](https://ryancaskey.com/public/eveMission/eve_intercept.gif)
 
 
@@ -70,6 +77,7 @@ At this point, all that's left is to execute your maneuver. Hopefully it's still
 Now that we've executed our TEI, we can probably see if we focus in on Eve that we're way off. That's ok. This next part is going to be what gets us back to Kerbin.
 
 # Step 6 - Flyby
+At this point, we're hands off. We probably won't have a connection to Kerbin, but as long as we set up our science instruments properly, they'll be collecting science even when we don't have a connection.
 
 # Step 7 - Return
 
