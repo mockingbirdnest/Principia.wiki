@@ -50,7 +50,7 @@ This is very oversimplified. To be as optimal as possible, we need to account fo
 
 
 # Step 4 - Planning and Executing the Transfer Burn
-Are you in orbit? Great, this is the fun part. Right now, we're basically trying to plot a maneuver that crashes into Eve. We'll worry about tweaking it to get back to kerbin in a bit. To do this, we'll go through a few steps.
+Are you in orbit? Great, this is the fun part. Right now, we're basically trying to plot a maneuver that crashes into Eve. We'll worry about tweaking it to get back to Kerbin in a bit. To do this, we'll go through a few steps.
 
 ### Create prograde maneuver
 The first step is to create a prograde maneuver using Principia's flight planner in Kerbin's non-rotating reference frame. I do this for about 1200m/s, and plan it out for about 200 days:
@@ -68,19 +68,18 @@ Once we're looking at Eve, we can adjust the time of our maneuver until we get a
 
 
 ### Adjust Binormal
-Then, we're going to adjust the Binormal value of our maneuver until we get closer to an Eve impact. At this point, we can tweak with all the values until we're happy. We're going to be making some more adjustments later, but this is good practice right here to try to get things as close as possible.
+Then, we're going to adjust the binormal value of our maneuver until we get closer to an Eve impact. At this point, we can tweak with all the values until we're happy. We're going to be making some more adjustments later, but this is good practice right here to try to get things as close as possible.
 
 ![Eve Intercept](https://ryancaskey.com/public/eveMission/eve_intercept.gif)
 
-
 ### Execute our TEI (Trans-Eve Injection)
-At this point, all that's left is to execute your maneuver. Hopefully it's still in the future, otherwise you'll need to adjust it's time forward again. MechJeb now has the ability to execute Principia maneuvers, so if you have that installed, feel free to use it.
+At this point, all that's left is to execute your maneuver. Hopefully it's still in the future, otherwise you'll need to adjust its time forward again. MechJeb now has the ability to execute Principia maneuvers, so if you have that installed, feel free to use it.
 
 ![TEI Burn](https://ryancaskey.com/public/eveMission/TEI_burn.gif)
 
 # Step 5 - Tweak
 ## Plan
-Now that we've executed our TEI, we can probably see if we focus in on Eve that we're way off. That's ok. This next part is going to be what gets us back to Kerbin.
+Now that we've executed our TEI, we can probably see if we focus in on Eve, we're way off. That's ok. This next part is going to be what gets us back to Kerbin.
 
 This should be a relatively small burn. The overall goal here is to have Eve's gravity tweak our orbit enough as we fly Eve by that we are heading back towards a Kerbin intercept. If we can get a collision course (to Kerbin, not Eve), great, but as long as we're close, we can adjust later.
 
