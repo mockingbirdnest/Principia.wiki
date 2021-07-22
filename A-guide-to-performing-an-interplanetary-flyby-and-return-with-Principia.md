@@ -106,5 +106,7 @@ At this point, we're hands off. We probably won't have a connection to Kerbin, b
 Once you've gotten a connection to Kerbin again, it's time to make your final node. Your goal here is to modify your trajectory so it skimms the atmosphere. Perhaps you could pass a moon or asteroid on your way in! Now is also a good time to move any completed science to your storage container.
 
 # Step 8 - Profit 
-Feel free to burn the rest of your fuel before reentry to limit thermal heating, then queue up your parachute and decouple.  (Hopefully you've moved your science by now). sUe your heat shield to 
+Feel free to burn the rest of your fuel before reentry to limit thermal heating, then queue up your parachute and decouple. (Hopefully you've moved your science by now). At this point, you've probably already transmitted any transmittable science. Use your heat shield to protect those precious return samples on the way in, and enjoy!
+
+Congrats, you've just gone interplanetary with Principia.
 
