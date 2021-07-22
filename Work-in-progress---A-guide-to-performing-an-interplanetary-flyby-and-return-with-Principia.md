@@ -76,8 +76,17 @@ Then, we're going to adjust the Binormal value of our maneuver until we get clos
 ### Execute our TEI (Trans-Eve Injection)
 At this point, all that's left is to execute your maneuver. Hopefully it's still in the future, otherwise you'll need to adjust it's time forward again. MechJeb now has the ability to execute Principia maneuvers, so if you have that installed, feel free to use it.
 
+![TEI Burn](https://ryancaskey.com/public/eveMission/TEI_burn.gif)
+
 # Step 5 - Tweak
+### Plan
 Now that we've executed our TEI, we can probably see if we focus in on Eve that we're way off. That's ok. This next part is going to be what gets us back to Kerbin.
+
+This should be a relatively small burn. The overall goal here is to have Eve's gravity tweak our orbit enough as we fly by that we are heading  back towards a Kerbin intercept. If we can get a collision course (to Kerbin, not Eve), great, but as long as we're close, we can adjust later.
+
+We'll do this by creating another maneuver node a few hours (or days) out, and play with the sliders that we swing by Eve and head back to Kerbin. You'll be switching between looking at Even (in your Eve centered reference frame) and looking at Kerbin (in your Kerbin centered reference frame). You may need to extend your planning time so that it's long enough to plan back to a Kerbin intercept. Since you'll execute this in interplanetary space, you'll probably want to use your Sun centered reference frame when first setting up the maneuver node. Experiment with swing ingby the near and far side of Eve to get the desired outcome. In the end, it should look something like this:
+
+### Execute
 
 # Step 6 - Flyby
 At this point, we're hands off. We probably won't have a connection to Kerbin, but as long as we set up our science instruments properly, they'll be collecting science even when we don't have a connection.
