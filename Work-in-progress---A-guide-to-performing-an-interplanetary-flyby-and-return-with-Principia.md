@@ -79,14 +79,25 @@ At this point, all that's left is to execute your maneuver. Hopefully it's still
 ![TEI Burn](https://ryancaskey.com/public/eveMission/TEI_burn.gif)
 
 # Step 5 - Tweak
-### Plan
+## Plan
 Now that we've executed our TEI, we can probably see if we focus in on Eve that we're way off. That's ok. This next part is going to be what gets us back to Kerbin.
 
-This should be a relatively small burn. The overall goal here is to have Eve's gravity tweak our orbit enough as we fly by that we are heading  back towards a Kerbin intercept. If we can get a collision course (to Kerbin, not Eve), great, but as long as we're close, we can adjust later.
+This should be a relatively small burn. The overall goal here is to have Eve's gravity tweak our orbit enough as we fly Eve by that we are heading back towards a Kerbin intercept. If we can get a collision course (to Kerbin, not Eve), great, but as long as we're close, we can adjust later.
 
-We'll do this by creating another maneuver node a few hours (or days) out, and play with the sliders that we swing by Eve and head back to Kerbin. You'll be switching between looking at Even (in your Eve centered reference frame) and looking at Kerbin (in your Kerbin centered reference frame). You may need to extend your planning time so that it's long enough to plan back to a Kerbin intercept. Since you'll execute this in interplanetary space, you'll probably want to use your Sun centered reference frame when first setting up the maneuver node. Experiment with swing ingby the near and far side of Eve to get the desired outcome. In the end, it should look something like this:
+We'll do this by creating another maneuver node a few hours (or days) out, and play with the sliders that we swing by Eve and head back to Kerbin. You'll be switching between looking at Eve (in your Eve centered reference frame) and looking at Kerbin (in your Kerbin centered reference frame). You may need to extend your planning time so that it's long enough to plan back to a Kerbin intercept. 
 
-### Execute
+### Focus on Eve
+Since you'll execute this in interplanetary space, you'll probably want to use your Sun centered reference frame when first setting up the maneuver node. Since passing on the far side of Eve would pull our orbit in (great if we're trying to get to Moho), we probably want to pass on the near side so it swings our orbit out back out and lines us up for another Kerbin intercept. Therefore, let's try to get our planed maneuver so it passes pretty much equitorality on the sunny side of Eve. When planning this, it will seem like we're doing it backwards (by passing on the dark side of Eve), but we need to remember that Eve will near the opposite side of its orbit when we actually pass.
+
+### Focus on Kerbin
+Now that we have a maneuver that does generally what we want it to do, let's focus on Kerbin again, and do some more tweaking so we get a close intercept.
+
+## Execute
+Get ready to timewarp to the next node. Now is a good to make sure your high-gain antenna is extended, otherwise you're going to have a hard time executing the next node.
+
+This is where we need really good maneuver node execution skills. RCS will come in handy here to do fine tuning adjusting, but we can also throttle our engines way down. I've find it best to execute this maneuver by hand, and a few minutes early so the node on the navball won't go away. If necessary, we can add future maneuver nodes, but don't forget that we'll be out of comms range soon.
+
+At this point, we'll also want to queue up any other science experiments.
 
 # Step 6 - Flyby
 At this point, we're hands off. We probably won't have a connection to Kerbin, but as long as we set up our science instruments properly, they'll be collecting science even when we don't have a connection.
