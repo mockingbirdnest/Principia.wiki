@@ -83,10 +83,13 @@ Now that we've executed our TEI, we can probably see if we focus in on Eve, we'r
 
 This should be a relatively small burn. The overall goal here is to have Eve's gravity tweak our orbit enough as we fly Eve by that we are heading back towards a Kerbin intercept. If we can get a collision course (to Kerbin, not Eve), great, but as long as we're close, we can adjust later.
 
-We'll do this by creating another maneuver node a few hours (or days) out, and play with the sliders that we swing by Eve and head back to Kerbin. You'll be switching between looking at Eve (in your Eve centered reference frame) and looking at Kerbin (in your Kerbin centered reference frame). You may need to extend your planning time so that it's long enough to plan back to a Kerbin intercept. 
+### Set up maneuver
+We'll do this by creating another long flight plan (probably about 500 days) with a maneuver node a few hours (or days) out. Since you'll execute this in interplanetary space, you'll probably want to use your Sun centered reference frame when first setting up the maneuver node.
+![Setup Tweaking](https://ryancaskey.com/public/eveMission/setup_tweaking.gif)
+
 
 ### Focus on Eve
-Since you'll execute this in interplanetary space, you'll probably want to use your Sun centered reference frame when first setting up the maneuver node. Since passing on the far side of Eve would pull our orbit in (great if we're trying to get to Moho), we probably want to pass on the near side so it swings our orbit out back out and lines us up for another Kerbin intercept. Therefore, let's try to get our planed maneuver so it passes pretty much equitorality on the sunny side of Eve. When planning this, it will seem like we're doing it backwards (by passing on the dark side of Eve), but we need to remember that Eve will near the opposite side of its orbit when we actually pass.
+Since passing on the far side of Eve would pull our orbit in (great if we're trying to get to Moho), we probably want to pass on the near side so it swings our orbit out back out and lines us up for another Kerbin intercept. Therefore, let's try to get our planed maneuver so it passes pretty much equitorality on the sunny side of Eve. When planning this, it will seem like we're doing it backwards (by passing on the dark side of Eve), but we need to remember that Eve will near the opposite side of its orbit when we actually pass. Once we do that, we can zoom out a bit and adjust our resulting orbit so we're still mostly inline with Kerbin's orbit by adjusting binormal.
 
 ### Focus on Kerbin
 Now that we have a maneuver that does generally what we want it to do, let's focus on Kerbin again, and do some more tweaking so we get a close intercept. Again, we don't have to be perfect here, but the closer we can get, the better. Don't forget, we can adjust our pass of Eve to pass more to the north or south (by adjusting binormally) to help do any plane changes we might need to get a close intercept.
