@@ -78,12 +78,12 @@ At this point, all that's left is to execute your maneuver. Hopefully it's still
 ![TEI Burn](https://ryancaskey.com/public/eveMission/TEI_burn.gif)
 
 # Step 5 - Tweak
-## New flightplan and node placement
+## Overview
 Now that we've executed our TEI, we can probably see if we focus in on Eve, we're way off. That's ok. This next part is going to be what gets us back to Kerbin.
 
 This should be a relatively small burn. The overall goal here is to have Eve's gravity tweak our orbit enough as we fly Eve by that we are heading back towards a Kerbin intercept. If we can get a collision course (to Kerbin, not Eve), great, but as long as we're close, we can adjust later.
 
-### Set up maneuver
+### New flightplan and node placement
 We'll do this by creating another long flight plan (probably about 500 days) with a maneuver node a few hours (or days) out. Since you'll execute this in interplanetary space, you'll probably want to use your Sun centered reference frame when first setting up the maneuver node.
 
 ![Setup Tweaking](https://ryancaskey.com/public/eveMission/setup_tweaking.gif)
