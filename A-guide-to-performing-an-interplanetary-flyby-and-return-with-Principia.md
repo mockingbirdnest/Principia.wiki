@@ -127,7 +127,9 @@ Once you've gotten a connection to Kerbin again, it's time to make your final no
 ![Impact](https://ryancaskey.com/public/eveMission/impact.gif)
 _You probably want to make a less aggressive reentry than the one plotted above!_
 
+Execute that node, and ensure you're on the property trajectory.
+
 # Step 8 - Profit 
-Feel free to burn the rest of your fuel before reentry to limit thermal heating, then queue up your parachute and decouple. (Hopefully you've moved your science by now). At this point, you've probably already transmitted any transmittable science. Use your heat shield to protect those precious return samples on the way in, and enjoy!
+Feel free to burn the rest of your fuel shortly before reentry to limit thermal heating, then queue up your parachute and decouple. (Hopefully you've moved your science by now). At this point, you've probably already transmitted any transmittable science. Use your heat shield to protect those precious return samples on the way in, and enjoy!
 
 Congrats, you've just gone interplanetary with Principia.
