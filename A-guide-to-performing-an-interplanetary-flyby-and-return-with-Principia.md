@@ -101,11 +101,11 @@ Now that we have a maneuver that does generally what we want it to do, let's foc
 
 
 ## Execute
-Get ready to timewarp to the next node. Now is a good to make sure your high-gain antenna is extended, otherwise you're going to have a hard time executing the next node.
+Get ready to timewarp to the next node. Now is a good to make sure your high-gain antenna is extended, otherwise you're going to have a hard time executing the next node. I've find it best to execute this maneuver by hand, and a few minutes early so the node on the navball won't go away. so let's go ahead and warp to a few minutes before our node.
 
-This is where we need really good maneuver node execution skills. RCS will come in handy here to do fine tuning adjusting, but we can also throttle our engines way down. I've find it best to execute this maneuver by hand, and a few minutes early so the node on the navball won't go away. If necessary, we can add future maneuver nodes, but don't forget that we'll be out of comms range soon.
+This is where we need really good maneuver node execution skills. RCS will come in handy here to do fine tuning adjusting, but we can also throttle our engines way down. If necessary, we can add future maneuver nodes, but don't forget that we'll be out of comms range soon. It's best to do this in the map view while watching kerbin.
 
-At this point, we'll also want to queue up any other science experiments.
+At this point, we'll also want to queue up any other science experiments that aren't ready to run. This is your last change to do anything before we fly by Eve.
 
 # Step 6 - Flyby
 At this point, we're hands off. We probably won't have a connection to Kerbin, but as long as we set up our science instruments properly, they'll be collecting science even when we don't have a connection. Enjoy the view, and soon you'll be on the trajectory that's heading back to Kerbin. Be ready to exit timewarp once you've established a connection.
