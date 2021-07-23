@@ -96,6 +96,10 @@ Since passing on the far side of Eve would pull our orbit in (great if we're try
 ### Focus on Kerbin
 Now that we have a maneuver that does generally what we want it to do, let's focus on Kerbin again, and do some more tweaking so we get a close intercept. Again, we don't have to be perfect here, but the closer we can get, the better. Don't forget, we can adjust our pass of Eve to pass more to the north or south (by adjusting binormally) to help do any plane changes we might need to get a close intercept.
 
+![Kerbin Tweaking 1](https://ryancaskey.com/public/eveMission/kerbin_tweaking_1.gif)
+![Kerbin Tweaking 2](https://ryancaskey.com/public/eveMission/kerbin_tweaking_2.gif)
+
+
 ## Execute
 Get ready to timewarp to the next node. Now is a good to make sure your high-gain antenna is extended, otherwise you're going to have a hard time executing the next node.
 
