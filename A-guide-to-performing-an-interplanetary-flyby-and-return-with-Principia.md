@@ -109,9 +109,8 @@ This is where we need really good maneuver node execution skills. RCS will come 
   <summary>
   A note about throttling down engines:
   </summary>
-When playing mostly-stock (meaning I'm not playing RSS), many times I'll use the slider on the engine and throttle it down to about 1-2%. This takes a burn that may normally just be a small fraction of a second, and will extend it out over 20-30 seconds. The benefit of this is that MechJeb will be much more accurate at executing the node since the thrust is so low. If you do this, don't forget to re-click the "Active Engine" button in the maneuver planner's UI so it will take this change into account. The below animation uses this method. 
+When playing mostly-stock (meaning I'm not playing Realism Overhaul), many times I'll use the slider on the engine and throttle it down to about 1-2%. This takes a burn that may normally just be a small fraction of a second, and will extend it out over 20-30 seconds. The benefit of this is that MechJeb will be much more accurate at executing the node since the thrust is so low. If you do this, don't forget to re-click the "Active Engine" button in the maneuver planner's UI so it will take this change into account. The below animation uses this method. 
 </details>
-
 
 ![Tweak Burn](https://ryancaskey.com/public/eveMission/tweak_burn.gif)
 
@@ -119,6 +118,8 @@ At this point, we'll also want to queue up any other science experiments that ar
 
 # Step 6 - Flyby
 At this point, we're hands off. We probably won't have a connection to Kerbin, but as long as we set up our science instruments properly, they'll be collecting science even when we don't have a connection. Enjoy the view, and soon you'll be on the trajectory that's heading back to Kerbin. Be ready to exit timewarp once you've established a connection.
+
+![Flyby](https://ryancaskey.com/public/eveMission/fllyby.gif)
 
 # Step 7 - Return
 Once you've gotten a connection to Kerbin again, it's time to make your final node. Your goal here is to modify your trajectory so it skimms the atmosphere. Perhaps you could pass a moon or asteroid on your way in! Now is also a good time to move any completed science to your storage container.
