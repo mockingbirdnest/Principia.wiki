@@ -119,7 +119,7 @@ At this point, we'll also want to queue up any other science experiments that ar
 # Step 6 - Flyby
 At this point, we're hands off. We probably won't have a connection to Kerbin, but as long as we set up our science instruments properly, they'll be collecting science even when we don't have a connection. Enjoy the view, and soon you'll be on the trajectory that's heading back to Kerbin. Be ready to exit timewarp once you've established a connection.
 
-![Flyby](https://ryancaskey.com/public/eveMission/fllyby.gif)
+![Flyby](https://ryancaskey.com/public/eveMission/flyby.gif)
 
 # Step 7 - Return
 Once you've gotten a connection to Kerbin again, it's time to make your final node. Your goal here is to modify your trajectory so it skimms the atmosphere. Perhaps you could pass a moon or asteroid on your way in! Now is also a good time to move any completed science to your storage container.
