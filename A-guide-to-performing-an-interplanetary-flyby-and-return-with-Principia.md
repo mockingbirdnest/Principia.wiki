@@ -105,6 +105,8 @@ Get ready to timewarp to the next node. Now is a good to make sure your high-gai
 
 This is where we need really good maneuver node execution skills. RCS will come in handy here to do fine tuning adjusting, but we can also throttle our engines way down. If necessary, we can add future maneuver nodes, but don't forget that we'll be out of comms range soon. It's best to do this in the map view while watching kerbin.
 
+![Tweak Burn](https://ryancaskey.com/public/eveMission/tweak_burn.gif)
+
 At this point, we'll also want to queue up any other science experiments that aren't ready to run. This is your last change to do anything before we fly by Eve.
 
 # Step 6 - Flyby
