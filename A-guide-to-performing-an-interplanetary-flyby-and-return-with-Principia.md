@@ -78,7 +78,7 @@ At this point, all that's left is to execute your maneuver. Hopefully it's still
 ![TEI Burn](https://ryancaskey.com/public/eveMission/TEI_burn.gif)
 
 # Step 5 - Tweak
-## Plan
+## New flightplan and node placement
 Now that we've executed our TEI, we can probably see if we focus in on Eve, we're way off. That's ok. This next part is going to be what gets us back to Kerbin.
 
 This should be a relatively small burn. The overall goal here is to have Eve's gravity tweak our orbit enough as we fly Eve by that we are heading back towards a Kerbin intercept. If we can get a collision course (to Kerbin, not Eve), great, but as long as we're close, we can adjust later.
