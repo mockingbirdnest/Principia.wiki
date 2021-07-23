@@ -85,11 +85,13 @@ This should be a relatively small burn. The overall goal here is to have Eve's g
 
 ### Set up maneuver
 We'll do this by creating another long flight plan (probably about 500 days) with a maneuver node a few hours (or days) out. Since you'll execute this in interplanetary space, you'll probably want to use your Sun centered reference frame when first setting up the maneuver node.
-![Setup Tweaking](https://ryancaskey.com/public/eveMission/setup_tweaking.gif)
 
+![Setup Tweaking](https://ryancaskey.com/public/eveMission/setup_tweaking.gif)
 
 ### Focus on Eve
 Since passing on the far side of Eve would pull our orbit in (great if we're trying to get to Moho), we probably want to pass on the near side so it swings our orbit out back out and lines us up for another Kerbin intercept. Therefore, let's try to get our planed maneuver so it passes pretty much equitorality on the sunny side of Eve. When planning this, it will seem like we're doing it backwards (by passing on the dark side of Eve), but we need to remember that Eve will near the opposite side of its orbit when we actually pass. Once we do that, we can zoom out a bit and adjust our resulting orbit so we're still mostly inline with Kerbin's orbit by adjusting binormal.
+
+![Eve Tweaking](https://ryancaskey.com/public/eveMission/eve_tweaking.gif)
 
 ### Focus on Kerbin
 Now that we have a maneuver that does generally what we want it to do, let's focus on Kerbin again, and do some more tweaking so we get a close intercept. Again, we don't have to be perfect here, but the closer we can get, the better. Don't forget, we can adjust our pass of Eve to pass more to the north or south (by adjusting binormally) to help do any plane changes we might need to get a close intercept.
