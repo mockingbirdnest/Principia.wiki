@@ -41,7 +41,7 @@ The effects of perturbations complicate the computation of orbits and sometimes 
 
 Retrograde orbits have inclinations greater than 90&deg;. A satellite must be launched to the west to insert into this kind of orbit. This launch trajectory cannot take advantage of Earth's rotation velocity and in fact requires extra energy to be expended to cancel out Earth's rotation. Thus, such orbits are not generally used except for sun-synchronous orbits.
 
-By carefully adjusting the height, inclination, and shape of a satellite's orbit, its nodal precession rate can be made to be 0.9856&deg; per day to the east, which exactly matches the rage of Earth's revolution around the Sun. This is the extremely useful sun-synchronous orbit. Such an orbit allows a satellite to observe cloud cover and terrain at the same time and under the same lighting conditions and is commonly used for climate, resource, and reconnaissance satellites.
+By carefully adjusting the height, inclination, and shape of a satellite's orbit, its nodal precession rate can be made to be 0.9856&deg; per day to the east, which exactly matches the rate of Earth's revolution around the Sun. This is the extremely useful sun-synchronous orbit. Such an orbit allows a satellite to observe cloud cover and terrain at the same time and under the same lighting conditions and is commonly used for climate, resource, and reconnaissance satellites.
 
 ## Equatorial Orbits
 
@@ -53,4 +53,4 @@ A polar orbit is an orbit with an inclination around 90&deg;, named for the fact
 
 ## Prograde Orbits
 
-A prograde orbit has an inclination less than 90&deg;. The vast majority of satellites in such orbits have low altitudes. Thus, it is also known as know Earth orbit. In the Northern Hemisphere, a launch into such an orbit is in the northeast direction. This allows the launch to take advantage of Earth's west-east rotational velocity, saving energy. The velocity saved can be computed from the equatorial rotational velocity, the launch azimuth, and the location of the launch site. It can be seen that the most energy savings are achieved by launching directly due east on the equator, with savings diminishing with increasing latitude.
+A prograde orbit has an inclination less than 90&deg;. The vast majority of satellites in such orbits have low altitudes. Thus, it is also known as low Earth orbit. In the Northern Hemisphere, a launch into such an orbit is in the northeast direction. This allows the launch to take advantage of Earth's west-east rotational velocity, saving energy. The velocity saved can be computed from the equatorial rotational velocity, the launch azimuth, and the location of the launch site. It can be seen that the most energy savings are achieved by launching directly due east on the equator, with savings diminishing with increasing latitude.
