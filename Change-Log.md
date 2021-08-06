@@ -6,7 +6,7 @@
 
 ## Bug fixes
 
-* The Grossmann version was unable to read some ancient (pre-Cauchy) saves.  This has been fixed: saves created with Cardano or later should be readable ([#3039](https://github.com/mockingbirdnest/Principia/pull/3039)).
+* The Grossmann version was unable to read some ancient (pre-Cauchy) saves.  This has been fixed: saves created with Cardano or later should now be readable ([#3039](https://github.com/mockingbirdnest/Principia/pull/3039)).
 
 * A number of memory management problems that could lead to tiny memory leaks or inefficiencies have been fixed.
 
