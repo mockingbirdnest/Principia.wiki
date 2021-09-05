@@ -2,15 +2,15 @@
 
 ## User-facing features
 
-* The reference frame selector has been revamped.
+* The reference frame selector has been revamped. It is now possible to switch between arbitrary frames in one click, and by pinning celestials and collapsing the tree, to significantly reduce the footprint of the selector window. A hovertext describes the purpose of each reference frame.
 
-* Celestial-specific terminology has been added.
+* In order to better match standard terminology, the reference frame formerly known as X-Centred, Y-Aligned frame (XCYA) has been renamed to X-Y-Orbit (XYO). The X Y Barycentric frame has been removed; use X-Y-Orbit instead.
 
-* The sun lens flare toggle has been removed.
+* Celestial-specific terminology has been added; Principia will now use the term _perigee_ for a periapsis in Earth orbit, _lunar orbit_ for an orbit about the moon, etc.
 
-* zh-cn localization has been improved.
+* The sun lens flare toggle has been removed; it had long ceased to function, and [Scatterer](https://forum.kerbalspaceprogram.com/index.php?/topic/103963-wip19-112-scatterer-atmospheric-scattering-00772-18062021-test-version-for-multi-sun-support-inside/&ct=1630859671) provides eclipses that work.
 
-* fr-fr is supported.
+* French localization has been added.
 
 For more details see all [36](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2021-08-06T18:00:00..2021-09-05T18:59:59+sort%3Acreated-asc) pull requests between Grothendieck and Grossmann.
 
