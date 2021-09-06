@@ -1,7 +1,5 @@
 # [Haar](https://en.wikipedia.org/wiki/Alfr%C3%A9d_Haar)
 
-*This is a draft of the change log; Haar is not yet released.*
-
 ## User-facing features
 
 * The reference frame selector has been revamped. It is now possible to switch between arbitrary frames in one click, and by pinning celestials and collapsing the tree, to significantly reduce the footprint of the selector window. A hovertext describes the purpose of each reference frame.
