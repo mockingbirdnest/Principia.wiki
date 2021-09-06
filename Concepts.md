@@ -66,26 +66,16 @@ For the same reason, Principia offers a choice of *plotting frame* that you can 
 
     This frame is the one in which the stock KSP displays its conics (the trajectories are only conics in this particular kind of frame).
 
-* Reference frame fixing the barycentre of two celestials, the plane in which they move about the barycentre, and the line between them (e.g., Earth Moon Barycentric, EMB)
-
-    Selecting this reference frame as the plotting frame sets the navball speed display to orbit mode.
-
-    You can use the panel to pick the two celestials that determine the plotting frame.  This plotting frame is pinned on the barycentre (i.e., centre of mass) of the two celestials and the line between the celestials appears immobile.  Take the case of the Earth and the Moon.  Curiously the barycentre of the Earth-Moon system is located about 1700 km *inside* the Earth.  That point will appear immobile (not that it matters because you don't want your rocket to go there).  More interestingly, both the Earth and the Moon will stay in fixed directions, although their distance will vary a bit over time (due to the eccentricity of the Moon's orbit).  The distant stars, the Sun and all other celestials will appear to move around.
-
-    In addition, the plane defined by the velocities of the two celestials is also pinned.  Generally this plane is what you might think of as the plane of the "orbit" of one celestial around the other, e.g., the plane of the Moon's orbit in the above example.
-
-    This frame is useful for planning and executing a trajectory that goes from one celestial to another.  Imagine that you try to play an Apollo mission: you can very accurately plan your trajectory from the Earth to the Moon and see its general shape: free return, gravity boost, etc.  This frame is also useful for reaching [Lagrangian points](https://en.wikipedia.org/wiki/Lagrangian_point) since these points appear immobile.
-
-* Reference frame fixing the centre of a celestial, the plane of its orbit around its parent, and the line between them (e.g., Earth-Centred Sun-Aligned, ECSA)
+* Reference frame fixing the centre of a celestial, the plane of its orbit around its parent, and the line between them (e.g., Moon-Earth-Orbit, MEO)
 
     Selecting this reference frame as the plotting frame sets the navball speed display to orbit mode.
 
     A frame similar to the previous one, except that instead of pinning the barycentre of two celestials, it pins the centre of one of the celestials.  In the case of the Earth and the Moon, the Moon will appear immobile and the Earth will stay in a fixed direction, although its distance will vary a bit over time (due to the eccentricity of its orbit).  The distant stars, the Sun and all other celestials will appear to move around.
 
     This frame is useful for when your vessel is close to a celestial, but the direction of another celestial is important: for instance, if you are in low Earth orbit but must orient your solar panels towards the Sun.
-Another application is heliosynchronous orbits: in the Earth-Centred Sun-Aligned reference frame, the terminator does not move, and a heliosynchronous orbit is one that does not drift in that frame. This frame may also be useful for navigation around Lagrangian points L<sub>1</sub> and L<sub>2</sub> thanks to their proximity to the smaller celestial.
+Another application is heliosynchronous orbits: in the Geocentric Solar Ecliptic (the Earth-specific term for Earth-Sun-Orbit) reference frame, the terminator does not move, and a heliosynchronous orbit is one that does not drift in that frame. This frame may also be useful for navigation around Lagrangian points L<sub>1</sub> and L<sub>2</sub> thanks to their proximity to the smaller celestial.
 
-* Reference frame fixing the target vessel, the plane of its orbit around a celestial, and the line between them (e.g., Target Local Vertical Local Horizontal at Earth, TgT LVLH@E)
+* Reference frame fixing the target vessel, the plane of its orbit around a celestial, and the line between them (e.g., Target Earth Orbit, Tgt EO)
 
    This reference frame is only available if you have a target vessel.  You select it by setting the speed display of the navball to target mode.  You can use the panel to pick the reference celestial.  This reference frame is only used for plotting and cannot be used to specify a manœuvre.  Take the case where the selected vessel is the International Space Station and the celestial is the Earth.  The Space Station will appear immobile and the Earth will stay in the same direction, wobbling up and down below the Space Station by about 10 kilometers over the course of an orbit.
 
@@ -95,9 +85,9 @@ Some of these reference frames fix the centre of a celestial body. Since that bo
 
 Displaying the trajectory in a reference frame that fixes the centre of a body allows you to check (visually, as well as with the apsis markers) that you don't enter the atmosphere or (horror!) crash on the surface. If a periapsis is below the mean surface (0 m altitude) of the celestial body, it is shown as an orange impact marker.  No such warning is shown if the periapsis is merely inside the atmosphere or inside a mountain, so check the altitude!
 
-Similarly, for the reference frame that fixes the target vessel, the closest approaches are visible on the trajectory, with separation and speed in the target LVLH frame.
+Similarly, for the reference frame that fixes the target vessel, the closest approaches are visible on the trajectory, with separation and speed in the Target Earth Orbit frame.
 
-When the reference plane of the plotting frame is an orbital plane (that is, when the plotting frame is a barycentric frame, a body-centred parent-aligned frame, or the target LVLH frame), the nodes intersecting the orbital plane of the target vessel are shown. They are labelled with the AN and DN markers, for ascending node and descending node. The component of the velocity that is orthogonal to the orbital plane is shown (this corresponds to stock's angle display on nodes, but works for arbitrary trajectories).
+When the reference plane of the plotting frame is an orbital plane (that is, when the plotting frame is the X-Y-Orbit frame, where X is either a celestial or the target and Y is the celestial around which X orbits), the nodes intersecting the orbital plane are shown. They are labelled with the AN and DN markers, for ascending node and descending node. The component of the velocity that is orthogonal to the orbital plane is shown (this corresponds to stock's angle display on nodes, but works for arbitrary trajectories).
 
 # Navball
 
