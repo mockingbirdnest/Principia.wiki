@@ -2,6 +2,8 @@
 - [Hohmann (1144 m/s, 6 h 23 min)](https://github.com/mockingbirdnest/Principia/wiki/A-guide-to-going-to-the-Mun-with-Principia#hohmann-1144-ms-6-h-23-min)
 - [Low energy transfer: an inner resonance transfer (1031 m/s, 2 days 16 h 41 min)](https://github.com/mockingbirdnest/Principia/wiki/A-guide-to-going-to-the-Mun-with-Principia#low-energy-transfer-an-inner-resonance-transfer-1031-ms-2-days-16-h-41-min)
 
+For Principia first timers, this tutorial pairs nicely with [Principia Concepts](https://github.com/mockingbirdnest/Principia/wiki/Concepts). 
+
 Let us compare different approaches to going to the Mun, and see how to plan them using the tools provided by Principia.
 For the following examples, we will start from an 80 km altitude circular Kerbin orbit, and reach a 30 km altitude circular Mun orbit. We will use the spacecraft show below (all tanks full), and perform both burns using the main engine (LV-909).
 ![LV-909; FL-T400; FL-R25; Small Inline Reaction Wheel; OKTO2; PB-NUK; 4x RV-105.](http://i.imgur.com/8RKDnPk.png)
