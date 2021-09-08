@@ -2,7 +2,7 @@
 
 ## User-facing features
 
-* The reference frame selector has been revamped. It is now possible to switch between arbitrary frames in one click, and by pinning celestials and collapsing the tree, to significantly reduce the footprint of the selector window. A hovertext describes the purpose of each reference frame.
+* The reference frame selector has been revamped. It is now possible to switch between arbitrary frames in one click, and by pinning celestials and collapsing the tree, to significantly reduce the footprint of the selector window. A hovertext describes the purpose of each reference frame. Thanks to [@Al2Me6](https://github.com/Al2Me6) for translating the new UI to zh-CN and to [@Zaikarion](https://github.com/Zaikarion) for linguistic help.
 
 * In order to better match standard terminology, the reference frame formerly known as X-Centred, Y-Aligned frame (XCYA) has been renamed to X-Y-Orbit (XYO). The X Y Barycentric frame has been removed; use X-Y-Orbit instead.
 
