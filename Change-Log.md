@@ -1,3 +1,9 @@
+# [Hadamard](https://en.wikipedia.org/wiki/Jacques_Hadamard)
+
+*This is a draft of the change log; Hadamard is not available yet*
+
+For more details see all [xx](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2021-09-05T19:00:00..2021-10-03T18:59:59+sort%3Acreated-asc) pull requests between Hadamard and Haar.
+
 # [Haar](https://en.wikipedia.org/wiki/Alfr%C3%A9d_Haar)
 
 ## User-facing features
