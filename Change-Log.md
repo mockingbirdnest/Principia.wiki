@@ -2,7 +2,19 @@
 
 *This is a draft of the change log; Hadamard is not available yet*
 
-For more details see all [xx](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2021-09-05T19:00:00..2021-10-03T18:59:59+sort%3Acreated-asc) pull requests between Hadamard and Haar.
+## User-facing features
+
+* The parsing of time spans in the UI (history length, flight plan length, etc.) has been made more flexible and now accepts input where only some elements are present: it is for instance possible to write `7 d`, `3h 17 s`, or `5 min` ([#2984](https://github.com/mockingbirdnest/Principia/pull/2984)).
+
+* A mechanism has been added to inform users who download the source code of Principia instead of the binary that they are holding it wrong and to direct them to the [README](https://github.com/mockingbirdnest/Principia#readme) to download the binary ([#3037](https://github.com/mockingbirdnest/Principia/pull/3037)).
+
+## Bug fixes
+
+* The name of celestials was unconditionally shown in English instead of the chosen UI language, and was preceded by an article in some cases where it should not have been; this has been fixed by using the proper localized form ([#3131](https://github.com/mockingbirdnest/Principia/pull/3131)).
+
+* Principia used to use the icon colour to draw the orbits instead of the colour used by the stock game and Real Solar System; this has been fixed by picking the correct colour ([#3078](https://github.com/mockingbirdnest/Principia/pull/3078)).  
+
+For more details see all [11](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2021-09-05T19:00:00..2021-10-03T18:59:59+sort%3Acreated-asc) pull requests between Hadamard and Haar.
 
 # [Haar](https://en.wikipedia.org/wiki/Alfr%C3%A9d_Haar)
 
