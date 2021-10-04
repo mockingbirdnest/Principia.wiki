@@ -10,7 +10,7 @@
 
 ## Bug fixes
 
-* The name of celestials was unconditionally shown in English instead of the chosen UI language, and was preceded by an article in some cases where it should not have been; this has been fixed by using the proper localized form ([#3131](https://github.com/mockingbirdnest/Principia/pull/3131)).
+* In the celestial targeting UI, the name of celestials was unconditionally shown in English instead of the chosen UI language, and was preceded by an article in some cases where it should not have been; this has been fixed by using the proper localized form ([#3131](https://github.com/mockingbirdnest/Principia/pull/3131)).
 
 * Principia used to use the icon colour to draw the orbits instead of the colour used by the stock game and Real Solar System; this has been fixed by picking the correct colour ([#3078](https://github.com/mockingbirdnest/Principia/pull/3078)).  
 
