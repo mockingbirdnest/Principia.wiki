@@ -1,6 +1,6 @@
 # [Hadamard](https://en.wikipedia.org/wiki/Jacques_Hadamard)
 
-*This is a draft of the change log; Hadamard is not available yet*
+*This is a draft of the change log; Hadamard is not available yet.*
 
 ## User-facing features
 
