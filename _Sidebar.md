@@ -1,4 +1,5 @@
 ### Versions
+* [Hadamard](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#hadamard)
 * [Haar](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#haar)
 * [Grothendieck](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#grothendieck)
 * [Grossmann](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#grossmann)
