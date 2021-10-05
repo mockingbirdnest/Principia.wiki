@@ -1,7 +1,5 @@
 # [Hadamard](https://en.wikipedia.org/wiki/Jacques_Hadamard)
 
-*This is a draft of the change log; Hadamard is not available yet.*
-
 ## User-facing features
 
 * The parsing of time spans in the UI (history length, flight plan length, etc.) has been made more flexible and now accepts input where only some elements are present: it is for instance possible to write `7 d`, `3h 17 s`, or `5 min` ([#2984](https://github.com/mockingbirdnest/Principia/pull/2984)).
