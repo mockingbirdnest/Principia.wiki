@@ -1,5 +1,7 @@
 # [Halley](https://en.wikipedia.org/wiki/Edmond_Halley)
 
+*This is a draft of the change log; Halley is not available yet.*
+
 No user-visible changes in this version as we have been focused on rewriting the implementation of vessel trajectories to make them more efficient and more flexible ([#3136](https://github.com/mockingbirdnest/Principia/pull/3136)).
 
 For more details see all [44](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2021-10-03T19:00:00..2021-11-01T17:59:59+sort%3Acreated-asc) pull requests between Halley and Hadamard.
