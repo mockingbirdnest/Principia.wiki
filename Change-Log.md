@@ -2,6 +2,12 @@
 
 *This is a draft of the change log; Hamilton is not available yet.*
 
+## Bug fixes
+
+* The way that some parts of the UI (notably the flight planner) were drawn was causing Unity to leak memory, leading to unpleasant visual anomalies; this has been fixed by changing the way that Unity styles are constructed ([#3064](https://github.com/mockingbirdnest/Principia/pull/3064)).
+
+* The game would slow down noticeably when some of the more localization-heavy windows were visible; this has been fixed by cached the result of calling the KSP/Lingoona localization libraries ([#3149](https://github.com/mockingbirdnest/Principia/pull/3149)).
+
 For more details see all [xx](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2021-11-01T18:00:00..2021-12-02T17:59:59+sort%3Acreated-asc) pull requests between Hamilton and Halley.
 
 # [Halley](https://en.wikipedia.org/wiki/Edmond_Halley)
