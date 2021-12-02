@@ -4,9 +4,9 @@
 
 ## Bug fixes
 
-* The way that some parts of the UI (notably the flight planner) were drawn was causing Unity to leak memory, leading to unpleasant visual anomalies; this has been fixed by changing the way that Unity styles are constructed ([#3064](https://github.com/mockingbirdnest/Principia/pull/3064)).
+* The way that some parts of the UI (notably the flight planner) were drawn was causing Unity to leak memory, leading to unpleasant visual anomalies and crashes; this has been fixed by changing the way that Unity styles are constructed ([#3064](https://github.com/mockingbirdnest/Principia/pull/3064)).
 
-* The game would slow down noticeably when some of the more localization-heavy windows were visible; this has been fixed by caching the result of calling the KSP/Lingoona localization libraries ([#3149](https://github.com/mockingbirdnest/Principia/pull/3149)).
+* The game would slow down noticeably when some of the more text-heavy windows were visible; this has been fixed by caching the result of calling the KSP/Lingoona localization libraries ([#3149](https://github.com/mockingbirdnest/Principia/pull/3149)).
 
 ## Library changes
 
