@@ -10,7 +10,7 @@
 
 ## Library changes
 
-The implementation of vessel trajectory has been completely rewritten in this release.  This is foundational work for future improvements.  We also expect that it should slightly improve performance and memory usage.
+* The implementation of vessel trajectories has been completely rewritten in this release.  This is foundational work for future improvements.  We also expect that it should slightly improve performance and memory usage.
 
 For more details see all [31](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2021-11-01T18:00:00..2021-12-02T17:59:59+sort%3Acreated-asc) pull requests between Hamilton and Halley.
 
