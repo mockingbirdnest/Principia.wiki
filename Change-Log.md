@@ -1,3 +1,9 @@
+# [Hamilton](https://en.wikipedia.org/wiki/William_Rowan_Hamilton)
+
+*This is a draft of the change log; Hamilton is not available yet.*
+
+For more details see all [xx](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2021-11-01T18:00:00..2021-12-02T17:59:59+sort%3Acreated-asc) pull requests between Hamilton and Halley.
+
 # [Halley](https://en.wikipedia.org/wiki/Edmond_Halley)
 
 No user-visible changes in this version as we have been focused on rewriting the implementation of vessel trajectories to make them more efficient and more flexible ([#3136](https://github.com/mockingbirdnest/Principia/pull/3136)).
