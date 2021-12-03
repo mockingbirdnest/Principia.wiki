@@ -1,4 +1,5 @@
 ### Versions
+* [Hamilton](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#hamilton)
 * [Halley](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#halley)
 * [Hadamard](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#hadamard)
 * [Haar](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#haar)
