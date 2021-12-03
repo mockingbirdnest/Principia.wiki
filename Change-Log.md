@@ -1,7 +1,5 @@
 # [Hamilton](https://en.wikipedia.org/wiki/William_Rowan_Hamilton)
 
-*This is a draft of the change log; Hamilton is not available yet.*
-
 ## Bug fixes
 
 * The way that some parts of the UI (notably the flight planner) were drawn was causing Unity to leak memory, leading to unpleasant visual anomalies and crashes; this has been fixed by changing the way that Unity styles are constructed ([#3064](https://github.com/mockingbirdnest/Principia/pull/3064)).
