@@ -2,7 +2,7 @@
 
 In these FAQ, `<KSP directory>` is the directory such that the KSP executable is found in `<KSP directory>/KSP.exe`.
 
-See the [README](https://github.com/mockingbirdnest/Principia/blob/master/README.md) for the versions of KSP currently supported by `Principia`.
+See the [README](https://github.com/mockingbirdnest/Principia/blob/master/README.md) for the versions of KSP currently supported by Principia.
 
 # Installing Principia
 The binaries for Windows, macOS, and Ubuntu x64 can be found in the [README](https://github.com/mockingbirdnest/Principia/blob/master/README.md).  Unzip the archive and copy the `Principia` folder into the `GameData` folder of your installation of KSP.
