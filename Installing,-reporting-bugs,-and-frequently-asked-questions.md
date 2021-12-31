@@ -162,18 +162,13 @@ For instance, this is the solar eclipse of 1952-02-25, as seen from Semnan:
 Yes; we have a plotting frame for that, target-centred local-vertical, local-horizontal, which is a fan favourite. See [this guide](https://github.com/mockingbirdnest/Principia/wiki/A-guide-to-performing-low-orbit-rendezvous).
 
 # Getting Help
-## IRC channel
-The IRC channel is the #principia channel on EsperNet.
-The operators are in the following timezones:
+## #principia
+If you wish to ask questions, you may want to ask questions on the #principia channel, which is accessible via:
+- Discord: [#principia on the KSP-RO server](https://discord.gg/Hz8sJx7K8e);
+- Matrix: [#principia:matrix.mockingbirdnest.com](https://matrix.to/#/%23principia:matrix.mockingbirdnest.com);
+- IRC: [#principia on EsperNet](https://webchat.esper.net/?channels=principia&nick=).
 
-Channel operators | Timezone | [How is this still a thing](https://www.youtube.com/watch?v=br0NW9ufUUw)
----|---|---
-**NathanKell**, **regex** | PST (UTC-08:00) | PDT (UTC-07:00)
-**Felger**, **UmbralRaptor** | CST (UTC-06:00) | CDT (UTC-05:00)
-**armed_troop**, **ferram4**, **sdrodge** | EST (UTC-05:00) | EDT (UTC-04:00)
-**Norgg**, **TechnicalFool** | WET (UTC+00:00) | WEST (UTC+01:00)
-**diomedea**, **egg**, **e_14159**, **Thomas**, **Sarbian** | CET (UTC+01:00) | CEST (UTC+02:00)
-**darklight** | AEST (UTC+10:00) | it's not a thing there
+Bear in mind however that there isn't always someone around who can answer your question right away; if no-one is around, you may want to stay on the channel for a while.
 
 # Random user comments
 ## I don't like your navballs!
