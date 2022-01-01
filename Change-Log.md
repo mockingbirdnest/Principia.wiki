@@ -8,11 +8,11 @@
 
 ## Bug fixes
 
-* We noticed that KSP applies tiny aerodynamic forces (micronewtons) on vessels outside the atmosphere; this could potentially affect the performance of Principia, so these forces are now ignored ([#3247](https://github.com/mockingbirdnest/Principia/pull/3247)).
+* There was a long-standing issue with the camera orientation introduced in Fréchet: the camera would rotate in the plotting frame if the active vessel was at a low enough altitude: this has been fixed by compensating for KSP’s compensation of its planetarium rotation ([#3235](https://github.com/mockingbirdnest/Principia/issues/3235)).
 
 * The UI of the reference frame selector was garbled in languages not supported by Principia (labels would show up as `_Selector_`); this has been fixed by using the localized celestial names ([#3245](https://github.com/mockingbirdnest/Principia/pull/32495)).
 
-* The description of the GSE reference frame in English was garbled; this has been fixed ([#3236](https://github.com/mockingbirdnest/Principia/issues/3236)).
+* The description of the GSE (Geocentric Solar Ecliptic) reference frame in English was garbled; this has been fixed ([#3236](https://github.com/mockingbirdnest/Principia/issues/3236)).
 
 * Principia would sometimes crash when trying to create styles outside the `OnGUI` method; this would only happen if the main Principia window was not visible; it has been fixed by creating the styles lazily ([#3239](https://github.com/mockingbirdnest/Principia/issues/3239)).
 
