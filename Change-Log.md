@@ -1,3 +1,9 @@
+# [Hardy](https://en.wikipedia.org/wiki/G._H._Hardy)
+
+*This is a draft of the change log.  Hardy is not yet available.*
+
+For more details see all [xx](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2021-12-02T18:00:00..2022-01-01T18:59:59+sort%3Acreated-asc) pull requests between Hardy and Hamilton.
+
 # [Hamilton](https://en.wikipedia.org/wiki/William_Rowan_Hamilton)
 
 ## Bug fixes
