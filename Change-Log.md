@@ -4,7 +4,7 @@
 
 ## User-facing features
 
-* Russian localization has been added.  Thanks to [@vonKerman]() for contributing the translation and answering an endless stream of questions on the grammar of Russian. 
+* Russian localization has been added.  Thanks to [@von-Kerman](https://github.com/von-Kerman) for contributing the translation and answering an endless stream of questions on the grammar of Russian. 
 
 ## Bug fixes
 
