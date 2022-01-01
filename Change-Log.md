@@ -8,7 +8,9 @@
 
 ## Bug fixes
 
-* We noticed that KSP would pro
+* We noticed that KSP applies tiny aerodynamic forces (micronewtons) on vessels outside the atmosphere; this could potentially affect the performance of Principia, so these forces are now ignored ([#3247](https://github.com/mockingbirdnest/Principia/pull/3247)).
+
+* The UI of the reference frame selector was garbled in languages not supported by Principia (labels would show up as `_Selector_`); this has been fixed by using the localized celestial names ([#3245](https://github.com/mockingbirdnest/Principia/pull/32495)).
 
 For more details see all [xx](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2021-12-02T18:00:00..2022-01-01T18:59:59+sort%3Acreated-asc) pull requests between Hardy and Hamilton.
 
