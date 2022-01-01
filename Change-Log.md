@@ -12,7 +12,9 @@
 
 * The UI of the reference frame selector was garbled in languages not supported by Principia (labels would show up as `_Selector_`); this has been fixed by using the localized celestial names ([#3245](https://github.com/mockingbirdnest/Principia/pull/32495)).
 
-* Principia would sometimes crash when trying to create styles outside of the `OnGUI` method; this would only happen if the main Principia window was not visible; it has been fixed by creating the styles lazily ([#3239](https://github.com/mockingbirdnest/Principia/issues/3239)).
+* The description of the GSE reference frame in English was garbled; this has been fixed ([#3236](https://github.com/mockingbirdnest/Principia/issues/3236)).
+
+* Principia would sometimes crash when trying to create styles outside the `OnGUI` method; this would only happen if the main Principia window was not visible; it has been fixed by creating the styles lazily ([#3239](https://github.com/mockingbirdnest/Principia/issues/3239)).
 
 For more details see all [xx](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2021-12-02T18:00:00..2022-01-01T18:59:59+sort%3Acreated-asc) pull requests between Hardy and Hamilton.
 
