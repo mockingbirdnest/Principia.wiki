@@ -16,7 +16,7 @@
 
 * Principia would sometimes crash when trying to create styles outside the `OnGUI` method; this would only happen if the main Principia window was not visible; it has been fixed by creating the styles lazily ([#3239](https://github.com/mockingbirdnest/Principia/issues/3239)).
 
-For more details see all [xx](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2021-12-02T18:00:00..2022-01-01T18:59:59+sort%3Acreated-asc) pull requests between Hardy and Hamilton.
+For more details see all [36](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2021-12-02T18:00:00..2022-01-01T18:59:59+sort%3Acreated-asc) pull requests between Hardy and Hamilton.
 
 # [Hamilton](https://en.wikipedia.org/wiki/William_Rowan_Hamilton)
 
