@@ -1,7 +1,5 @@
 # [Hardy](https://en.wikipedia.org/wiki/G._H._Hardy)
 
-*This is a draft of the change log.  Hardy is not yet available.*
-
 ## User-facing features
 
 * Russian localization has been added.  Thanks to [@von-Kerman](https://github.com/von-Kerman) for contributing the translation and answering an endless stream of questions on the grammar of Russian. 
