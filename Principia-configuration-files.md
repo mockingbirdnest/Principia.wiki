@@ -344,7 +344,7 @@ absence of Principia, they can do so in a patch
 `@Kopernicus:FOR[NeuesSonnensystem]:NEEDS[!Principia]`.
 
 Note that the mathematical operators of ModuleManager will not work on the `quantity` values of Principia
-configuration nodes.  Since ModuleManager is [Turing-complete](https://forum.kerbalspaceprogram.com/index.php?/topic/50533--/&page=142&tab=comments#comment-2530142), we
+configuration nodes.  Since ModuleManager is [Turing-complete](https://forum.kerbalspaceprogram.com/index.php?/topic/50533--/page/141/#comment-2530142), we
 leave it as an exercise to the reader to perform arithmetic on these values.
 
 Modders should refer to the [ModuleManager thread](https://forum.kerbalspaceprogram.com/index.php?/topic/50533--)
