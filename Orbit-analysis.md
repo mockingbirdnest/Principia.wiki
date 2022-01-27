@@ -2,7 +2,7 @@ The orbit analysis tool provides information about the current trajectory, seen 
 
 ## Overview
 
-The orbit analysis tool analyses the current trajectory of the active vessel, as an orbit around the body selected in the `Plotting frame selection` window. The trajectory is analysed over a given mission duration. 
+The orbit analysis tool analyses the current trajectory of the active vessel, as an orbit around an automatically detected primary. The trajectory is analysed over a given mission duration. 
 
 The computation occurs in the background; it is tracked by a progress bar.
 
