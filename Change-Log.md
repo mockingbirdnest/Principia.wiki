@@ -10,7 +10,7 @@
 
 * The flight plans are now reconstructed lazily, and orbit analyzers for the flight plan coasts are only started if necessary.  This means that, in a game with many vessels, only the vessels which are made active (by clicking on them) have their flight plan recomputed.  This speeds up scene changes as there is no longer a need to do expensive computations to reanalyze all the flight plans immediately after a scene change.  ([#2979](https://github.com/mockingbirdnest/Principia/pull/2979), [#3211](https://github.com/mockingbirdnest/Principia/pull/3211).)
 
-* The set of celestials whose trajectory is plotted is now determined more cleverly: there is no point in plotting the orbit of Phobos (or of the Moon, for that matter) if the camera is near Neptune.  The orbit of natural satellites are only plotted if they would be actually visible, i.e., would be more than 1 pixel away from the orbit of their parent body.  ([#3035](https://github.com/mockingbirdnest/Principia/pull/3035).)
+* The set of celestials whose trajectory is plotted is now determined more cleverly: there is no point in plotting the orbit of Phobos (or of the Moon, for that matter) if the camera is near Neptune.  The orbits of natural satellites are only plotted if they would be actually visible, i.e., would be more than 1 pixel away from the orbit of their parent body.  ([#3035](https://github.com/mockingbirdnest/Principia/pull/3035).)
 
 * Trajectories are now plotted using Unity meshes on the GPU.  This is faster than using the CPU and it has the benefit that trajectories are properly hidden by mountains.  ([#3035](https://github.com/mockingbirdnest/Principia/pull/3035).)
 
