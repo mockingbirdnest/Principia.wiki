@@ -8,7 +8,7 @@
 
 * There was a long-standing issue with the camera orientation introduced in Fréchet: the camera would rotate in the plotting frame if the active vessel was at a low enough altitude: this has been fixed by compensating for KSP’s compensation of its planetarium rotation ([#3235](https://github.com/mockingbirdnest/Principia/issues/3235)).
 
-* The UI of the reference frame selector was garbled in languages not supported by Principia (labels would show up as `_Selector_`); this has been fixed by using the localized celestial names ([#3245](https://github.com/mockingbirdnest/Principia/pull/32495)).
+* The UI of the reference frame selector was garbled in languages not supported by Principia (labels would show up as `_Selector_`); this has been fixed by using the localized celestial names ([#3245](https://github.com/mockingbirdnest/Principia/pull/3245)).
 
 * The description of the GSE (Geocentric Solar Ecliptic) reference frame in English was garbled; this has been fixed ([#3236](https://github.com/mockingbirdnest/Principia/issues/3236)).
 
