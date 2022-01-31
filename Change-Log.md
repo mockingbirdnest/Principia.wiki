@@ -1,7 +1,5 @@
 # [हरीश चंद्र](https://en.wikipedia.org/wiki/Harish-Chandra)
 
-*This is a draft of the change log; हरीश चंद्र is not available yet.*
-
 ## User-facing features
 
 * Support for KSP 1.12.3 has been added: this version supports 1.8.1, 1.9.1, 1.10.1, 1.11.0, 1.11.1, 1.11.2, 1.12.2 and 1.12.3.
