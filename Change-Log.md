@@ -14,7 +14,7 @@
 
 * Some operations on vessel trajectories have been optimized. Thanks to [@rnlahaye](https://github.com/rnlahaye) for another valuable contribution.
 
-## Known Issues
+## Known issues
 
 * The release name is incorrectly rendered in the UI by Unity’s text framework, with चंद्र appearing as चंद्&zwnj;र. We apologize to users of the Devanagari script.
 
