@@ -12,6 +12,10 @@
 
 * Trajectories are now plotted using Unity meshes on the GPU.  This is faster than using the CPU and it has the benefit that trajectories are properly hidden by mountains.  ([#3035](https://github.com/mockingbirdnest/Principia/pull/3035).)
 
+* Some operations on vessel trajectories have been optimized. Thanks to [@rnlahaye](https://github.com/rnlahaye) for another valuable contribution.
+
+Thanks to [@Al2Me2](https://github.com/Al2Me6), [@lpgagnon](https://github.com/lpgagnon), Quadrupole, and [@scimas](https://github.com/scimas) for testing numerous pre-releases and reporting bugs.
+
 For more details see all [33](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2022-01-01T19:00:00..2022-01-30T16:59:59+sort%3Acreated-asc) pull requests between हरीश चंद्र and Hardy.
 
 # [Hardy](https://en.wikipedia.org/wiki/G._H._Hardy)
