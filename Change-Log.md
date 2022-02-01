@@ -16,7 +16,7 @@
 
 ## Known issues
 
-* The release name is incorrectly rendered in the UI by Unity’s text framework, with चंद्र appearing as चंद्&zwnj;र. We apologize to users of the Devanagari script.
+* The release name is incorrectly rendered in the UI by Unity’s text framework, with चंद्र appearing as चंद्&zwnj;र. Apologies to users of the Devanagari script.
 
 Thanks to [@Al2Me2](https://github.com/Al2Me6), [@lpgagnon](https://github.com/lpgagnon), Quadrupole, and [@scimas](https://github.com/scimas) for testing numerous pre-releases and reporting bugs.
 
