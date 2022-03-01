@@ -1,3 +1,9 @@
+# [Hausdorff](https://en.wikipedia.org/wiki/Felix_Hausdorff)
+
+No user-visible changes in this version as we have been working on some cleanups and investigating bugs.
+
+For more details see all [15](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2022-01-30T17:00:00..2022-03-01T20:59:59+sort%3Acreated-asc) pull requests between Hausdorff and हरीश चंद्र.
+
 # [हरीश चंद्र](https://en.wikipedia.org/wiki/Harish-Chandra)
 
 ## User-facing features
