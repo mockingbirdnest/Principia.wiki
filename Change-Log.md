@@ -1,5 +1,7 @@
 # [Heine](https://en.wikipedia.org/wiki/Eduard_Heine)
 
+*This is a draft of the change log; Heine is not available yet.*
+
 ## User-facing features
 
 * The checkpointing code, which is used to record data used for rebuilding history, has been significantly optimized, notably by eliminating unneeded memory copies ([#3340](https://github.com/mockingbirdnest/Principia/pull/3340)).  Thanks to [@rnlahaye](https://github.com/rnlahaye) for this contribution.
