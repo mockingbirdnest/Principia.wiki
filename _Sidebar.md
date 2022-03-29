@@ -1,4 +1,5 @@
 ### Versions
+* [Heine](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#heine)
 * [Hausdorff](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#hausdorff)
 * [हरीश चंद्र](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#%E0%A4%B9%E0%A4%B0%E0%A5%80%E0%A4%B6-%E0%A4%9A%E0%A4%82%E0%A4%A6%E0%A5%8D%E0%A4%B0)
 * [Hardy](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#hardy)
