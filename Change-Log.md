@@ -14,7 +14,7 @@ For more details see all [4](https://github.com/mockingbirdnest/Principia/pulls?
 
 ## User-facing features
 
-* The performance of operations on trajectories on macOS was improved similarly to what had been done in Goldbach in [#2899](https://github.com/mockingbirdnest/Principia/pull/2899) in ([#3336](https://github.com/mockingbirdnest/Principia/pull/3336)). Thanks to [@rnlahaye](https://github.com/rnlahaye) for this contribution.
+* The performance of operations on trajectories on macOS was improved similarly to what had been done in Goldbach in [#2899](https://github.com/mockingbirdnest/Principia/pull/2899): [#3336](https://github.com/mockingbirdnest/Principia/pull/3336). Thanks to [@rnlahaye](https://github.com/rnlahaye) for this contribution.
 
 No other user-visible changes in this version as we have been working on some cleanups and investigating bugs.
 
