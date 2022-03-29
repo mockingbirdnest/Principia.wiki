@@ -6,6 +6,8 @@
 
 ## Bug fixes
 
+* Principia would sometimes crash when switching to map view or when selecting a vessel in the tracking station.  This was due to some missing data in the saves in situations involving frequent collisions.  This has been fixed, so the bug won't recur in new saves, but existing saves will remain faulty. [#3332](https://github.com/mockingbirdnest/Principia/pull/3332), [#3341](https://github.com/mockingbirdnest/Principia/pull/3341).
+
 For more details see all [4](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2022-03-01T21:00:00..2022-03-29T18:59:59+sort%3Acreated-asc) pull requests between Heine and Hausdorff.
 
 # [Hausdorff](https://en.wikipedia.org/wiki/Felix_Hausdorff)
