@@ -2,7 +2,7 @@
 
 *This is a draft of the change log; Hermite is not available yet.*
 
-For more details see all [xx](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2022-03-29T19:00:00..2022-04-17T20:59:59+sort%3Acreated-asc) pull requests between Hermite and Heine.
+For more details see all [xx](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2022-03-29T19:00:00..2022-04-27T20:59:59+sort%3Acreated-asc) pull requests between Hermite and Heine.
 
 # [Heine](https://en.wikipedia.org/wiki/Eduard_Heine)
 
