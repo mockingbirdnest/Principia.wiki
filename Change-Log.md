@@ -2,7 +2,17 @@
 
 *This is a draft of the change log; Hermite is not available yet.*
 
-For more details see all [xx](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2022-03-29T19:00:00..2022-04-27T20:59:59+sort%3Acreated-asc) pull requests between Hermite and Heine.
+## User-facing features.
+
+* The rotation of vessels is now based on Davenport's Q method instead of a heuristic; this is invisible in most circumstances, but might yield more realistic physical effects for vessels on which large forces (notably, aerodynamic) are exerted ([#3344](https://github.com/mockingbirdnest/Principia/pull/3344)).
+
+* The computations related to the trajectories of celestials have been improved to reduce the need for locking and to use faster numerical methods; this should yield a speed improvement of roughly 5% ([#3346](https://github.com/mockingbirdnest/Principia/pull/3346), [#3347](https://github.com/mockingbirdnest/Principia/pull/3347)).
+
+## Bug fixes
+
+* Principia would sometimes crash when two parts were colliding; this was fixed by skipping collision processing for parts that are about to be destroyed by KSP ([#3219](https://github.com/mockingbirdnest/Principia/pull/3219)).
+
+For more details see all [7](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2022-03-29T19:00:00..2022-04-27T20:59:59+sort%3Acreated-asc) pull requests between Hermite and Heine.
 
 # [Heine](https://en.wikipedia.org/wiki/Eduard_Heine)
 
