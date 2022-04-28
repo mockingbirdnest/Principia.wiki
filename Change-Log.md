@@ -2,6 +2,8 @@
 
 *This is a draft of the change log; Hermite is not available yet.*
 
+(The build of this release for MacOS has been quite a pain; thanks to [@rnlahaye](https://github.com/rnlahaye) for his assistance when testing the build.)
+
 ## User-facing features.
 
 * The rotation of vessels is now based on Davenport's Q method instead of a heuristic; this is invisible in most circumstances, but might yield more realistic physical effects for vessels on which large forces (notably, aerodynamic) are exerted ([#3344](https://github.com/mockingbirdnest/Principia/pull/3344)).
