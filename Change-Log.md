@@ -1,7 +1,5 @@
 # [Hermite](https://en.wikipedia.org/wiki/Charles_Hermite)
 
-*This is a draft of the change log; Hermite is not available yet.*
-
 (The build of this release for MacOS has been quite a pain; thanks to [@rnlahaye](https://github.com/rnlahaye) for his assistance when testing the build.)
 
 ## User-facing features.
