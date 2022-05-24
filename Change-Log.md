@@ -1,3 +1,9 @@
+# [Ἥρων](https://en.wikipedia.org/wiki/Hero_of_Alexandria)
+
+No user-visible changes in this version as we have been investigating the possibility to compute and display the equipotential lines ([#3358](https://github.com/mockingbirdnest/Principia/pull/3358)).
+
+For more details see all [44](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2022-04-27T21:00:00..2022-05-24T19:59:59+sort%3Acreated-asc) pull requests between Ἥρων and Hermite.
+
 # [Hermite](https://en.wikipedia.org/wiki/Charles_Hermite)
 
 (The build of this release for MacOS has been quite a pain; thanks to [@rnlahaye](https://github.com/rnlahaye) for his assistance when testing the build.)
