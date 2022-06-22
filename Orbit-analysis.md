@@ -137,7 +137,7 @@ The subcycle is the number of days after which the ground track comes back to wi
 |---|---|
 | In this map, we can see the ground track of Sentinel-3A over one subcycle (4 days); the last ascending pass (in blue) is one grid interval away from the first one (in red), north of New Guinea. All ascending passes before that are further away. | ![Ground track of Sentinel-3A over one subcycle](https://i.imgur.com/alioW0T.png)
 
-The subcycle measures how quickly the satellite will come “close” (as defined by the grid interval) to any point on the surface; a short grid interval allows the satellite to quickly observe any given target; a long grid interval may require waiting a full ground track cycle before an observation can be made.
+The subcycle measures how quickly the satellite will come “close” (as defined by the grid interval) to any point on the surface; a short subcycle allows the satellite to quickly observe any given target; a long subcycle may require waiting a full ground track cycle before an observation can be made.
 
 ## Equatorial crossings
 
