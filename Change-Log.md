@@ -8,7 +8,7 @@
 
 ## Bug fixes
 
-* Principia would sometimes generate a save that it would later refuse to reload with the error `A protocol message was rejected because it was too big (more than 536870912 bytes)`.  This has been fixed by (1) increasing the size limit to 2 GiB, and (2) changing the way that vessel trajectories are structured so that small burns (e.g., due to the RCS) do not result in extra trajectory segments.  ([#3375](https://github.com/mockingbirdnest/Principia/pull/3375).)
+* Principia would sometimes generate a save that it would later refuse to reload with the error `A protocol message was rejected because it was too big (more than 536870912 bytes)`.  This has been fixed by (1) increasing the size limit to 2 GiB, and (2) changing the way that vessel trajectories are structured so that frequent small burns (e.g., due to the RCS) do not result in numerous trajectory segments.  ([#3375](https://github.com/mockingbirdnest/Principia/pull/3375).)
 
 For more details see all [12](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2022-05-23T20:00:00..2022-06-26T15:59:59+sort%3Acreated-asc) pull requests between Hesse and Ἥρων.
 
