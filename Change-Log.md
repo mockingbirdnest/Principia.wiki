@@ -1,3 +1,17 @@
+# [Hesse](https://en.wikipedia.org/wiki/Otto_Hesse)
+
+*This is a draft of the change log; Hesse is not available yet.*
+
+## User-facing features
+
+* All Principia windows now have a close button (a cross at the top-right corner of the window); note that closing the main window also closes all the auxiliary windows ([#2295](https://github.com/mockingbirdnest/Principia/pull/2295)).
+
+## Bug fixes
+
+* Principia would sometimes generate a save that it would later refuse to reload with the error `A protocol message was rejected because it was too big (more than 536870912 bytes)`.  This has been fixed by (1) increasing the size limit to 2 GiB, and (2) changing the way that vessel trajectories are structured so that small burns (e.g., due to the RCS) do not result in extra trajectory segments.  ([#3375](https://github.com/mockingbirdnest/Principia/pull/3375).)
+
+For more details see all [12](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2022-05-23T20:00:00..2022-06-26T15:59:59+sort%3Acreated-asc) pull requests between Hesse and Ἥρων.
+
 # [Ἥρων](https://en.wikipedia.org/wiki/Hero_of_Alexandria)
 
 No user-visible changes in this version as we have been investigating the possibility to compute and display the equipotential lines ([#3358](https://github.com/mockingbirdnest/Principia/pull/3358)).
@@ -8,7 +22,7 @@ For more details see all [14](https://github.com/mockingbirdnest/Principia/pulls
 
 (The build of this release for MacOS has been quite a pain; thanks to [@rnlahaye](https://github.com/rnlahaye) for his assistance when testing the build.)
 
-## User-facing features.
+## User-facing features
 
 * The rotation of vessels is now based on Davenport's Q method instead of a heuristic; this is invisible in most circumstances, but might yield more realistic physical effects for vessels on which large forces (notably, aerodynamic) are exerted ([#3344](https://github.com/mockingbirdnest/Principia/pull/3344)).
 
