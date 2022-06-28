@@ -1,7 +1,5 @@
 # [Hesse](https://en.wikipedia.org/wiki/Otto_Hesse)
 
-*This is a draft of the change log; Hesse is not available yet.*
-
 ## User-facing features
 
 * All Principia windows now have a close button (a cross at the top-right corner of the window); note that closing the main window also closes all the auxiliary windows ([#2295](https://github.com/mockingbirdnest/Principia/pull/2295)).
