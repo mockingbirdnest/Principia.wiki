@@ -12,7 +12,7 @@
 
 * Buttons have been added to the field specifying the `t initial` of a manœuvre to increase or decrease it by one nodal revolution ([#2517](https://github.com/mockingbirdnest/Principia/pull/2517)).
 
-* Support for managing multiple flight plans for a single vessel has been added [#3382](https://github.com/mockingbirdnest/Principia/pull/3382).
+* Support for managing multiple flight plans for a single vessel has been added ([#3382](https://github.com/mockingbirdnest/Principia/pull/3382)).
 
 ## Bug fixes
 
