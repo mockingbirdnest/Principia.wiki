@@ -8,6 +8,8 @@
 
 * A `Declutter` button has been added in map view to hide uninteresting markers and celestial trajectories ([#2578](https://github.com/mockingbirdnest/Principia/pull/2578))([#3394](https://github.com/mockingbirdnest/Principia/pull/3394)).
 
+* Buttons have been added to the field specifying the `t initial` of a manœuvre to increase or decrease it by one nodal revolution ([#2517](https://github.com/mockingbirdnest/Principia/pull/2517)).
+
 ## Bug fixes
 
 * A longstanding problem where the camera was spinning wildly when hovering over the UI of other mods has been fixed by properly applying camera rotations when the camera controls are locked ([#3390](https://github.com/mockingbirdnest/Principia/pull/3390)).
