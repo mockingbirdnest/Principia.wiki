@@ -6,6 +6,8 @@
 
 * The UI elements that control the predictions settings have been made a bit more compact: they now fit on a single line ([#3396](https://github.com/mockingbirdnest/Principia/pull/3396)).
 
+* A `Declutter` button has been added in map view to hide uninteresting markers and celestial trajectories ([#2578](https://github.com/mockingbirdnest/Principia/pull/2578))([#3394](https://github.com/mockingbirdnest/Principia/pull/3394)).
+
 ## Bug fixes
 
 * A longstanding problem where the camera was spinning wildly when hovering over the UI of other mods has been fixed by properly applying camera rotations when the camera controls are locked ([#3390](https://github.com/mockingbirdnest/Principia/pull/3390)).
