@@ -1,3 +1,7 @@
+# [Hilbert](https://en.wikipedia.org/wiki/David_Hilbert)
+
+For more details see all [xx](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2022-06-26T16:00:00..2022-07-25T18:59:59+sort%3Acreated-asc) pull requests between Hilbert and Hesse.
+
 # [Hesse](https://en.wikipedia.org/wiki/Otto_Hesse)
 
 ## User-facing features
