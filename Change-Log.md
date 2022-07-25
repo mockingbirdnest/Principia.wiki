@@ -18,7 +18,7 @@
 
 * A longstanding problem where the camera was spinning wildly when hovering over the UI of other mods has been fixed by properly applying camera rotations when the camera controls are locked ([#3390](https://github.com/mockingbirdnest/Principia/pull/3390)).
 
-* The management of markers (periapsides, apoapsides, nodes, etc.) in the map view has been improved to fix glitchs in their naming ([#2196](https://github.com/mockingbirdnest/Principia/pull/2196)) and to avoid sudden changes ([#3157](https://github.com/mockingbirdnest/Principia/pull/3157)).
+* The management of markers (periapsides, apoapsides, nodes, etc.) in the map view has been improved to fix glitches in their naming ([#2196](https://github.com/mockingbirdnest/Principia/pull/2196)) and to avoid sudden changes ([#3157](https://github.com/mockingbirdnest/Principia/pull/3157)).
 
 For more details see all [12](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2022-06-26T16:00:00..2022-07-25T18:59:59+sort%3Acreated-asc) pull requests between Hilbert and Hesse.
 
