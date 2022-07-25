@@ -1,6 +1,14 @@
 # [Hilbert](https://en.wikipedia.org/wiki/David_Hilbert)
 
-For more details see all [xx](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2022-06-26T16:00:00..2022-07-25T18:59:59+sort%3Acreated-asc) pull requests between Hilbert and Hesse.
+## User-facing features
+
+* When hovering over a text field that controls a Δv or a duration, arrows are now shown on a digit to indicate that it can be adjusted either by using the scroll wheel or by using the `↑` or `↓` keys.  This makes it easier to fine-tune burns.  ([#3382](https://github.com/mockingbirdnest/Principia/pull/3382).)
+
+## Bug fixes
+
+* A longstanding problem where the camera was spinning wildly when hovering over the UI of other mods has been fixed by properly applying camera rotations when the camera controls are locked ([#3390](https://github.com/mockingbirdnest/Principia/pull/3390)).
+
+For more details see all [12](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2022-06-26T16:00:00..2022-07-25T18:59:59+sort%3Acreated-asc) pull requests between Hilbert and Hesse.
 
 # [Hesse](https://en.wikipedia.org/wiki/Otto_Hesse)
 
