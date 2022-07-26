@@ -4,15 +4,15 @@
 
 ## User-facing features
 
-* When hovering over a text field that controls a Δv or a duration, arrows are now shown on a digit to indicate that it can be adjusted either by using the scroll wheel or by using the `↑` or `↓` keys.  Also, more decimal digits have been added to these fields.  This makes it easier to fine-tune burns.  ([#3382](https://github.com/mockingbirdnest/Principia/pull/3382).)
+* Many changes have been made to the flight plan:
+  * When editing or hovering over the Δv or manœuvre timing text fields, arrows are now shown on a digit to indicate that it can be adjusted either by using the scroll wheel or by using the `↑` or `↓` keys.
+  * More decimal digits have been added to these fields, to make it easier to fine-tune burns.  The number of digits shown is the maximum that can be accurately represented by the Principia flight plan; since the flight plan integrates burns over time, fewer digits are available at higher accelerations. ([#3382](https://github.com/mockingbirdnest/Principia/pull/3382).)
+  * Buttons have been added to move manœuvres in orbit forward or backward in time by one nodal revolution ([#2517](https://github.com/mockingbirdnest/Principia/pull/2517)).
+  * Support for managing multiple flight plans for a single vessel has been added ([#3382](https://github.com/mockingbirdnest/Principia/pull/3382)).
 
 * The UI elements that control the predictions settings have been made a bit more compact: they now fit on a single line ([#3396](https://github.com/mockingbirdnest/Principia/pull/3396)).
 
-* A `Declutter` button has been added in map view to hide uninteresting markers and celestial trajectories ([#2578](https://github.com/mockingbirdnest/Principia/pull/2578))([#3394](https://github.com/mockingbirdnest/Principia/pull/3394)).
-
-* Buttons have been added to the field specifying the `t initial` of a manœuvre to increase or decrease it by one nodal revolution ([#2517](https://github.com/mockingbirdnest/Principia/pull/2517)).
-
-* Support for managing multiple flight plans for a single vessel has been added ([#3382](https://github.com/mockingbirdnest/Principia/pull/3382)).
+* A `Declutter` button has been added in map view to hide uninteresting markers and celestial trajectories ([#2578](https://github.com/mockingbirdnest/Principia/pull/2578))([#3394](https://github.com/mockingbirdnest/Principia/pull/3394)). This button hides any markers (apsides, nodes, etc.) that have not been pinned (markers can be pinned by right-clicking on them), and hides the trajectories of any celestials that are not pinned in the plotting frame selector.
 
 ## Bug fixes
 
