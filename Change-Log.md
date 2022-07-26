@@ -10,17 +10,19 @@
   * Buttons have been added to move manœuvres in orbit forward or backward in time by one nodal revolution ([#2517](https://github.com/mockingbirdnest/Principia/pull/2517)).
   * Support for managing multiple flight plans for a single vessel has been added ([#3382](https://github.com/mockingbirdnest/Principia/pull/3382)).
 
-* The UI elements that control the predictions settings have been made a bit more compact: they now fit on a single line ([#3396](https://github.com/mockingbirdnest/Principia/pull/3396)).
+* A `Declutter` button has been added in map view to hide uninteresting markers and celestial trajectories ([#2578](https://github.com/mockingbirdnest/Principia/pull/2578))([#3394](https://github.com/mockingbirdnest/Principia/pull/3394)). This button hides:
+  - any markers (apsides, nodes, etc.) that have not been pinned (markers can be pinned by right-clicking on them);
+  - the trajectories of any celestials that are not pinned in the plotting frame selector.
 
-* A `Declutter` button has been added in map view to hide uninteresting markers and celestial trajectories ([#2578](https://github.com/mockingbirdnest/Principia/pull/2578))([#3394](https://github.com/mockingbirdnest/Principia/pull/3394)). This button hides any markers (apsides, nodes, etc.) that have not been pinned (markers can be pinned by right-clicking on them), and hides the trajectories of any celestials that are not pinned in the plotting frame selector.
+* The UI elements that control the predictions settings have been made a bit more compact: they now fit on a single line, and the tolerance is more readable ([#3396](https://github.com/mockingbirdnest/Principia/pull/3396)).
 
-Thanks to [@Al2Me2](https://github.com/Al2Me6) for testing several iterations leading up to this release and reporting bugs.
+Thanks to [@Al2Me2](https://github.com/Al2Me6) for testing several iterations leading up to this release and reporting bugs therein.
 
 ## Bug fixes
 
 * A longstanding problem where the camera was spinning wildly when hovering over the UI of other mods has been fixed by properly applying camera rotations when the camera controls are locked ([#3390](https://github.com/mockingbirdnest/Principia/pull/3390)).
 
-* The management of markers (periapsides, apoapsides, nodes, etc.) in the map view has been improved to fix glitches in their naming ([#2196](https://github.com/mockingbirdnest/Principia/pull/2196)) and to avoid sudden changes ([#3157](https://github.com/mockingbirdnest/Principia/pull/3157)).
+* The management of markers (periapsides, apoapsides, nodes, etc.) in the map view has been improved to fix glitches in their naming ([#2196](https://github.com/mockingbirdnest/Principia/pull/2196)) and to avoid pinned markers from disappearing as the trajectory changes ([#3157](https://github.com/mockingbirdnest/Principia/pull/3157)).
 
 For more details see all [12](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2022-06-26T16:00:00..2022-07-25T18:59:59+sort%3Acreated-asc) pull requests between Hilbert and Hesse.
 
