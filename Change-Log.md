@@ -14,6 +14,8 @@
 
 * A `Declutter` button has been added in map view to hide uninteresting markers and celestial trajectories ([#2578](https://github.com/mockingbirdnest/Principia/pull/2578))([#3394](https://github.com/mockingbirdnest/Principia/pull/3394)). This button hides any markers (apsides, nodes, etc.) that have not been pinned (markers can be pinned by right-clicking on them), and hides the trajectories of any celestials that are not pinned in the plotting frame selector.
 
+Thanks to [@Al2Me2](https://github.com/Al2Me6) for testing several iterations leading up to this release and reporting bugs.
+
 ## Bug fixes
 
 * A longstanding problem where the camera was spinning wildly when hovering over the UI of other mods has been fixed by properly applying camera rotations when the camera controls are locked ([#3390](https://github.com/mockingbirdnest/Principia/pull/3390)).
