@@ -1,7 +1,5 @@
 # [Hilbert](https://en.wikipedia.org/wiki/David_Hilbert)
 
-*This is a draft of the change log; Hilbert is not available yet.*
-
 ## User-facing features
 
 * Many changes have been made to the flight plan:
