@@ -14,7 +14,7 @@
 
 * The UI elements that control the predictions settings have been made a bit more compact: they now fit on a single line, and the tolerance is more readable ([#3396](https://github.com/mockingbirdnest/Principia/pull/3396)).
 
-Thanks to [@Al2Me2](https://github.com/Al2Me6) for testing several iterations leading up to this release and reporting bugs therein.
+Thanks to [@Al2Me6](https://github.com/Al2Me6) for testing several iterations leading up to this release and reporting bugs therein.
 
 ## Bug fixes
 
@@ -100,7 +100,7 @@ For more details see all [15](https://github.com/mockingbirdnest/Principia/pulls
 
 * The release name is incorrectly rendered in the UI by Unity’s text framework, with चंद्र appearing as चंद्&zwnj;र. Apologies to users of the Devanagari script.
 
-Thanks to [@Al2Me2](https://github.com/Al2Me6), [@lpgagnon](https://github.com/lpgagnon), Quadrupole, and [@scimas](https://github.com/scimas) for testing numerous pre-releases and reporting bugs.
+Thanks to [@Al2Me6](https://github.com/Al2Me6), [@lpgagnon](https://github.com/lpgagnon), Quadrupole, and [@scimas](https://github.com/scimas) for testing numerous pre-releases and reporting bugs.
 
 For more details see all [33](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2022-01-01T19:00:00..2022-01-30T16:59:59+sort%3Acreated-asc) pull requests between हरीश चंद्र and Hardy.
 
