@@ -6,7 +6,7 @@
   * When editing or hovering over the Δv or manœuvre timing text fields, arrows are now shown on a digit to indicate that it can be adjusted either by using the scroll wheel or by using the `↑` or `↓` keys.
   * More decimal digits have been added to these fields, to make it easier to fine-tune burns.  The number of digits shown is the maximum that can be accurately represented by the Principia flight plan; since the flight plan integrates burns over time, fewer digits are available at higher accelerations. ([#3382](https://github.com/mockingbirdnest/Principia/pull/3382).)
   * Buttons have been added to move manœuvres in orbit forward or backward in time by one nodal revolution ([#2517](https://github.com/mockingbirdnest/Principia/pull/2517)).
-  * Support for managing multiple flight plans for a single vessel has been added ([#3382](https://github.com/mockingbirdnest/Principia/pull/3382)).
+  * Support for managing multiple flight plans for a single vessel has been added. This makes it possible to explore multiple alternatives, or to retain a copy of the original plan when rebasing to account for errors in execution. ([#3382](https://github.com/mockingbirdnest/Principia/pull/3382)).
 
 * A `Declutter` button has been added in map view to hide uninteresting markers and celestial trajectories ([#2578](https://github.com/mockingbirdnest/Principia/pull/2578))([#3394](https://github.com/mockingbirdnest/Principia/pull/3394)). This button hides:
   - any markers (apsides, nodes, etc.) that have not been pinned (markers can be pinned by right-clicking on them);
