@@ -12,7 +12,7 @@
 
 * The various axes used by Principia have been made consistent: if the active vessel is in a sufficiently Keplerian orbit, the osculating elements given by the stock game (and surfaced, e.g., by MechJeb) will roughly be consistent with the elements given by the orbit analyser ([3424](https://github.com/mockingbirdnest/Principia/pull/3424)).
 
-For more details see all [xx](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2022-07-25T19:00:00..2022-08-24T18:59:59+sort%3Acreated-asc) pull requests between  Ἵππαρχος and Hilbert.
+For more details see all [22](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2022-07-25T19:00:00..2022-08-24T18:59:59+sort%3Acreated-asc) pull requests between  Ἵππαρχος and Hilbert.
 
 # [Hilbert](https://en.wikipedia.org/wiki/David_Hilbert)
 
