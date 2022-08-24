@@ -2,6 +2,12 @@
 
 *This is a draft of the change log; Ἵππαρχος is not available yet.*
 
+## Bug fixes
+
+* Due to some UI changes done in [Hilbert](https://github.com/mockingbirdnest/Principia/wiki/Change-Log/_edit#hilbert) the fractional digits were sometimes lost in the flight plan editor; this has been fixed by making the parsing/formatting cycle idempotent ([3407](https://github.com/mockingbirdnest/Principia/pull/3407)).
+
+* Inactive thrusters were sometimes considered in the force computation, leading to overestimations of the thrust; this has been fixed by only considering the thrusters that are active ([3419](https://github.com/mockingbirdnest/Principia/issues/3419)).  Thanks to [@RCrockford](https://github.com/RCrockford) for this contribution.
+
 For more details see all [xx](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2022-07-25T19:00:00..2022-08-24T18:59:59+sort%3Acreated-asc) pull requests between  Ἵππαρχος and Hilbert.
 
 # [Hilbert](https://en.wikipedia.org/wiki/David_Hilbert)
