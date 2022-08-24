@@ -4,7 +4,7 @@
 
 ## Bug fixes
 
-* Due to some UI changes done in [Hilbert](https://github.com/mockingbirdnest/Principia/wiki/Change-Log/_edit#hilbert) the fractional digits were sometimes lost in the flight plan editor; this has been fixed by making the parsing/formatting cycle idempotent ([3407](https://github.com/mockingbirdnest/Principia/pull/3407)).
+* Due to some UI changes done in [Hilbert](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#hilbert) to the flight plan editor, the fractional digits were sometimes lost; this has been fixed by making the parsing/formatting cycle idempotent ([3407](https://github.com/mockingbirdnest/Principia/pull/3407)).
 
 * Inactive thrusters were sometimes considered in the force computation, leading to overestimations of the thrust; this has been fixed by only considering the thrusters that are active ([3419](https://github.com/mockingbirdnest/Principia/issues/3419)).  Thanks to [@RCrockford](https://github.com/RCrockford) for this contribution.
 
