@@ -1,4 +1,5 @@
 ### Versions
+* [Ἵππαρχος](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#%E1%BC%BD%CF%80%CF%80%CE%B1%CF%81%CF%87%CE%BF%CF%82)
 * [Hilbert](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#hilbert)
 * [Hesse](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#hesse)
 * [Ἥρων](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#%E1%BC%AD%CF%81%CF%89%CE%BD)
