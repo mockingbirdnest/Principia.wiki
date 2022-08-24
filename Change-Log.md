@@ -4,15 +4,13 @@
 
 ## Bug fixes
 
-* Due to some UI changes done in [Hilbert](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#hilbert) to the flight plan editor, the fractional digits were sometimes lost; this has been fixed by making the parsing/formatting cycle idempotent ([3407](https://github.com/mockingbirdnest/Principia/pull/3407)).
-
 * Inactive thrusters were sometimes considered in the force computation, leading to overestimations of the thrust; this has been fixed by only considering the thrusters that are active ([3419](https://github.com/mockingbirdnest/Principia/issues/3419)).  Thanks to [@RCrockford](https://github.com/RCrockford) for this contribution.
 
 * The tolerance and number of steps in the flight plan UI have been fixed to be consistent with those of the main window: the tolerance is now a power of 10 metres, and the number of steps is always a power of 4 ([3395](https://github.com/mockingbirdnest/Principia/issues/3395)).
 
 * The various axes used by Principia have been made consistent: if the active vessel is in a sufficiently Keplerian orbit, the osculating elements given by the stock game (and surfaced, e.g., by MechJeb) will roughly be consistent with the elements given by the orbit analyser ([3424](https://github.com/mockingbirdnest/Principia/pull/3424)).
 
-For more details see all [22](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2022-07-25T19:00:00..2022-08-24T18:59:59+sort%3Acreated-asc) pull requests between  Ἵππαρχος and Hilbert.
+For more details see all [22](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2022-07-26T10:00:00..2022-08-24T18:59:59+sort%3Acreated-asc) pull requests between  Ἵππαρχος and Hilbert.
 
 # [Hilbert](https://en.wikipedia.org/wiki/David_Hilbert)
 
@@ -38,7 +36,7 @@ Thanks to [@Al2Me6](https://github.com/Al2Me6) for testing several iterations le
 
 * The management of markers (periapsides, apoapsides, nodes, etc.) in the map view has been improved to fix glitches in their naming ([#2196](https://github.com/mockingbirdnest/Principia/pull/2196)) and to avoid pinned markers from disappearing as the trajectory changes ([#3157](https://github.com/mockingbirdnest/Principia/pull/3157)).
 
-For more details see all [12](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2022-06-26T16:00:00..2022-07-25T18:59:59+sort%3Acreated-asc) pull requests between Hilbert and Hesse.
+For more details see all [12](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2022-06-26T16:00:00..2022-07-26T09:59:59+sort%3Acreated-asc) pull requests between Hilbert and Hesse.
 
 # [Hesse](https://en.wikipedia.org/wiki/Otto_Hesse)
 
