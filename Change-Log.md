@@ -10,7 +10,7 @@
 
 * The various axes used by Principia have been made consistent: if the active vessel is in a sufficiently Keplerian orbit, the osculating elements given by the stock game (and surfaced, e.g., by MechJeb) will roughly be consistent with the elements given by the orbit analyser ([3424](https://github.com/mockingbirdnest/Principia/pull/3424)).
 
-For more details see all [22](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2022-07-26T10:00:00..2022-08-24T18:59:59+sort%3Acreated-asc) pull requests between  Ἵππαρχος and Hilbert.
+For more details see all [21](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2022-07-26T10:00:00..2022-08-24T18:59:59+sort%3Acreated-asc) pull requests between  Ἵππαρχος and Hilbert.
 
 # [Hilbert](https://en.wikipedia.org/wiki/David_Hilbert)
 
@@ -36,7 +36,7 @@ Thanks to [@Al2Me6](https://github.com/Al2Me6) for testing several iterations le
 
 * The management of markers (periapsides, apoapsides, nodes, etc.) in the map view has been improved to fix glitches in their naming ([#2196](https://github.com/mockingbirdnest/Principia/pull/2196)) and to avoid pinned markers from disappearing as the trajectory changes ([#3157](https://github.com/mockingbirdnest/Principia/pull/3157)).
 
-For more details see all [12](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2022-06-26T16:00:00..2022-07-26T09:59:59+sort%3Acreated-asc) pull requests between Hilbert and Hesse.
+For more details see all [14](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2022-06-26T16:00:00..2022-07-26T09:59:59+sort%3Acreated-asc) pull requests between Hilbert and Hesse.
 
 # [Hesse](https://en.wikipedia.org/wiki/Otto_Hesse)
 
