@@ -1,7 +1,5 @@
 # [Ἵππαρχος](https://en.wikipedia.org/wiki/Hipparchus)
 
-*This is a draft of the change log; Ἵππαρχος is not available yet.*
-
 ## Bug fixes
 
 * Inactive thrusters were sometimes considered in the force computation, leading to overestimations of the thrust; this has been fixed by only considering the thrusters that are active ([3419](https://github.com/mockingbirdnest/Principia/issues/3419)).  Thanks to [@RCrockford](https://github.com/RCrockford) for this contribution.
