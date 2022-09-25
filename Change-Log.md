@@ -1,3 +1,15 @@
+# [Ἵππασος](https://en.wikipedia.org/wiki/Hippasus)
+
+## Bug fixes
+
+* A memory leak identified by the developers of [KSPCommunityFixes](https://forum.kerbalspaceprogram.com/index.php?/topic/204002-18-112-kspcommunityfixes-bugfixes-and-qol-tweaks/) has been fixed by properly unregistering C# delegates ([3387](https://github.com/mockingbirdnest/Principia/issues/3387)).
+
+* The initialization of graphic meshes used to cause Unity to emit errors in debug mode; this has been fixed by initializing the meshes lazily the first time they are used ([3436](https://github.com/mockingbirdnest/Principia/issues/3436)).
+
+* When using Principia with the stock game, it would sometimes fail to stabilize the Jool system, resulting in an "apocalypse"; this has been fixed by retaining the initial rotations of celestials and using it when fingerprinting the solar system ([3438](https://github.com/mockingbirdnest/Principia/issues/3438)).
+
+For more details see all [8](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2022-08-24T19:00:00..2022-09-25T17:59:59+sort%3Acreated-asc) pull requests between Ἵππασος and  Ἵππαρχος.
+
 # [Ἵππαρχος](https://en.wikipedia.org/wiki/Hipparchus)
 
 ## Bug fixes
