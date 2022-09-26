@@ -2,6 +2,7 @@
 #### phasing
 phasage  
 фазирование  
+调相轨道  
 
 ![phasing-noodles](https://user-images.githubusercontent.com/2284290/192368943-651c5295-3cf8-4f1b-970d-5ff3f570c903.png)
 
