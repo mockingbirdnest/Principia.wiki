@@ -16,8 +16,8 @@ See [transfer](#transfer), [phasing](#phasing).
 résonance orbitale  
 орбитальный резонанс
 轨道共振  
+![resonance-noodles](https://user-images.githubusercontent.com/2284290/192370208-61c01d09-1cc5-4f91-915e-1b3796bcfc95.png)
 
-![resonance-noodles](https://user-images.githubusercontent.com/2284290/192191316-aac0c915-a6ed-4f2c-a9b0-b5445fa780d6.png)
 ![resonant-transfer-noodles](https://user-images.githubusercontent.com/2284290/192189706-9da98adb-b46d-4272-9579-a933f8839ee0.png)
 
 #### transfer orbit  
