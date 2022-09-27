@@ -1,3 +1,7 @@
+Lexique illustré des nouilles  
+Иллюстрированный словарь лапши  
+插图面条典
+
 
 #### phasing
 phasage  
