@@ -8,7 +8,7 @@ phasage
 фазирование  
 调相轨道  
 
-The process of altering the phase of an orbit whose elements are otherwise as desired, by switching to a lower (respectively higher) orbit to catch up (respectively fall back) to the desired phase. When the desired phase is that of a target vessel or celestial X, in the X–Earth–Orbit reference frame, the trajectory looks like a series of loops getting closer to X.
+The process of altering the phase of an orbit whose elements are otherwise as desired, by switching to a lower (respectively higher) orbit to catch up (respectively fall back) to the desired phase. When the orbit is about the body Y and the desired phase is that of a target vessel or celestial X orbiting Y, in the X–Y–Orbit reference frame, the trajectory looks like a series of loops getting closer to X.
 
 ![phasing-noodles](https://user-images.githubusercontent.com/2284290/192368943-651c5295-3cf8-4f1b-970d-5ff3f570c903.png)
 
