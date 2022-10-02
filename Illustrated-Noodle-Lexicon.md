@@ -30,7 +30,7 @@ résonance orbitale
 orbite synchrone  
 орбита синхронная  
 同步轨道  
-![synchronous-noodles](https://user-images.githubusercontent.com/2284290/193468055-4e172d59-5dad-490a-91cf-6f4afdb4c3e5.png)
+![synchronous-noodles](https://user-images.githubusercontent.com/2284290/193473779-76895541-759f-42df-8231-bb064b556258.png)
 
 #### transfer orbit  
 orbite de transfert  
