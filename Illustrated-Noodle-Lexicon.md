@@ -25,6 +25,13 @@ résonance orbitale
 
 ![resonant-transfer-noodles](https://user-images.githubusercontent.com/2284290/192189706-9da98adb-b46d-4272-9579-a933f8839ee0.png)
 
+
+#### synchronous orbit
+orbite synchrone  
+орбита синхронная  
+同步轨道  
+![synchronous-noodles](https://user-images.githubusercontent.com/2284290/193466487-455909b1-7115-4f09-a5b7-834fced4dfbc.png)
+
 #### transfer orbit  
 orbite de transfert  
 переходная орбита  
