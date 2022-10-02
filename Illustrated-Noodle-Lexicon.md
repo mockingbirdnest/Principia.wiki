@@ -27,12 +27,18 @@ résonance orbitale
 
 ![resonant-transfer-noodles](https://user-images.githubusercontent.com/2284290/192189706-9da98adb-b46d-4272-9579-a933f8839ee0.png)
 
+#### semisynchronous orbit
+orbite semisynchrone  
+орбита полусинхронная  
+半同步轨道  
+![semisynchronous-noodles](https://user-images.githubusercontent.com/2284290/193480085-6518db7d-8d69-4535-9473-0f00bf4ca1ac.png)
 
 #### synchronous orbit
 orbite synchrone  
 орбита синхронная  
 同步轨道  
-![synchronous-noodles](https://user-images.githubusercontent.com/2284290/193473779-76895541-759f-42df-8231-bb064b556258.png)
+![synchronous-noodles](https://user-images.githubusercontent.com/2284290/193480038-b3e74d89-73fd-4416-b3b1-de61573b1df1.png)
+
 
 #### transfer orbit  
 orbite de transfert  
