@@ -21,6 +21,11 @@ rendez-vous
 
 See [transfer](#transfer-orbit), [phasing](#phasing-orbit).
 
+#### repeat ground track
+phasage
+повторение трассы
+轨道回归
+
 #### orbital resonance
 résonance orbitale  
 орбитальный резонанс
