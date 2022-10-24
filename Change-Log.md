@@ -2,7 +2,7 @@
 
 ## User-facing features
 
-* When displaying the patched conics, only the conics relevant to the current plotting frame are displayed; this makes it easier to compare the Principia trajectories with the stock trajectories ([3441](https://github.com/mockingbirdnest/Principia/issues/3441)).
+* When patched conics are set to be displayed, which allows for comparison of the Principia trajectories with the stock trajectories, the conics are suppressed in some reference frames wherein they would then be misleading ([3441](https://github.com/mockingbirdnest/Principia/issues/3441)).
 
 For more details see all [5](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2022-09-25T18:00:00..2022-10-24T20:59:59+sort%3Acreated-asc) pull requests between Ἱππίας and Ἵππασος.
 
