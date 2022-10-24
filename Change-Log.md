@@ -2,7 +2,9 @@
 
 ## User-facing features
 
-For more details see all [8](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2022-09-25T18:00:00..2022-10-24T20:59:59+sort%3Acreated-asc) pull requests between Ἱππίας and Ἵππασος.
+* When displaying the patched conics, only the conics relevant to the current plotting frame are displayed; this makes it easier to compare the Principia trajectories with the stock trajectories ([3441](https://github.com/mockingbirdnest/Principia/issues/3441)).
+
+For more details see all [5](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2022-09-25T18:00:00..2022-10-24T20:59:59+sort%3Acreated-asc) pull requests between Ἱππίας and Ἵππασος.
 
 # [Ἵππασος](https://en.wikipedia.org/wiki/Hippasus)
 
