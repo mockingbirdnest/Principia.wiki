@@ -1,3 +1,9 @@
+# [Ἱππίας](https://en.wikipedia.org/wiki/Hippias)
+
+## User-facing features
+
+For more details see all [8](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2022-09-25T18:00:00..2022-10-24T20:59:59+sort%3Acreated-asc) pull requests between Ἱππίας and Ἵππασος.
+
 # [Ἵππασος](https://en.wikipedia.org/wiki/Hippasus)
 
 ## Bug fixes
