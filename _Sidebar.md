@@ -1,4 +1,5 @@
 ### Versions
+* [[Ἱπποκράτης](https://en.wikipedia.org/wiki/Hippocrates_of_Chios)](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#%E1%BC%B1%CF%80%CF%80%CE%BF%CE%BA%CF%81%CE%AC%CF%84%CE%B7%CF%82)
 * [Ἱππίας](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#%E1%BC%B1%CF%80%CF%80%CE%AF%CE%B1%CF%82)
 * [Ἵππασος](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#%E1%BC%BD%CF%80%CF%80%CE%B1%CF%83%CE%BF%CF%82)
 * [Ἵππαρχος](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#%E1%BC%BD%CF%80%CF%80%CE%B1%CF%81%CF%87%CE%BF%CF%82)
