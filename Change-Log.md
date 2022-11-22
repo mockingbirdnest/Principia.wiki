@@ -1,3 +1,12 @@
+# [Ἱπποκράτης](https://en.wikipedia.org/wiki/Hippocrates_of_Chios)
+
+## User-facing features
+
+## Bug fixes
+
+For more details see all [xx](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2022-10-24T21:00:00..2022-11-22T17:59:59+sort%3Acreated-asc) pull requests between Ἱπποκράτης and Ἱππίας.
+
+
 # [Ἱππίας](https://en.wikipedia.org/wiki/Hippias)
 
 ## User-facing features
