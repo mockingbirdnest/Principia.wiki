@@ -1,7 +1,5 @@
 # [Ἱπποκράτης](https://en.wikipedia.org/wiki/Hippocrates_of_Chios)
 
-*This is a draft of the change log; Ἱπποκράτης is not available yet.*
-
 ## User-facing features
 
 * Support for KSP 1.12.4 has been added: this version supports 1.8.1, 1.9.1, 1.10.1, 1.11.0, 1.11.1, 1.11.2, 1.12.2, 1.12.3, and 1.12.4.
