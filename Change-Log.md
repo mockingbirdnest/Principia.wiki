@@ -1,3 +1,15 @@
+# [l’Hôpital](https://en.wikipedia.org/wiki/Guillaume_de_l%27H%C3%B4pital)
+
+## User-facing features
+
+* Double-clicking digits in the `t initial` field of the manœvre editor used to select both digits and their unit, so typing would delete the unit along with the digits, which had to be retyped to pass validation; this has been fixed so that only the digits are selected ([3475](https://github.com/mockingbirdnest/Principia/issues/3475)).
+
+* While attempting rendezvous in a target reference frame, the flight plan would only render a limited time into the future despite setting the plan length to a large value; this has been fixed by extended the (hidden) prediction of the target vessel when the flight plan is extended ([3477](https://github.com/mockingbirdnest/Principia/issues/3477)).
+
+* The manœvre editor used to show the `+` sign in the Δv fields when their value was 0; this made it inconvenient to enter a negative Δv since the sign had to be edited separately from the value; this has been improved by not showing a sign when the value is 0 ([3480](https://github.com/mockingbirdnest/Principia/issues/3480)).
+
+For more details see all [13](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2022-11-22T18:00:00..2022-12-23T18:59:59+sort%3Acreated-asc) pull requests between l’Hôpital and Ἱπποκράτης.
+
 # [Ἱπποκράτης](https://en.wikipedia.org/wiki/Hippocrates_of_Chios)
 
 ## User-facing features
