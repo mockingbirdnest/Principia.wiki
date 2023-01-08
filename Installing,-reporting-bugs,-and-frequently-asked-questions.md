@@ -92,6 +92,10 @@ Orbital Decay and Principia are mutually incompatible.  Install one or the other
 
 PersistentRotation and Principia are mutually incompatible.  Install one or the other.  PersistentRotation is not physically correct, and the two mods would fight each other.
 
+## Blueshift users
+
+Blueshift and Principia are mutually incompatible.  Install one or the other.  Blueshift does faster-than-light travel and wants to modify the positions and trajectories of vessels without applying forces, and these changes would be immediately undone by Principia.  It also has nonphysical parts (`NaN` inertia) and parts with an id of 0, which violate the invariants expected by Principia.  
+
 # Reporting bugs
 So, you crashed, or something similarly unpleasant happened.
 
