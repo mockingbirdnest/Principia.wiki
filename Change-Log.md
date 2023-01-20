@@ -1,3 +1,7 @@
+# [Horner](https://en.wikipedia.org/wiki/William_George_Horner)
+
+For more details see all [xx](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2022-12-23T19:00:00..2023-01-20T17:59:59+sort%3Acreated-asc) pull requests between Horner and l’Hôpital.
+
 # [l’Hôpital](https://en.wikipedia.org/wiki/Guillaume_de_l%27H%C3%B4pital)
 
 ## User-facing features
