@@ -4,7 +4,7 @@
 
 * Support for KSP 1.12.5 has been added: this version supports 1.8.1, 1.9.1, 1.10.1, 1.11.0, 1.11.1, 1.11.2, 1.12.2, 1.12.3, 1.12.4, and 1.12.5.
 
-* The manœvre editor used to reject an input that had a `'` character to the left of a sign; this made it inconvenient to enter a negative Δv; this has been fixed by ignoring the `'` characters when parsing numbers ([3480](https://github.com/mockingbirdnest/Principia/issues/3480)).
+* The manœvre editor used to reject an input that had a figure space to the left of a sign; this made it inconvenient to enter a negative Δv; this has been fixed by ignoring leading figure spaces when parsing numbers ([3480](https://github.com/mockingbirdnest/Principia/issues/3480)).
 
 For more details see all [21](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2022-12-23T19:00:00..2023-01-20T17:59:59+sort%3Acreated-asc) pull requests between Horner and l’Hôpital.
 
