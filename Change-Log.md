@@ -1,3 +1,9 @@
+# [Householder](https://en.wikipedia.org/wiki/Alston_Scott_Householder)
+
+No user-visible changes in this version as we have been laying the groundwork for future improvements.  In particular, the Orbit Analyzer has been completely rewritten with the goal of making it work with celestials ([3493](https://github.com/mockingbirdnest/Principia/issues/3493)).  Please report any bug or oddity that you may encounter with orbit analysis.
+
+For more details see all [15](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2023-01-20T18:00:00..2023-02-18T19:59:59+sort%3Acreated-asc) pull requests between Householder and Horner.
+
 # [Horner](https://en.wikipedia.org/wiki/William_George_Horner)
 
 ## User-facing features
@@ -409,11 +415,11 @@ For more details see all [41](https://github.com/mockingbirdnest/Principia/pulls
 
 ## User-facing features
 
-Support for KSP 1.10.1 has been added: this version supports 1.8.1, 1.9.1, and 1.10.1.  Please note that the behaviour of Principia in the presence of comets is hard to test, so users who encounter problems when comets are present are invited to report bugs.
+* Support for KSP 1.10.1 has been added: this version supports 1.8.1, 1.9.1, and 1.10.1.  Please note that the behaviour of Principia in the presence of comets is hard to test, so users who encounter problems when comets are present are invited to report bugs.
 
 ## Bug fixes
 
-Principia used to save the prediction on scene changes.  However, the prediction could be quite large for interplanetary travel, and this could cause scene changes to take several minutes.  This has been fixed by not saving the prediction and recomputing it after a scene change.  This should make the game more responsive and should alleviate user discomfort ([#2685](https://github.com/mockingbirdnest/Principia/pull/2685)).
+* Principia used to save the prediction on scene changes.  However, the prediction could be quite large for interplanetary travel, and this could cause scene changes to take several minutes.  This has been fixed by not saving the prediction and recomputing it after a scene change.  This should make the game more responsive and should alleviate user discomfort ([#2685](https://github.com/mockingbirdnest/Principia/pull/2685)).
 
 For more details see all [37](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2020-08-15T19:00:00..2020-09-14T21:59:59+sort%3Acreated-asc) pull requests between Gateaux and Galois.
 
