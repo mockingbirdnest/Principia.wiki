@@ -1,4 +1,5 @@
 ### Versions
+* [Householder](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#householder)
 * [Horner](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#horner)
 * [l’Hôpital](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#lh%C3%B4pital)
 * [Ἱπποκράτης](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#%E1%BC%B1%CF%80%CF%80%CE%BF%CE%BA%CF%81%CE%AC%CF%84%CE%B7%CF%82)
