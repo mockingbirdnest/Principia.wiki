@@ -1,6 +1,6 @@
 # [Householder](https://en.wikipedia.org/wiki/Alston_Scott_Householder)
 
-No user-visible changes in this version as we have been laying the groundwork for future improvements.  In particular, the Orbit Analyzer has been completely rewritten with the goal of making it work with celestials ([3493](https://github.com/mockingbirdnest/Principia/issues/3493)).  Please report any bug or oddity that you may encounter with orbit analysis.
+No user-visible changes in this version as we have been laying the groundwork for future improvements.  In particular, the orbit analyser has been completely rewritten with the goal of making it work with celestials ([3493](https://github.com/mockingbirdnest/Principia/issues/3493)).  Please report any bug or oddity that you may encounter with orbit analysis.
 
 For more details see all [15](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2023-01-20T18:00:00..2023-02-18T19:59:59+sort%3Acreated-asc) pull requests between Householder and Horner.
 
