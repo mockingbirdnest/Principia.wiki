@@ -4,6 +4,8 @@
 
 ## User-facing features
 
+* Building on foundational work done in Householder, the orbit analyser is now capable of identifying sun-synchronous orbits; such an orbit must drift by less that 0.1°/day.  For performance reasons, this analysis is only performed for celestials that have a period less than 20 years (don't try to be sun-synchronous around Pluto).
+
 ## Bug fixes
 
 * Principia would sometimes become unresponsive on scene changes because of a deadlock triggered by a complex race condition between recomputing the past (so-called reanimation) and responding to user actions; this has been fixed by properly completing the pending reanimations instead of cancelling them ([3520](https://github.com/mockingbirdnest/Principia/issues/3520)).
