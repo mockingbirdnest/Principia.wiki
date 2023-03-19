@@ -2,7 +2,13 @@
 
 *This is a draft of the change log; Hurwitz is not available yet.*
 
-For more details see all [xx](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2023-02-18T20:00:00..2023-03-19T11:59:59+sort%3Acreated-asc) pull requests between Hurwitz and Householder.
+## User-facing features
+
+## Bug fixes
+
+* Principia would sometimes become unresponsive on scene changes because of a deadlock triggered by a complex race condition between recomputing the past (so-called reanimation) and responding to user actions; this has been fixed by properly completing the pending reanimations instead of cancelling them ([3520](https://github.com/mockingbirdnest/Principia/issues/3520)).
+
+For more details see all [37](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2023-02-18T20:00:00..2023-03-19T11:59:59+sort%3Acreated-asc) pull requests between Hurwitz and Householder.
 
 # [Householder](https://en.wikipedia.org/wiki/Alston_Scott_Householder)
 
