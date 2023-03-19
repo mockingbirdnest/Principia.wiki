@@ -1,4 +1,5 @@
 ### Versions
+* [Hurwitz](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#hurwitz)
 * [Householder](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#householder)
 * [Horner](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#horner)
 * [l’Hôpital](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#lh%C3%B4pital)
