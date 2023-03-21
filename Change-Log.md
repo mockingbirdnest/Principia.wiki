@@ -2,7 +2,7 @@
 
 ## User-facing features
 
-* Building on foundational work done in Householder, the orbit analyser is now capable of identifying sun-synchronous orbits.  For performance reasons, this analysis is only performed for celestials that have a period less than 20 years (don't try to be sun-synchronous around Pluto).
+* Building on foundational work done in Householder, the orbit analyser now displays the local time of the nodes, and is now capable of identifying sun-synchronous orbits.  For performance reasons, this analysis is only performed for celestials that have a period less than 20 years (don't try to be sun-synchronous around Pluto).
 
 ## Bug fixes
 
