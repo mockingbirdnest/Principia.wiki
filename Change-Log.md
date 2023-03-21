@@ -1,7 +1,5 @@
 # [Hurwitz](https://en.wikipedia.org/wiki/Adolf_Hurwitz)
 
-*This is a draft of the change log; Hurwitz is not available yet.*
-
 ## User-facing features
 
 * Building on foundational work done in Householder, the orbit analyser is now capable of identifying sun-synchronous orbits; such an orbit must drift by less that 0.1°/day.  For performance reasons, this analysis is only performed for celestials that have a period less than 20 years (don't try to be sun-synchronous around Pluto).
