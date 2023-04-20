@@ -1,4 +1,5 @@
 ### Versions
+* [Ὑπατία](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#%E1%BD%91%CF%80%CE%B1%CF%84%CE%AF%CE%B1)
 * [Hurwitz](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#hurwitz)
 * [Householder](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#householder)
 * [Horner](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#horner)
