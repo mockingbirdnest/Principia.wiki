@@ -1,3 +1,7 @@
+# [Ὑπατία](https://en.wikipedia.org/wiki/Hypatia)
+
+For more details see all [xx](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2023-03-19T12:00:00..2023-04-14T19:59:59+sort%3Acreated-asc) pull requests between Ὑπατία and Hurwitz.
+
 # [Hurwitz](https://en.wikipedia.org/wiki/Adolf_Hurwitz)
 
 ## User-facing features
