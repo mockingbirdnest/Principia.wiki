@@ -1,6 +1,12 @@
 # [Ὑπατία](https://en.wikipedia.org/wiki/Hypatia)
 
-For more details see all [xx](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2023-03-19T12:00:00..2023-04-14T19:59:59+sort%3Acreated-asc) pull requests between Ὑπατία and Hurwitz.
+## Bug fixes
+
+* Creating a flight plan would sometimes throw a `NullReferenceException`; while this didn't cause trouble, it would confuse users who look at logs or trace exceptions; this has been fixed by properly handling flight plans without burns ([#3593](https://github.com/mockingbirdnest/Principia/issues/3593)).
+
+* When extending the prediction of the target vessel during a rendezvous, Principia could trigger an integer overflow that would result in a prediction of length 0 and a crash; this has been fixed by limiting the prediction of the target vessels to 2²⁴ steps ([#3593](https://github.com/mockingbirdnest/Principia/issues/3593)).
+
+For more details see all [36](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2023-03-19T12:00:00..2023-04-14T19:59:59+sort%3Acreated-asc) pull requests between Ὑπατία and Hurwitz.
 
 # [Hurwitz](https://en.wikipedia.org/wiki/Adolf_Hurwitz)
 
