@@ -1,3 +1,15 @@
+# [ابن الهيثم](https://en.wikipedia.org/wiki/Ibn_al-Haytham)
+
+## User-facing features
+
+* After about a year of development, a new reference frame, the rotating-pulsating reference frame, has been added.  In this frame, the direction *and distance* between a pair of bodies is kept constant.  In addition, the equipotentials around the Lagrange points are drawn.  This makes it possible to plan trajectories to reach these points, or to effect low-energy transfers.  ([#3358](https://github.com/mockingbirdnest/Principia/issues/3358))
+
+## Bug fixes
+
+* The computation of the angular velocity and angular acceleration of vessels in some reference frames has been incorrect since the inception of Principia, due to a confusion between spin and orbital motion; as a consequence, the laws of physics would not work the same in these frames as in inertial frames; this would manifest itself in small errors in trajectory plotting and in the Frenet frame ([#3615](https://github.com/mockingbirdnest/Principia/issues/3615)).
+
+For more details see all [35](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2023-04-14T20:00:00..2023-05-18T12:59:59+sort%3Acreated-asc) pull requests between ابن الهيثم and Ὑπατία.
+
 # [Ὑπατία](https://en.wikipedia.org/wiki/Hypatia)
 
 ## Bug fixes
