@@ -4,6 +4,8 @@
 
 * After about a year of development, a new reference frame, the rotating-pulsating reference frame, has been added.  In this frame, the direction *and distance* between a pair of bodies is kept constant.  In addition, the equipotentials around the Lagrange points are drawn.  This makes it possible to plan trajectories to reach these points, or to effect low-energy transfers.  ([#3358](https://github.com/mockingbirdnest/Principia/issues/3358))
 
+![A tiny correction achieves ballistic capture.](https://i.imgur.com/iTIMj0L.gif)
+
 ## Bug fixes
 
 * The computation of the angular velocity and angular acceleration of vessels in some reference frames has been incorrect since the inception of Principia, due to a confusion between spin and orbital motion; as a consequence, the laws of physics would not work the same in these frames as in inertial frames; this would manifest itself in small errors in trajectory plotting and in the Frenet frame ([#3615](https://github.com/mockingbirdnest/Principia/issues/3615)).
