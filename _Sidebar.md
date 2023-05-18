@@ -1,4 +1,5 @@
 ### Versions
+* [ابن الهيثم](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#%D8%A7%D8%A8%D9%86-%D8%A7%D9%84%D9%87%D9%8A%D8%AB%D9%85)
 * [Ὑπατία](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#%E1%BD%91%CF%80%CE%B1%CF%84%CE%AF%CE%B1)
 * [Hurwitz](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#hurwitz)
 * [Householder](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#householder)
