@@ -4,7 +4,7 @@
 
 * After about a year of development, a new reference frame, the rotating-pulsating reference frame, has been added.  In this frame, the direction *and distance* between a pair of bodies is kept constant.  In addition, the equipotentials around the Lagrange points are drawn.  This makes it possible to plan trajectories to reach these points, or to effect low-energy transfers.  ([#3358](https://github.com/mockingbirdnest/Principia/issues/3358))
 
-The following animation by @al2me6 demonstrates this: with only a tiny course correction, the trajectory goes from entering through L₂ and exiting through L₁ to a ballistic capture into the Moon’s potential well:
+The following animation by [@al2me6](https://github.com/al2me6) demonstrates this: with only a tiny course correction, the trajectory goes from entering through L₂ and exiting through L₁ to a ballistic capture into the Moon’s potential well:
 
 ![A ballistic capture around the Moon.](https://i.imgur.com/qtTE4ql.gif)
 
