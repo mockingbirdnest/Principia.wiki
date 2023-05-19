@@ -8,6 +8,8 @@
 
   ![A ballistic capture around the Moon.](https://i.imgur.com/qtTE4ql.gif)
 
+  (You may want to zoom on this picture to see the equipotentials; they are less visible in this picture than in the real game.)
+
 ## Bug fixes
 
 * The computation of the angular velocity and angular acceleration of vessels in some reference frames has been incorrect since the inception of Principia, due to a confusion between spin and orbital motion; as a consequence, the laws of physics would not work the same in these frames as in inertial frames; this would manifest itself in small errors in trajectory plotting and in the Frenet frame ([#3615](https://github.com/mockingbirdnest/Principia/issues/3615)).
