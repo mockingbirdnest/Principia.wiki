@@ -6,9 +6,9 @@
 
   The following animation by [@al2me6](https://github.com/al2me6) demonstrates this: with only a tiny course correction, the trajectory goes from entering through L₂ and exiting through L₁ to a ballistic capture into the Moon’s potential well:
 
-  ![A ballistic capture around the Moon.](https://i.imgur.com/qtTE4ql.gif)
+  ![A ballistic capture around the Moon.](https://i.imgur.com/nt5goe6.gif)
 
-  (You may want to zoom on this picture to see the equipotentials; they are less visible in this picture than in the real game.)
+  <!--(You may want to zoom on this picture to see the equipotentials; they are less visible in this picture than in the real game.)-->
 
 ## Bug fixes
 
