@@ -16,7 +16,7 @@
 
 ## Known issues
 
-* The release name, being in Arabic, is written right-to-left. KSP doesn't know how to do such an advanced thing, so it shows up inverted in the UI. Apologies to Arabic speakers. (We had the same problem with release names in Hebrew and in Farsi in the past.)
+* The release name, being in Arabic, is written right-to-left. KSP doesn't know how to do such an advanced thing, so it shows up inverted in the UI. Apologies to Arabic speakers. (We had the same problem with release names in Hebrew and Farsi in the past.)
 
 For more details see all [35](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2023-04-14T20:00:00..2023-05-18T12:59:59+sort%3Acreated-asc) pull requests between ابن الهيثم and Ὑπατία.
 
