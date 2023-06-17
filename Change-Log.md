@@ -1,3 +1,15 @@
+# [伊藤](https://en.wikipedia.org/wiki/Kiyosi_It%C3%B4)
+
+## User-facing features
+
+* When computing equipotentials, Principia now includes in the primary celestials all those that are inside the orbit of the secondary; this yields much better results for the outer planets ([#3646](https://github.com/mockingbirdnest/Principia/pull/3646)).
+
+* When computing equipotentials, Principia used to repeatedly compute, at the same point in time, the position, velocity, acceleration, and jerk of the barycentre of the primary and secondary celestial; this is now avoided by using a cache, resulting in a speed-up of 6× for the Earth-Moon frame and 100× for the Sun-Neptune frame ([#3675](https://github.com/mockingbirdnest/Principia/pull/3675)).
+
+* Principia used to emit an `error 4` in cases where the flight plan could not be computed to the desired length; the error message has been improved ([#3658](https://github.com/mockingbirdnest/Principia/pull/3658)).
+
+For more details see all [24](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2023-05-20T13:00:00..2023-06-17T14:59:59+sort%3Acreated-asc) pull requests between 伊藤 and ابن الهيثم.
+
 # [ابن الهيثم](https://en.wikipedia.org/wiki/Ibn_al-Haytham)
 
 ## User-facing features
