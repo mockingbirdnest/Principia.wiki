@@ -55,16 +55,9 @@ Any mod that tries to move vessels or otherwise change orbits either (1) without
 Many mods do that, and they are as a consequence all incompatible with Principia.  We document some high-profile incompatibilities below, but we cannot really know about all of them.  Mod users are advised to think about possible incompatibilities when using multiple mods.
 
 ## RealSolarSystem users
-Principia comes with initial state and gravity models configs for all celestial bodies in RealSolarSystem as of 2016-08-22. Moreover, initial states and gravity models are provided for the following celestials from pozine's *RSS Planets & Moons expanded*:
-- Titania
-- Oberon
-- Ariel
-- Umbriel
-- Miranda
-- Ceres
-- Vesta (fresh data from the Dawn mission :smiley:).
+Principia comes with initial state and gravity models configs for all celestial bodies in RealSolarSystem as of 2023-06-22.
 
-*No other celestial bodies are supported*, so if you do install pozine's pack, make sure you remove all other bodies: if RealSolarSystem is installed and unsupported celestials are found, the game will crash. This means that you must remove them from the `RSS Planets & Moons.cfg` file, as well as remove their respective folders. You should probably remove their textures too, to reduce memory usage.
+*No other celestial bodies are supported*: if RealSolarSystem is installed and unsupported celestials are found (for instance, coming from an extension pack), the game will crash.
 
 ## Kopernicus or Parallax users
 If you are trying to build your own solar system, you might run into stability problems. This manifests itself by a pop-up message like "Apocalypse occurred at..." and an error in the logs.  To solve the problem, you might need to simulate your solar system in an external tool and find its regions of stability.
