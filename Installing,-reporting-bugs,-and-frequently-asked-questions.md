@@ -55,7 +55,7 @@ Any mod that tries to move vessels or otherwise change orbits either (1) without
 Many mods do that, and they are as a consequence all incompatible with Principia.  We document some high-profile incompatibilities below, but we cannot really know about all of them.  Mod users are advised to think about possible incompatibilities when using multiple mods.
 
 ## RealSolarSystem users
-Principia comes with initial state and gravity models configs for all celestial bodies in RealSolarSystem as of 2023-06-22.
+Principia comes with initial state and gravity models configs for all celestial bodies in RealSolarSystem as of 2023-06-22, plus Eris.
 
 *No other celestial bodies are supported*: if RealSolarSystem is installed and unsupported celestials are found (for instance, coming from an extension pack), the game will crash.
 
