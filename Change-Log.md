@@ -1,3 +1,15 @@
+# [岩澤](https://en.wikipedia.org/wiki/Kenkichi_Iwasawa)
+
+## User-facing features
+
+* The manœuvre markers (specifically their Frenet trihedra) are now draggable; this makes it possible to quickly move them in time to some position along the orbit and is more consistent with the stock behaviour; fine-tuning should be done as usual with the burn editor ([#3692](https://github.com/mockingbirdnest/Principia/pull/3692)).  Thanks to [@al2me6](https://github.com/al2me6) for this contribution.
+
+## Bug fixes
+
+* The `Max history length` slider used to have a large "dead zone" where moving the slider had no effect; this has been improved by reducing the size of that dead zone ([#3710](https://github.com/mockingbirdnest/Principia/pull/3710)).
+
+For more details see all [27](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2023-06-17T15:00:00..2023-07-15T22:59:59+sort%3Acreated-asc) pull requests between 岩澤 and 伊藤.
+
 # [伊藤](https://en.wikipedia.org/wiki/Kiyosi_It%C3%B4)
 
 ## User-facing features
