@@ -145,7 +145,7 @@ It should really be Minmus-(Kerbin-Mun barycentre), but surprisingly, yes! As fa
 ## Why can't I get a stable trajectory around the Ike-Duna L<sub>4</sub> or L<sub>5</sub> points?
 Ike is too big (or duna is too small).
 
-## Can I get into heliosynchronous orbits (RSS)?
+## Can I get into sunsynchronous orbits (RSS)?
 Yes, see for instance https://goo.gl/photos/6AQCcNyskfsHG9xF7.
 
 ## Can I get into молния orbits (RSS)?
