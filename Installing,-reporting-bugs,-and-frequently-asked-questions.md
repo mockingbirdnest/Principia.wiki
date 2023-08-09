@@ -194,8 +194,7 @@ It would hardly improve performance and it would be messy to implement. This is 
 ## I'm using a custom solar system mod, why isn't it stable?
 It all depends on whether your system was sanely designed. If it has 50 Duna-sized planets orbiting a Jool-sized body, many of these are going to interplanetary space today.
 
-## Couldn't you gain performance by ignoring the influence of far-away bodies or by using a nonsymplectic integrator instead
-We have thought about these options, and we will implement those that might yield improvements in due time in order to get as much accuracy as we can out of a given computational cost.
+## Couldn't you gain performance by ignoring the influence of far-away bodies or by using a nonsymplectic integrator instead?We have thought about these options, and we will implement those that might yield improvements in due time in order to get as much accuracy as we can out of a given computational cost.
 
 ## What is oblateness / *J*<sub>2</sub> / *C*<sub>2</sub><sup>0</sup>?
 The Earth is not a point mass nor a homogeneous sphere: it is an extended body. This has an effect on its gravitational field [that can be described by coefficients corresponding to spherical harmonics](https://en.wikipedia.org/wiki/Geopotential_model#The_deviations_of_Earth.27s_gravitational_field_from_that_of_a_homogeneous_sphere). Notably, the earth has an equatorial bulge, which corresponds to the *J*<sub>2</sub> coefficient---the *J*<sub>2</sub> coefficient can be referred to in terms of the related *C*<sub>2</sub><sup>0</sup> coefficient, for more details see [this NASA page](http://gracetellus.jpl.nasa.gov/data/J2/).
