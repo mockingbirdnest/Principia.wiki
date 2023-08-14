@@ -1,3 +1,13 @@
+# [Jacobi](https://en.wikipedia.org/wiki/Carl_Gustav_Jacob_Jacobi)
+
+## User-facing features
+
+* A pinnable hover tooltip is displayed when the cursor is hovered over a manœuvre marker, emulating the stock KSP node markers; when manœuvre markers overlap stock node markers, manœuvre markers take precedence for hovering [#3716](https://github.com/mockingbirdnest/Principia/pull/3716).  Thanks to [@al2me6](https://github.com/al2me6) for this contribution and the next item.
+
+* When a manœuvre marker is single-clicked, the flight planner opens to the corresponding burn editor [#3716](https://github.com/mockingbirdnest/Principia/pull/3716).
+
+For more details see all [17](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2023-07-15T23:00:00..2023-08-14T22:59:59+sort%3Acreated-asc) pull requests between Jacobi and 岩澤.
+
 # [岩澤](https://en.wikipedia.org/wiki/Kenkichi_Iwasawa)
 
 ## User-facing features
