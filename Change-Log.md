@@ -1,3 +1,9 @@
+# [Jensen](https://en.wikipedia.org/wiki/Johan_Jensen_(mathematician))
+
+No user-visible changes in this version as we have been laying the groundwork for a mechanism that would help optimize burns to meet certain criteria.
+
+For more details see all [16](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2023-08-14T23:00:00..2023-09-11T21:59:59+sort%3Acreated-asc) pull requests between Jensen and Jacobi.
+
 # [Jacobi](https://en.wikipedia.org/wiki/Carl_Gustav_Jacob_Jacobi)
 
 ## User-facing features
