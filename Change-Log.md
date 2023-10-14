@@ -6,7 +6,7 @@
 
 ## Known issues
 
-The release name, being in Ancient Egyptian, is written in a nonlinear manner. KSP doesn't know how to do such an advanced thing, so it shows up flat in the UI. Apologies to the speakers of Ancient Egyptian.
+The release name, being in Ancient Egyptian, is written using hieroglyphs. KSP doesn't know how to do such an advanced thing, so that name completely disappears from the UI. Apologies to the speakers of Ancient Egyptian.
 
 For more details see all [12](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2023-09-11T22:00:00..2023-10-14T13:59:59+sort%3Acreated-asc) pull requests between 𓇹𓄟𓋴𓏲 and Jensen.
 
