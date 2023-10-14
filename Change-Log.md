@@ -1,3 +1,15 @@
+# [𓇹𓄟𓋴𓏲](https://en.wikipedia.org/wiki/Ahmes)
+
+## Bug fixes
+
+* Principia used to emit an `error 4` in cases where the flight plan could not be computed to the desired length; the error message has been improved (this time for real) ([#3778](https://github.com/mockingbirdnest/Principia/pull/3778)).
+
+## Known issues
+
+The release name, being in Ancient Egyptian, is written in a nonlinear manner. KSP doesn't know how to do such an advanced thing, so it shows up flat in the UI. Apologies to the speakers of Ancient Egyptian.
+
+For more details see all [12](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2023-09-11T22:00:00..2023-10-14T13:59:59+sort%3Acreated-asc) pull requests between 𓇹𓄟𓋴𓏲 and Jensen.
+
 # [Jensen](https://en.wikipedia.org/wiki/Johan_Jensen_(mathematician))
 
 No user-visible changes in this version as we have been laying the groundwork for a mechanism that would help optimize burns to meet certain criteria.
