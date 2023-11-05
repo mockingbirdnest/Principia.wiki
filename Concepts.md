@@ -162,6 +162,25 @@ Checking `Inertially fixed` causes the direction of the burn to be inertially fi
 
 All the sliders in the flight plan editor are exponential sliders: the farther to the left (or right) you drag them the bigger effect they have on the quantity that you are tuning. This makes it possible to enter large quantities (by dragging far to the left or right) while retaining the option to do fine tuning (by dragging very little away from the midpoint).
 
+## Manœuver optimization
+
+*Manœuver optimization is not available yet.*
+
+Principia provides tooling to help fine-tune a flyby of a celestial:
+* First, a plotting frame must be selected whose centre is the celestial for which you want to find a flyby.  For instance, it could be Mün-Kerbin-Orbit (MKO) for a flyby of the Mün.  This causes the optimization parameters to be displayed in the flight planner thus:
+
+  ![optim1](https://github.com/mockingbirdnest/Principia/assets/7423020/05e68a3e-b026-4a94-9f90-e320b737aff7)
+
+* In the optimization parameters panel, enter the desired altitude of the flyby.  Optionally, you can also choose the inclination of the flyby; if you don't care about the inclination, click the `On` button and it will turn into `Off`.
+
+* Then, you must adjust by hand a manœuvre that is reasonably close to the desired flyby.  What is "reasonably close" depends on the problem at hand, but you must be aware that Principia only performs a local optimization, so if your manœuvre is too far off, it may not find a solution.
+
+* Finally, click the `Optimize` button on the manœuvre that you want to fine-tune:
+
+  ![optim2](https://github.com/mockingbirdnest/Principia/assets/7423020/0fd79941-fe14-48ec-89ff-da1c311b4820)
+
+Principia then tries to adjust the intensity, timing, and direction of the manœuvre to get closer to the desired altitude and inclination.  It also tries to minimize Δv subject to the other constraints.  This process may take some time, during which the best flight plan found so far is displayed.  Note that the entire process is completely best-effort, and Principia may not be able to find a solution (in which case it leaves the manœuvre unchanged) or may find a bogus solution (e.g., one with a very high Δv).  When optimization is successful, though, it avoids spending significant time fiddling with minute corrections in the manœuvre.
+
 ## Terminology
 
 Veteran players of stock KSP will be familiar with the terms *prograde*, *retrograde*, *radial*, and *normal*. This terminology makes sense for conics: prograde is a standard term, the next vector is the orthogonalisation of the inward radial vector (towards the planet), the third vector is normal to the orbital plane.
