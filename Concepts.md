@@ -162,9 +162,9 @@ Checking `Inertially fixed` causes the direction of the burn to be inertially fi
 
 All the sliders in the flight plan editor are exponential sliders: the farther to the left (or right) you drag them the bigger effect they have on the quantity that you are tuning. This makes it possible to enter large quantities (by dragging far to the left or right) while retaining the option to do fine tuning (by dragging very little away from the midpoint).
 
-## Manœuver optimization
+## Manœuvre optimization
 
-*Manœuver optimization is not available yet.*
+*Manœuvre optimization is not available yet.*
 
 Principia provides tooling to help fine-tune a flyby of a celestial:
 * First, a plotting frame must be selected whose centre is the celestial for which you want to find a flyby.  For instance, it could be Mün-Kerbin-Orbit (MKO) for a flyby of the Mün.  This causes the optimization parameters to be displayed in the flight planner thus:
