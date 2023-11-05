@@ -75,6 +75,14 @@ For the same reason, Principia offers a choice of *plotting frame* that you can 
     This frame is useful for when your vessel is close to a celestial, but the direction of another celestial is important: for instance, if you are in low Earth orbit but must orient your solar panels towards the Sun.
 Another application is heliosynchronous orbits: in the Geocentric Solar Ecliptic (the Earth-specific term for Earth-Sun-Orbit) reference frame, the terminator does not move, and a heliosynchronous orbit is one that does not drift in that frame. This frame may also be useful for navigation around Lagrangian points L<sub>1</sub> and L<sub>2</sub> thanks to their proximity to the smaller celestial.
 
+* Reference frame fixing the centre of two celestials and the plane of their orbit (e.g., Moon-Earth Lagrange, MEL)
+
+    Selecting this reference frame causes equipotential lines around the Lagrange points of the two celestials to be drawn, using the colour of the primary celestial.
+
+    A frame that rotates to keep the line between the two celestials fixed *and their distance constant*.  This is the only frame that "pulsates", i.e., doesn't display actual physical distances but adjusts the unit of length to keeps celestials fixed irrespective of the eccentricity of their orbit.  This is useful because, in first approximation, the Lagrange points are fixed in that frame (in reality they move a bit because of the influence of distant celestials, so the situation is not as clean as in textbooks).  Doing physics in such a frame is difficult, and therefore it cannot be used as a manœuvre frame, but only as a plotting frame to display trajectories.  Technically this frame is conformal, meaning that, although it doesn't represent physical distances accurately, it does represent angles accurately.  Note that, if the second celestial has satellites, the point that is maintained fixed is the *barycentre* of that system; this makes a difference in systems like Pluto-Charon where the barycentre lies outside of Pluto.
+
+   This frame is useful for planning trajectories to the Lagrange points or for low-energy transfers.
+
 * Reference frame fixing the target vessel, the plane of its orbit around a celestial, and the line between them (e.g., Target Earth Orbit, Tgt EO)
 
    This reference frame is only available if you have a target vessel. You select can select it using the plotting frame selector or by setting the speed display of the navball to target mode. This reference frame is only used for plotting and cannot be used to specify a manœuvre. Take the case where the selected vessel is the International Space Station and the celestial is the Earth. The Space Station will appear immobile and the Earth will stay in the same direction, wobbling up and down below the Space Station by about 10 kilometers over the course of an orbit.
