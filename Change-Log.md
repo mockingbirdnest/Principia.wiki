@@ -12,6 +12,8 @@
 
 * For orbits that are very smooth, the `+1 nodal revolution` button of the flight planner would sometimes move the manœuvre towards the *past* because it would compute a *negative* value for the nodal period; this has been fixed by ensuring that the adaptive integrator step does not get so long that it skips multiple periods ([#3569](https://github.com/mockingbirdnest/Principia/issues/3569)).
 
+* When using stock aerodynamics (as opposed to FAR/FARc) vessels would sometimes spin out of control during reentry.  This was first reported in May 2020 but we were never able to determine the root cause.  It was reported again recently on a simpler test case, and we finally discovered that we were missing the application of the `angularDrag` computed by KSP.  Properly applying it fixes wild spins.  ([#2519](https://github.com/mockingbirdnest/Principia/issues/2519), [#3697](https://github.com/mockingbirdnest/Principia/issues/3697).)
+
 For more details see all [15](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2023-10-14T14:00:00..2023-11-11T13:59:59+sort%3Acreated-asc) pull requests between 賈憲 and 𓇹𓄟𓋴𓏲.
 
 # [𓇹𓄟𓋴𓏲](https://en.wikipedia.org/wiki/Ahmes)
