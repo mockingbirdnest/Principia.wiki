@@ -1,3 +1,7 @@
+# [賈憲](https://en.wikipedia.org/wiki/Jia_Xian)
+
+For more details see all [15](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2023-10-14T14:00:00..2023-11-11T13:59:59+sort%3Acreated-asc) pull requests between 賈憲 and 𓇹𓄟𓋴𓏲.
+
 # [𓇹𓄟𓋴𓏲](https://en.wikipedia.org/wiki/Ahmes)
 
 ## Bug fixes
