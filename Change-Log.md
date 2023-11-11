@@ -10,6 +10,8 @@
 
 * Principia would sometimes crash when deleting a duplicated flight plan; this has been fixed by properly isolating the coast analysers between the flight plans ([#3782](https://github.com/mockingbirdnest/Principia/issues/3782)).
 
+* For orbits that are very smooth, the `+1 nodal revolution` button of the flight planner would sometimes move the manœuvre towards the *past* because it would compute a *negative* value for the nodal period; this has been fixed by ensuring that the adaptive integrator step does not get so long that it skips multiple periods ([#3569](https://github.com/mockingbirdnest/Principia/issues/3569)).
+
 For more details see all [15](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2023-10-14T14:00:00..2023-11-11T13:59:59+sort%3Acreated-asc) pull requests between 賈憲 and 𓇹𓄟𓋴𓏲.
 
 # [𓇹𓄟𓋴𓏲](https://en.wikipedia.org/wiki/Ahmes)
