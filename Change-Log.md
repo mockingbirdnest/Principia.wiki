@@ -4,6 +4,8 @@
 
 ## User-facing features
 
+* Principia now includes a mechanism for local optimization of manœuvre that helps with tuning flybys.  The user can specify in the flight planner the desired altitude and (optionally) inclination of a flyby.  Starting from a manœuvre that provides a reasonably good trajectory, The optimizer then attempts to tune the manœuvre to reach (or approach) the altitude and inclination, while minimizing Δv.  This is entirely best-effort and the optimizer may not be able to do anything useful, but when it does is saves the work of tweaking the manœuvre by hand.  See the [documentation](https://github.com/mockingbirdnest/Principia/wiki/Concepts#man%C5%93uvre-optimization) for details.  ([#3681](https://github.com/mockingbirdnest/Principia/issues/3681).)
+
 ## Bug fixes
 
 * In circumstances where the position of celestials was not computed far enough in the future, Principia could display in the flight planner the unhelpful "error 4" message, or the barely more helpful message "try repeatedly increasing and shortening the flight plan a bit".  This has been fixed by asynchronously computing the future position of celestials, and asking the user to "wait for a few moments" while that computation happens.  ([#3483](https://github.com/mockingbirdnest/Principia/issues/3483).)
