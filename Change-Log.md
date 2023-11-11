@@ -1,5 +1,15 @@
 # [賈憲](https://en.wikipedia.org/wiki/Jia_Xian)
 
+*This is a draft of the change log; 賈憲 is not available yet.*
+
+## User-facing features
+
+## Bug fixes
+
+* In circumstances where the position of celestials was not computed far enough in the future, Principia could display in the flight planner the unhelpful "error 4" message, or the barely more helpful message "try repeatedly increasing and shortening the flight plan a bit".  This has been fixed by asynchronously computing the future position of celestials, and asking the user to "wait for a few moments" while that computation happens.  ([#3483](https://github.com/mockingbirdnest/Principia/issues/3483).)
+
+* Principia would sometimes crash when deleting a duplicated flight plan; this has been fixed by properly isolating the coast analysers between the flight plans ([#3782](https://github.com/mockingbirdnest/Principia/issues/3782)).
+
 For more details see all [15](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2023-10-14T14:00:00..2023-11-11T13:59:59+sort%3Acreated-asc) pull requests between 賈憲 and 𓇹𓄟𓋴𓏲.
 
 # [𓇹𓄟𓋴𓏲](https://en.wikipedia.org/wiki/Ahmes)
