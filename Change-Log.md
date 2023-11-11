@@ -4,7 +4,7 @@
 
 ## User-facing features
 
-* Principia now includes a mechanism for local optimization of manœuvre that helps with tuning flybys.  The user can specify in the flight planner the desired altitude and (optionally) inclination of a flyby.  Starting from a manœuvre that provides a reasonably good trajectory, The optimizer then attempts to tune the manœuvre to reach (or approach) the altitude and inclination, while minimizing Δv.  This is entirely best-effort and the optimizer may not be able to do anything useful, but when it does is saves the work of tweaking the manœuvre by hand.  See the [documentation](https://github.com/mockingbirdnest/Principia/wiki/Concepts#man%C5%93uvre-optimization) for details.  ([#3681](https://github.com/mockingbirdnest/Principia/issues/3681).)
+* Principia now includes a mechanism for local optimization of manœuvres that helps with tuning flybys.  The user can specify in the flight planner the desired altitude and (optionally) inclination of a flyby.  Starting from a reasonably good trajectory, the optimizer then attempts to tune the manœuvre to reach (or approach) the target altitude and inclination, while minimizing Δv.  This is entirely best-effort and the optimizer may not be able to do anything useful, but when it does it saves the work of tweaking the manœuvre by hand.  See the [documentation](https://github.com/mockingbirdnest/Principia/wiki/Concepts#man%C5%93uvre-optimization) for details.  ([#3681](https://github.com/mockingbirdnest/Principia/issues/3681).)
 
 ## Bug fixes
 
@@ -12,7 +12,7 @@
 
 * Principia would sometimes crash when deleting a duplicated flight plan; this has been fixed by properly isolating the coast analysers between the flight plans ([#3782](https://github.com/mockingbirdnest/Principia/issues/3782)).
 
-* For orbits that are very smooth, the `+1 nodal revolution` button of the flight planner would sometimes move the manœuvre towards the *past* because it would compute a *negative* value for the nodal period; this has been fixed by ensuring that the adaptive integrator step does not get so long that it skips multiple periods ([#3569](https://github.com/mockingbirdnest/Principia/issues/3569)).
+* For orbits that are very smooth, the `+1 nodal revolution` button of the flight planner would sometimes move the manœuvre towards the *past* because it would compute a negative value for the nodal period; this has been fixed by ensuring that the adaptive integrator's step does not get so long that it skips multiple periods ([#3569](https://github.com/mockingbirdnest/Principia/issues/3569)).
 
 * When using stock aerodynamics (as opposed to FAR/FARc) vessels would sometimes spin out of control during reentry.  This was first reported in May 2020 but we were never able to determine the root cause.  It was reported again recently on a simpler test case, and we finally discovered that we were missing the application of the `angularDrag` computed by KSP.  Properly applying it fixes wild spins.  ([#2519](https://github.com/mockingbirdnest/Principia/issues/2519), [#3697](https://github.com/mockingbirdnest/Principia/issues/3697).)
 
