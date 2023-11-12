@@ -1,4 +1,5 @@
 ### Versions
+* [賈憲](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#%E8%B3%88%E6%86%B2)
 * [𓇹𓄟𓋴𓏲](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#%F0%93%87%B9%F0%93%84%9F%F0%93%8B%B4%F0%93%8F%B2)
 * [Jensen](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#jensen)
 * [Jacobi](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#jacobi)
