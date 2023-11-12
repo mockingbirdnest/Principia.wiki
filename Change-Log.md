@@ -1,7 +1,5 @@
 # [賈憲](https://en.wikipedia.org/wiki/Jia_Xian)
 
-*This is a draft of the change log; 賈憲 is not available yet.*
-
 ## User-facing features
 
 * Principia now includes a mechanism for local optimization of manœuvres that helps with tuning flybys.  The user can specify in the flight planner the desired altitude and (optionally) inclination of a flyby.  Starting from a reasonably good trajectory, the optimizer then attempts to tune the manœuvre to reach (or approach) the target altitude and inclination, while minimizing Δv.  This is entirely best-effort and the optimizer may not be able to do anything useful, but when it does it saves the work of tweaking the manœuvre by hand.  See the [documentation](https://github.com/mockingbirdnest/Principia/wiki/Concepts#man%C5%93uvre-optimization) for details.  ([#3681](https://github.com/mockingbirdnest/Principia/issues/3681).)
