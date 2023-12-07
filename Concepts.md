@@ -164,8 +164,6 @@ All the sliders in the flight plan editor are exponential sliders: the farther t
 
 ## Manœuvre optimization
 
-*Manœuvre optimization is not available yet.*
-
 Principia provides tooling to help fine-tune a flyby of a celestial:
 * First, a plotting frame must be selected whose centre is the celestial for which you want to find a flyby.  For instance, it could be Mün-Kerbin-Orbit (MKO) for a flyby of the Mün.  This causes the optimization parameters to be displayed in the flight planner thus:
 
