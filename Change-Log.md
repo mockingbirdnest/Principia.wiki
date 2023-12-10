@@ -4,11 +4,13 @@ For more details see all [15](https://github.com/mockingbirdnest/Principia/pulls
 
 ## User-facing features
 
-* Principia used to consume lots of CPU when vessels with a high part count were loaded.  This has been improved by optimizing code and data structures in both the C++ and the C# code.  Notably, disabling Unity's `autoSyncTransforms` resulted in huge savings.  Thanks to [@gotmachine](https://github.com/gotmachine) for suggesting this and other improvements.
+* Principia used to consume lots of CPU when vessels with a high part count were loaded.  This has been improved by optimizing code and data structures in both the C++ and the C# code.  Notably, disabling Unity's `autoSyncTransforms` resulted in huge savings.  Thanks to [@gotmachine](https://github.com/gotmachine) for suggesting this and other improvements.  ([#3230](https://github.com/mockingbirdnest/Principia/issues/3230).)
 
 ## Bug fixes
 
 * Principia used to crash if, during a rendezvous, the target vessel disappeared (e.g., because it was destroyed); this has been fixed by being more defensive in the computation of the closest approach markers ([#3636](https://github.com/mockingbirdnest/Principia/issues/3636)).
+
+* Flight plan rebasing was broken when optimization was introduced; also, the `Inertially fixed` toggle was not obeyed during optimization.  This has been fixed by rebuilding the optimizer object whenever the flight plan is changed by a user action.  ([#3806](https://github.com/mockingbirdnest/Principia/issues/3806).)
 
 # [賈憲](https://en.wikipedia.org/wiki/Jia_Xian)
 
