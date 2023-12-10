@@ -1,3 +1,15 @@
+# [Jordan](https://en.wikipedia.org/wiki/Camille_Jordan)
+
+For more details see all [15](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2023-11-11T14:00:00..2023-12-10T12:59:59+sort%3Acreated-asc) pull requests between Jordan and 賈憲.
+
+## User-facing features
+
+* Principia used to consume lots of CPU when vessels with a high part count were loaded.  This has been improved by optimizing code and data structures in both the C++ and the C# code.  Notably, disabling Unity's `autoSyncTransforms` resulted in huge savings.  Thanks to [@gotmachine](https://github.com/gotmachine) for suggesting this and other improvements.
+
+## Bug fixes
+
+* Principia used to crash if, during a rendezvous, the target vessel disappeared (e.g., because it was destroyed); this has been fixed by being more defensive in the computation of the closest approach markers ([#3636](https://github.com/mockingbirdnest/Principia/issues/3636)).
+
 # [賈憲](https://en.wikipedia.org/wiki/Jia_Xian)
 
 ## User-facing features
