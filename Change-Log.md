@@ -1,3 +1,15 @@
+# [Julia](https://en.wikipedia.org/wiki/Gaston_Julia)
+
+## Bug fixes
+
+* Principia would crash when deleting a flight plan immediately after creating it; this has been fixed by not creating a flight optimizer on deletion ([#3819](https://github.com/mockingbirdnest/Principia/issues/3819)).
+
+* The flight plan orbit analyzer would sometimes disappear or show an empty window; this has been fixed by correctly sharing flight plans among optimizers ([#3821](https://github.com/mockingbirdnest/Principia/issues/3821)).
+
+* Principia would sometimes crash when computing the point where the prediction collides with a celestial; this was due to a confusion between latitude and longitude in the evaluation of the terrain altitude, and has been fixed ([#3826](https://github.com/mockingbirdnest/Principia/issues/3826)).
+
+For more details see all [15](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2023-12-10T13:00:00..2024-01-10T17:29:59+sort%3Acreated-asc) pull requests between Julia and Jordan.
+
 # [Jordan](https://en.wikipedia.org/wiki/Camille_Jordan)
 
 ## User-facing features
