@@ -70,10 +70,9 @@ For the same reason, Principia offers a choice of *plotting frame* that you can 
 
     Selecting this reference frame as the plotting frame sets the navball speed display to orbit mode.
 
-    A frame similar to the previous one, except that instead of pinning the barycentre of two celestials, it pins the centre of one of the celestials. In the case of the Earth and the Moon, the Moon will appear immobile and the Earth will stay in a fixed direction, although its distance will vary a bit over time (due to the eccentricity of its orbit). The distant stars, the Sun and all other celestials will appear to move around.
+    This plotting frame is pinned on the centre of the orbiting celestial and the line between the celestials appears immobile. In the case of the Earth and the Moon, the Moon will appear immobile and the Earth will stay in a fixed direction, although its distance will vary a bit over time (due to the eccentricity of its orbit). The distant stars, the Sun and all other celestials will appear to move around.
 
-    This frame is useful for when your vessel is close to a celestial, but the direction of another celestial is important: for instance, if you are in low Earth orbit but must orient your solar panels towards the Sun.
-Another application is heliosynchronous orbits: in the Geocentric Solar Ecliptic (the Earth-specific term for Earth-Sun-Orbit) reference frame, the terminator does not move, and a heliosynchronous orbit is one that does not drift in that frame. This frame may also be useful for navigation around Lagrangian points L<sub>1</sub> and L<sub>2</sub> thanks to their proximity to the smaller celestial.
+    This frame is useful for when your vessel needs to come close to a celestial, but the direction of another celestial is important. An example is a transfer orbit to the Moon.  The direction can also be important for reasons independent of your trajectory: for instance, if you are in low Earth orbit but must orient your solar panels towards the Sun.
 
 * Reference frame fixing the centre of two celestials and the plane of their orbit (e.g., Moon-Earth Lagrange, MEL)
 
@@ -112,10 +111,6 @@ The navball also changes color to give you a visual clue of its meaning. The exa
 * Non-rotating reference frame fixing the centre of a celestial
 
     The navball is painted light and dark grey. When using the unmodified stock game, the separation between the colors is parallel to the equator of Kerbin. When using RealSolarSystem the separation between the colours is parallel to the equator of the Earth and the line from the ♈︎ marker to the 12 marker is parallel to the line joining the Spring and Autumn equinoxes. In all cases, the navball is immobile with respect to distant stars. (Directions on this navball are given as [right ascensions](https://en.wikipedia.org/wiki/Right_ascension) in hours.)
-
-* Reference frame fixing the barycentre of two celestials, the plane in which they move about the barycentre, and the line between them
-
-    The navball is painted light and dark purple. The separation between the colours is parallel to the orbital plane of the two celestials (remember that this plane is pinned) and the line from the 0 (Ⅱ) marker to the 180 (Ⅰ) marker is parallel to the line between the two celestials.
 
 * Reference frame fixing the centre of a celestial, the plane of its orbit around its parent, and the line towards another celestial
 
