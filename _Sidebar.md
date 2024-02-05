@@ -1,5 +1,5 @@
 ### Versions
-# [掛谷](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#%E6%8E%9B%E8%B0%B7)
+* [掛谷](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#%E6%8E%9B%E8%B0%B7)
 * [Julia](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#julia)
 * [Jordan](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#jordan)
 * [賈憲](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#%E8%B3%88%E6%86%B2)
