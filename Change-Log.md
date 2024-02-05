@@ -1,5 +1,9 @@
 # [掛谷](https://en.wikipedia.org/wiki/S%C5%8Dichi_Kakeya)
 
+## User-facing features
+
+* Principia now displays the first collision between the future trajectories (prediction and flight plan) and the surface of a celestial at the right location, when seen in the surface frame; this replaces the experimental approach that was attempted in Jordan ([#2913](https://github.com/mockingbirdnest/Principia/issues/2913)).
+
 For more details see all [24](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2024-01-10T17:30:00..2024-02-05T17:59:59+sort%3Acreated-asc) pull requests between 掛谷 and Julia.
 
 # [Julia](https://en.wikipedia.org/wiki/Gaston_Julia)
