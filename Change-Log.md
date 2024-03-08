@@ -12,7 +12,7 @@
 
 * Principia used to crash on some macOS machines when clicking the `Optimize` button of the flight plan; this has been fixed by properly marshaling C# classes when passing them to the C++ code (it remains somewhat mysterious why it wasn't crashing everywhere) ([#3822](https://github.com/mockingbirdnest/Principia/issues/3822)).
 
-* Principia would sometimes die when clicking the `Analyse final trajectory...` button if the trajectory was not gravitationally bound; this has been fixed by properly handling a missing primary body ((#3272)[https://github.com/mockingbirdnest/Principia/issues/3272], (#3823)[https://github.com/mockingbirdnest/Principia/issues/3823]).
+* Principia would sometimes die when clicking the `Analyse final trajectory...` button if the trajectory was not gravitationally bound; this has been fixed by properly handling a missing primary body ([#3272](https://github.com/mockingbirdnest/Principia/issues/3272), [#3823](https://github.com/mockingbirdnest/Principia/issues/3823)).
 
 For more details see all [18](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2024-02-05T18:00:00..2024-03-08T17:59:59+sort%3Acreated-asc) pull requests between Канторович and 掛谷.
 
