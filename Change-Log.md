@@ -2,6 +2,14 @@
 
 *This is a draft of the Change Log; Канторович is not available yet.*
 
+## Bug fixes
+
+* Principia would sometimes lose track of guidance nodes after switching vessels, resulting in exception spam in the logs; this has been fixed by avoiding to delete guidance nodes related to an inactive vessel ([#3873](https://github.com/mockingbirdnest/Principia/issues/3873)).
+
+* Principia used to crash on some macOS machines when clicking the `Optimize` button in the flight plan; this has been fixed by properly marshaling C# classes when passing them to the C++ code (it remains somewhat mysterious why it wasn't crashing everywhere) ([#3822](https://github.com/mockingbirdnest/Principia/issues/3822)).
+
+* The Chinese localization has been improved by translating the message that were still in English and by refining some of the existing translations; thanks to [@Peter-JY](https://github.com/Peter-JY) for this contribution ([#3884](https://github.com/mockingbirdnest/Principia/pull/3884)).
+
 For more details see all [18](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2024-02-05T18:00:00..2024-03-08T17:59:59+sort%3Acreated-asc) pull requests between Канторович and 掛谷.
 
 # [掛谷](https://en.wikipedia.org/wiki/S%C5%8Dichi_Kakeya)
