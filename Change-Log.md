@@ -1,3 +1,9 @@
+# [Канторович](https://en.wikipedia.org/wiki/Leonid_Kantorovich)
+
+*This is a draft of the Change Log; Канторович is not available yet.*
+
+For more details see all [18](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2024-02-05T18:00:00..2024-03-08T17:59:59+sort%3Acreated-asc) pull requests between Канторович and 掛谷.
+
 # [掛谷](https://en.wikipedia.org/wiki/S%C5%8Dichi_Kakeya)
 
 ## User-facing features
