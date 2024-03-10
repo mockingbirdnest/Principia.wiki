@@ -1,7 +1,5 @@
 # [Канторович](https://en.wikipedia.org/wiki/Leonid_Kantorovich)
 
-*This is a draft of the Change Log; Канторович is not available yet.*
-
 ## User-facing features
 
 * The Chinese localization has been improved by translating the messages that were still in English and by refining some of the existing translations; thanks to [@Peter-JY](https://github.com/Peter-JY) for this contribution ([#3884](https://github.com/mockingbirdnest/Principia/pull/3884)).
