@@ -1,3 +1,15 @@
+# [Καραθεοδωρή](https://en.wikipedia.org/wiki/Constantin_Carath%C3%A9odory)
+
+*This is a draft of the change log; Καραθεοδωρή is not available yet.*
+
+Few user-visible changes in this version, we have been upgrading compilers and operating systems, modernizing our code, and repaying some technical debt.
+
+## Bug fixes
+
+* Principia would sometimes crash in map view when flying close to the ground; this has been fixed by detecting ill-conditioning in the computation of collisions between the prediction and the ground ([#3925](https://github.com/mockingbirdnest/Principia/issues/3925)).
+
+For more details see all [67](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2024-03-08T18:00:00..2024-04-06T17:59:59+sort%3Acreated-asc) pull requests between Καραθεοδωρή and Канторович.
+
 # [Канторович](https://en.wikipedia.org/wiki/Leonid_Kantorovich)
 
 ## User-facing features
