@@ -1,7 +1,5 @@
 # [Καραθεοδωρή](https://en.wikipedia.org/wiki/Constantin_Carath%C3%A9odory)
 
-*This is a draft of the change log; Καραθεοδωρή is not available yet.*
-
 Few user-visible changes in this version, we have been upgrading compilers and operating systems, modernizing our code, and repaying some technical debt.
 
 ## Bug fixes
