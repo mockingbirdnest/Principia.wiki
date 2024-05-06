@@ -1,3 +1,15 @@
+# [کاشانی](https://en.wikipedia.org/wiki/Jamshid_al-Kashi)
+
+## Bug fixes
+
+* A regression was introduced in [Grossmann](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#grossmann) which caused saves created before that release to be reloaded with slightly different numerical accuracy.  In complex flight plans including multiple flybys, this might end up causing divergence from the original flight plan.  This has been fixed by faithfully reproducing the numerical computations performed before Grossmann.  ([#3979](https://github.com/mockingbirdnest/Principia/pull/3979).)
+
+## Known issues
+
+The release name, being in Farsi, is written right-to-left. KSP doesn't know how to do such an advanced thing, so it shows up inverted in the UI. Apologies to Farsi speakers.
+
+For more details see all [36](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2024-04-06T18:00:00..2024-05-06T18:29:59+sort%3Acreated-asc) pull requests between کاشانی and Καραθεοδωρή.
+
 # [Καραθεοδωρή](https://en.wikipedia.org/wiki/Constantin_Carath%C3%A9odory)
 
 Few user-visible changes in this version, we have been upgrading compilers and operating systems, modernizing our code, and repaying some technical debt.
