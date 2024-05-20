@@ -34,9 +34,11 @@ If you get the message "Dependencies, namely the Microsoft Visual C++ 2015-2019 
 You need Sierra or later.
 
 #### Linux users
-You need libc++1 and libc++abi1 17.
+You need `libc++1`, `libc++abi1`, and `libunwind` version 17 or later.
 
 Also, your working directory *needs* to be `<KSP directory>`, otherwise `principia.so` will not be found.
+
+Principia is linked against libraries named `libc++.so.1`, `libc++abi.so.1`, and `libunwind.so.1`.  Users of Arch Linux have reported problems because apparently the libraries don't have the `.1` suffix on their system.  The fix is simply to create symlinks so that files named `.1` are found by the loader.
 
 Different distros seem to behave in different manners.  If you run into trouble, feel free to contribute a pull request.
 
