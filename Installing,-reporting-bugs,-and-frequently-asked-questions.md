@@ -40,6 +40,46 @@ Also, your working directory *needs* to be `<KSP directory>`, otherwise `princip
 
 Principia is linked against libraries named `libc++.so.1`, `libc++abi.so.1`, and `libunwind.so.1`.  Users of Arch Linux have reported problems because apparently the libraries don't have the `.1` suffix on their system.  The fix is simply to create symlinks so that files named `.1` are found by the loader.
 
+To find which libraries are not being found run `ldd <KSP directory>/GameData/Principia/Linux64/principia.so`. An example output on a Redhat based distro:
+```
+	linux-vdso.so.1 (0x00007ffc3cd42000)
+	libpthread.so.0 => /lib64/libpthread.so.0 (0x00007f4befb43000)
+	libc++.so.1 => /lib64/libc++.so.1 (0x00007f4befa41000)
+	libc++abi.so.1 => /lib64/libc++abi.so.1 (0x00007f4befa08000)
+	libunwind.so.1 => not found
+	libm.so.6 => /lib64/libm.so.6 (0x00007f4bee320000)
+	libgcc_s.so.1 => /lib64/libgcc_s.so.1 (0x00007f4bef9cd000)
+	libc.so.6 => /lib64/libc.so.6 (0x00007f4bee143000)
+	/lib64/ld-linux-x86-64.so.2 (0x00007f4befb6d000)
+```
+
+In the example output, `libunwind.so.1` is not found. We can then run `ls <library directory> | grep "<library>"` to see if we have it installed. For the example case, `<library directory>` is `/lib64` (this will change depending on your distro) and `<library>` is `libunwind`. The example output for the ls command is:
+
+```
+libunwind-coredump.so.0
+libunwind-coredump.so.0.0.0
+libunwind.so.8
+libunwind.so.8.0.1
+libunwind-x86_64.so.8
+libunwind-x86_64.so.8.0.1
+```
+
+So in the example, we have libunwind installed but the shared object name is `libunwind.so.8` not `libunwind.so.1`, meaning we need to create the `libunwind.so.1` symlink using `sudo ln -sf /lib64/libunwind.so.8 /lib64/libunwind.so.1` (this command will differ depending on your library directory and the library).
+
+After creating the symlink and rerunning the `ldd` command, we get the following:
+```
+	linux-vdso.so.1 (0x00007ffc98fd3000)
+	libpthread.so.0 => /lib64/libpthread.so.0 (0x00007f70071fb000)
+	libc++.so.1 => /lib64/libc++.so.1 (0x00007f70070f9000)
+	libc++abi.so.1 => /lib64/libc++abi.so.1 (0x00007f70070c0000)
+	libunwind.so.1 => /lib64/libunwind.so.1 (0x00007f70070a7000)
+	libm.so.6 => /lib64/libm.so.6 (0x00007f7006fc7000)
+	libgcc_s.so.1 => /lib64/libgcc_s.so.1 (0x00007f7006fa5000)
+	libc.so.6 => /lib64/libc.so.6 (0x00007f7006dc8000)
+	/lib64/ld-linux-x86-64.so.2 (0x00007f700879b000)
+```
+Showing that all Pricipia libraries have been found.
+
 Different distros seem to behave in different manners.  If you run into trouble, feel free to contribute a pull request.
 
 ## <a name="existing_save"></a>My vessels are all over the place
