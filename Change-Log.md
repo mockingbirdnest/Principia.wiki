@@ -8,6 +8,10 @@
 
 * For performance and clarity reasons, Principia only displays the first 50 nodes (apoapsis, periapsis, etc.) of a flight plan; this was problematic for long flight plans, as the distant segments (for instant, the parts where a vessel is entering an orbit around a celestial) would have no nodes at all.  This has been fixed by giving a budget of 50 nodes to each **segment** (burn or coast) of the flight plan, so that nodes are more likely to be displayed in the interesting parts of the plan.  ([#3837](https://github.com/mockingbirdnest/Principia/issues/3837).)
 
+## Known issues
+
+The release name, being in Neo-Babylonian Akkadian, is written using cuneiform characters. KSP doesn't know how to do such an advanced thing, so the name completely disappears from the UI. Apologies to the speakers of Akkadian.
+
 For more details see all [15](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2024-05-06T18:30:00..2024-06-03T17:59:59+sort%3Acreated-asc) pull requests between 𒁹𒆠𒁷𒉡 and کاشانی.
 
 # [کاشانی](https://en.wikipedia.org/wiki/Jamshid_al-Kashi)
