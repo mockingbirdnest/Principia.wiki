@@ -34,6 +34,9 @@ If you get the message "Dependencies, namely the Microsoft Visual C++ 2015-2019 
 You need Sierra or later.
 
 #### Linux users
+
+*Note to Linux users: we support three operating systems (Windows, macOS, and Ubuntu), not 50 operating systems (the same plus 47 weird distros of Linux).  If you use a distro other than Ubuntu, the information below might be useful to you, but if it is not, you're on your own for investigating and fixing any problems that you might encounter.*
+
 You need `libc++1`, `libc++abi1`, and `libunwind` version 17 or later.
 
 Also, your working directory *needs* to be `<KSP directory>`, otherwise `principia.so` will not be found.
