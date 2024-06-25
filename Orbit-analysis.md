@@ -152,4 +152,4 @@ The longitudes of the equatorial crossings of the ascending and descending passe
 On a well-kept orbit, this deviation should be much smaller than the grid interval.
 
 ## Mean solar time
-(Not yet implemented)
+(Not yet documented)
