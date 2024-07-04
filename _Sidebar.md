@@ -1,4 +1,5 @@
 ### Versions
+* [Kleene](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#kleene)
 * [𒁹𒆠𒁷𒉡](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#%F0%92%81%B9%F0%92%86%A0%F0%92%81%B7%F0%92%89%A1)
 * [کاشانی](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#%DA%A9%D8%A7%D8%B4%D8%A7%D9%86%DB%8C)
 * [Καραθεοδωρή](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#%CE%BA%CE%B1%CF%81%CE%B1%CE%B8%CE%B5%CE%BF%CE%B4%CF%89%CF%81%CE%AE)
