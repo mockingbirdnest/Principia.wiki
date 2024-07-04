@@ -1,3 +1,17 @@
+# [Kleene](https://en.wikipedia.org/wiki/Stephen_Cole_Kleene)
+
+*This is a draft of the change log; Kleene is not available yet.*
+
+## Bug fixes
+
+* Many users have reported Unity crashes when staging.  We believe that the root cause is a faulty mod, but we were not able to identify it.  In order to help debugging, this will now result in a *bona fide* Principia crash, which we hope will provide more information.  ([#4026](https://github.com/mockingbirdnest/Principia/issues/4026).)
+
+* Principia used to keep unused manœuvre markers around when switching from a vessel with a flight plan to a vessel without a flight plan in the tracking station; this has been fixed by properly removing manœuvre markers at the time of the switch ([#4029](https://github.com/mockingbirdnest/Principia/issues/4029)).
+
+* Principia now detects the case where the `zip` file is extracted at the wrong location (the infamous `GameData` within `GameData` problem) and gives hints as to where the DLL is actually located ([#4033](https://github.com/mockingbirdnest/Principia/issues/4033)).
+
+For more details see all [12](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2024-06-03T18:00:00..2024-07-04T18:59:59+sort%3Acreated-asc) pull requests between Kleene and 𒁹𒆠𒁷𒉡.
+
 # [𒁹𒆠𒁷𒉡](https://en.wikipedia.org/wiki/Kidinnu)
 
 ## Bug fixes
