@@ -144,7 +144,8 @@ You probably encountered a glog `CHECK` failure. Go to `<KSP directory>\glog`, c
 
 ## Have a crash folder
 That's a folder whose name is the date in the `%USERPROFILE%\AppData\LocalLow\Squad\Kerbal Space Program\Crashes` or `%USERPROFILE%\AppData\Local\Temp\Squad\Kerbal Space Program\Crashes` directories.
-Put the contents of the `error.log` on gist as well as the contents of the `output_log.txt` (a copy may exist in the crash folder, otherwise if the game has not been restarted since the crash it is found at a location is documented on the KSP fora). In that case this may either be a stock KSP bug or a bug on our side, we will determine that by looking at the logs.  Link the gist in your github issue.
+Put the contents of the folder on gist as well as the contents of the `%USERPROFILE%\AppData\LocalLow\Squad\Kerbal Space Program\output_log.txt` and `%USERPROFILE%\AppData\LocalLow\Squad\Kerbal Space Program\Player.log` files at the time of the crash. This may either be a stock KSP bug or a bug on our side, we will determine that by looking at the logs.  Also include the `KSP.log` file at the time of the crash found in your KSP installation directory. 
+ Link the gist in your github issue.
 
 ## Journaling
 In order to help us analyse the most complicated bugs, Principia includes a journaling mechanism that records all the interactions between KSP and Principia.  We will replay these interactions to understand what happened, e.g., in case of a crash.  If we ask you for a journal, please follow the following steps:
