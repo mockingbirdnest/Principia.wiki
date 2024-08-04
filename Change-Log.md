@@ -8,8 +8,6 @@ For more details see all [16](https://github.com/mockingbirdnest/Principia/pulls
 
 # [Kleene](https://en.wikipedia.org/wiki/Stephen_Cole_Kleene)
 
-*This is a draft of the change log; Kleene is not available yet.*
-
 ## Bug fixes
 
 * Many users have reported Unity crashes when staging.  We believe that the root cause is a faulty mod, but we were not able to identify it.  In order to help debugging, this will now result in a *bona fide* Principia crash, which we hope will provide more information.  ([#4026](https://github.com/mockingbirdnest/Principia/issues/4026).)
