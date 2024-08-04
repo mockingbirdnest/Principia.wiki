@@ -1,3 +1,11 @@
+# [Klein](https://en.wikipedia.org/wiki/Felix_Klein)
+
+## Bug fixes
+
+* Some users have reported Principia crashes due to the KSP terrain altitude reporting a `NaN`.  We believe that this is due to a faulty mod, but we were not able to identify it.  In order to help debugging, we now try to detect incorrect altitudes early when Principia starts.  ([#4025](https://github.com/mockingbirdnest/Principia/issues/4025).)
+
+For more details see all [16](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2024-07-04T19:00:00..2024-08-04T13:59:59+sort%3Acreated-asc) pull requests between Klein and Kleene.
+
 # [Kleene](https://en.wikipedia.org/wiki/Stephen_Cole_Kleene)
 
 *This is a draft of the change log; Kleene is not available yet.*
