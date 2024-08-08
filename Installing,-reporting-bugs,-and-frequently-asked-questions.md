@@ -136,7 +136,7 @@ Blueshift and Principia are mutually incompatible.  Install one or the other.  B
 
 ## RSS-Reborn
 
-We have had multiple reports of issues related to broken terrain with RSS-Reborn.  In Klein and later, Principia will fail to start with the following error in the `FATAL` file:
+We have had multiple reports of issues related to broken terrain with RSS-Reborn.  In Klein and later, Principia will fail to start with an error similar to the following in the `FATAL` file:
 ```
 F0806 20:09:52.450951 17528 ksp_plugin_adapter.cs:733] Terrain system returned NaN for altitude at latitude 150.891908356404, longitude -83.5875685995387 for celestial Ceres
 ```
