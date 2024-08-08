@@ -134,6 +134,14 @@ PersistentRotation and Principia are mutually incompatible.  Install one or the 
 
 Blueshift and Principia are mutually incompatible.  Install one or the other.  Blueshift does faster-than-light travel and wants to modify the positions and trajectories of vessels without applying forces, and these changes would be immediately undone by Principia.  It also has nonphysical parts (`NaN` inertia) and parts with an id of 0, which violate the invariants expected by Principia.  
 
+## RSS-Reborn
+
+We have had multiple reports of issues related to broken terrain with RSS-Reborn.  In Klein and later, Principia will fail to start with the following error in the `FATAL` file:
+```
+F0806 20:09:52.450951 17528 ksp_plugin_adapter.cs:733] Terrain system returned NaN for altitude at latitude 150.891908356404, longitude -83.5875685995387 for celestial Ceres
+```
+It seems that this problem only exists for some versions of RSS-Reborn, although it's hard to say which one as there seem to be several lurking around.  The bottom line is: if RSS-Reborn works for you, great; if it doesn't, we won't be able to support you.
+
 # Reporting bugs
 So, you crashed, or something similarly unpleasant happened.
 
