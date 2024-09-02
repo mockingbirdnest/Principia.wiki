@@ -1,3 +1,7 @@
+# [von Koch](https://en.wikipedia.org/wiki/Niels_Fabian_Helge_von_Koch)
+
+For more details see all [23](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2024-08-04T14:00:00..2024-09-02T17:59:59+sort%3Acreated-asc) pull requests between von Koch and Klein.
+
 # [Klein](https://en.wikipedia.org/wiki/Felix_Klein)
 
 ## Bug fixes
