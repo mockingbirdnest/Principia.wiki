@@ -10,7 +10,7 @@
 
 * The buttons to `Clear` or `Switch to` the target vessel are now displayed even when not in map view; the button to `Select target vessel...` is still only shown in map view, where it makes sense ([#3485](https://github.com/mockingbirdnest/Principia/issues/3485)).
 
-* The trajectories of the target vessel are now shown even if there is no main vessel (or the main vessel is not in flight); this makes direct launch-to-rendezvous possible ([#4071](https://github.com/mockingbirdnest/Principia/issues/4071)).
+* The trajectories of the target vessel are now shown even if there is no main vessel (or the main vessel is not in flight); this makes it easier to visualize a launch into the plane of the target ([#4071](https://github.com/mockingbirdnest/Principia/issues/4071)).
 
 ## Bug fixes
 
