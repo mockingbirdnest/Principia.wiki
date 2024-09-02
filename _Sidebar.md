@@ -1,4 +1,5 @@
 ### Versions
+* [von Koch](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#von-koch)
 * [Klein](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#klein)
 * [Kleene](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#kleene)
 * [𒁹𒆠𒁷𒉡](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#%F0%92%81%B9%F0%92%86%A0%F0%92%81%B7%F0%92%89%A1)
