@@ -1,5 +1,21 @@
 # [von Koch](https://en.wikipedia.org/wiki/Niels_Fabian_Helge_von_Koch)
 
+## User-facing features
+
+* When the prediction or the flight plan of a vessel had a collision with a celestial, Principia used to draw the trajectories after the collision, resulting in confusing pictures; this has been fixed by stopping the drawing at the first collision point ([#4048](https://github.com/mockingbirdnest/Principia/issues/4048)).
+
+* The apparent inclination of the trajectories is now displayed on the ascending and descending node markers ([#3654](https://github.com/mockingbirdnest/Principia/pull/3654)).
+
+* The time base of a manœuvre may now be specified either relative to the previous manœuvre or relative to the beginning of the flight plan; this fixes an annoyance where the manœuvre start times had to be computed by hand in some cases ([#3836](https://github.com/mockingbirdnest/Principia/issues/3836)).
+
+* The buttons to `Clear` or `Switch to` the target vessel are now displayed even when not in map view; the button to `Select target vessel...` is still only shown in map view, where it makes sense ([#3485](https://github.com/mockingbirdnest/Principia/issues/3485)).
+
+* The trajectories of the target vessel are now shown even if there is no main vessel (or the main vessel is not in flight); this makes direct launch-to-rendezvous possible ([#4071](https://github.com/mockingbirdnest/Principia/issues/4071)).
+
+## Bug fixes
+
+* Principia used to crash when a vessel was spinning extremely fast; while this is believed to be non-physical motion due to misconfigured parts (rotations in excess of 10¹⁰ rad/s have been observed) the rotational computations have been made more robust to avoid crashes ([#4070](https://github.com/mockingbirdnest/Principia/issues/4070)).
+
 For more details see all [23](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2024-08-04T14:00:00..2024-09-02T17:59:59+sort%3Acreated-asc) pull requests between von Koch and Klein.
 
 # [Klein](https://en.wikipedia.org/wiki/Felix_Klein)
