@@ -1,3 +1,13 @@
+# [Колмогоров](https://en.wikipedia.org/wiki/Andrey_Kolmogorov)
+
+No user-visible changes in this version.
+
+## Known issues
+
+* Starting with Klein, users have reported crashes very early in the game, when loading a save or entering the tracking station.  This seems to be related to an incompatibility between old versions of the Visual C++ redistributable and our compiler (Visual Studio 17.10.5).  You can tell that you are running into this problem because (1) the game crashes without a `FATAL` file and (2) the stack in the `error.log` and `Player.log` files starts with a line similar to: `0x00007FFC64473020 (MSVCP140) Thrd_yield` (the actual address may differ).  If you run into this, please [upgrade to the latest version of the Visual C++ redistributable](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170#latest-microsoft-visual-c-redistributable-version).
+
+For more details see all [16](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2024-09-02T18:00:00..2024-10-01T17:59:59+sort%3Acreated-asc) pull requests between Колмогоров and von Koch.
+
 # [von Koch](https://en.wikipedia.org/wiki/Niels_Fabian_Helge_von_Koch)
 
 ## User-facing features
@@ -15,10 +25,6 @@
 ## Bug fixes
 
 * Principia used to crash when a vessel was spinning extremely fast; while this is believed to be non-physical motion due to misconfigured parts (rotations in excess of 10¹⁰ rad/s have been observed) the rotational computations have been made more robust to avoid crashes ([#4070](https://github.com/mockingbirdnest/Principia/issues/4070)).
-
-## Known issues
-
-* Starting with Klein, users have reported crashes very early in the game, when loading a save or entering the tracking station.  This seems to be related to an incompatibility between old versions of the Visual C++ redistributable and our compiler (Visual Studio 17.10.5).  You can tell that you are running into this problem because (1) the game crashes without a `FATAL` file and (2) the stack in the `error.log` and `Player.log` files starts with a line similar to: `0x00007FFC64473020 (MSVCP140) Thrd_yield` (the actual address may differ).  If you run into this, please [upgrade to the latest version of the Visual C++ redistributable](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170#latest-microsoft-visual-c-redistributable-version).
 
 For more details see all [23](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2024-08-04T14:00:00..2024-09-02T17:59:59+sort%3Acreated-asc) pull requests between von Koch and Klein.
 
