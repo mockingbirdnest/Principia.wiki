@@ -1,4 +1,5 @@
 ### Versions
+* [Kronecker](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#kronecker)
 * [Колмогоров](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#%D0%BA%D0%BE%D0%BB%D0%BC%D0%BE%D0%B3%D0%BE%D1%80%D0%BE%D0%B2)
 * [von Koch](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#von-koch)
 * [Klein](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#klein)
