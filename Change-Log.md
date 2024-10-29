@@ -1,10 +1,18 @@
-# [Колмогоров](https://en.wikipedia.org/wiki/Andrey_Kolmogorov)
+# [Kronecker](https://en.wikipedia.org/wiki/Leopold_Kronecker)
 
-No user-visible changes in this version.
+## Bug fixes
+
+* In some unclear circumstances, Principia would crash trying to determine the end time of a flight plan that had been read from the save but not deserialized; this has been fixed by deserializing the flight plan before accessing its end time ([#4119](https://github.com/mockingbirdnest/Principia/issues/4119)).
 
 ## Known issues
 
 * Starting with Klein, users have reported crashes very early in the game, when loading a save or entering the tracking station.  This seems to be related to an incompatibility between old versions of the Visual C++ redistributable and our compiler (Visual Studio 17.10.5).  You can tell that you are running into this problem because (1) the game crashes without a `FATAL` file and (2) the stack in the `error.log` and `Player.log` files starts with a line similar to: `0x00007FFC64473020 (MSVCP140) Thrd_yield` (the actual address may differ).  If you run into this, please [upgrade to the latest version of the Visual C++ redistributable](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170#latest-microsoft-visual-c-redistributable-version).
+
+For more details see all [18](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2024-10-01T18:00:00..2024-10-29T18:29:59+sort%3Acreated-asc) pull requests between Kronecker and Колмогоров.
+
+# [Колмогоров](https://en.wikipedia.org/wiki/Andrey_Kolmogorov)
+
+No user-visible changes in this version.
 
 For more details see all [16](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2024-09-02T18:00:00..2024-10-01T17:59:59+sort%3Acreated-asc) pull requests between Колмогоров and von Koch.
 
