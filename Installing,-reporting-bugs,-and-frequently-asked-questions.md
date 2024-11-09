@@ -81,7 +81,7 @@ After creating the symlink and rerunning the `ldd` command, we get the following
 	libc.so.6 => /lib64/libc.so.6 (0x00007f7006dc8000)
 	/lib64/ld-linux-x86-64.so.2 (0x00007f700879b000)
 ```
-Showing that all Pricipia libraries have been found.
+Showing that all Principia libraries have been found.
 
 Different distros seem to behave in different manners.  If you run into trouble, feel free to contribute a pull request.
 
