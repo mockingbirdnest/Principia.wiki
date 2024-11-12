@@ -144,7 +144,7 @@ It seems that this problem only exists for some versions of RSS-Reborn, although
 
 ## Multiplayer mods
 
-Multiplayer mods are fundamentally incompatible with Principia: if another player moves one of their vessel, for instance by doing a burn, the multiplayer system will want to reflect that move in your copy of the game.  However, chances are that Principia will be unaware that a burn happened, so it think that the vessel is in free fall and will authoritatively reposition the vessel where it expects it.
+Multiplayer mods are fundamentally incompatible with Principia: if another player moves one of their vessel, for instance by doing a burn, the multiplayer system will want to reflect that move in your copy of the game.  However, chances are that Principia will be unaware that a burn happened, so it think that the vessel is in free fall and will authoritatively reposition it based on its own computations.
 
 # Reporting bugs
 So, you crashed, or something similarly unpleasant happened.
