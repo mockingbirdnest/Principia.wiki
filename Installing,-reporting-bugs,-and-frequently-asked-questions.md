@@ -142,6 +142,10 @@ F0806 20:09:52.450951 17528 ksp_plugin_adapter.cs:733] Terrain system returned N
 ```
 It seems that this problem only exists for some versions of RSS-Reborn, although it's hard to say which one as there seem to be several lurking around.  The bottom line is: if RSS-Reborn works for you, great; if it doesn't, we won't be able to support you.
 
+## Multiplayer mods
+
+Multiplayer mods are fundamentally incompatible with Principia: if another player moves one of their vessel, for instance by doing a burn, the multiplayer system will want to reflect that move in your copy of the game.  However, chances are that Principia will be unaware that a burn happened, so it think that the vessel is in free fall and will authoritatively reposition the vessel where it expects it.
+
 # Reporting bugs
 So, you crashed, or something similarly unpleasant happened.
 
