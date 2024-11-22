@@ -210,7 +210,7 @@ Yes, see for instance https://goo.gl/photos/6AQCcNyskfsHG9xF7.
 You can get into an eccentric orbit with inclination 63.4° even without Principia, but with Principia the inclination is crucial: with other inclinations the orbit will suffer from apsidal precession.
 
 ## Can I observe astronomical events (RSS)?
-Eclipses can be observed (there is a toggle to disable the Sun's lens flare to help with that), however as mentioned in the "known bugs" section they lose a bit of accuracy after a decade or so. They're quite fun to watch.
+Eclipses can be observed (there is a toggle to disable the Sun's lens flare to help with that), however as mentioned in the "known bugs" section they lose a few minutes of accuracy after a decade or so. They're quite fun to watch.
 
 For instance, this is the solar eclipse of 1952-02-25, as seen from Semnan:
 ![](http://i.imgur.com/DJy03zo.png)
