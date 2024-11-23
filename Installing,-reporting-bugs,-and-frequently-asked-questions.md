@@ -41,6 +41,8 @@ You need `libc++1`, `libc++abi1`, and `libunwind` version 17 or later.
 
 Also, your working directory *needs* to be `<KSP directory>`, otherwise `principia.so` will not be found.
 
+##### Arch Linux
+
 Principia is linked against libraries named `libc++.so.1`, `libc++abi.so.1`, and `libunwind.so.1`.  Users of Arch Linux have reported problems because apparently the libraries don't have the `.1` suffix on their system.  The fix is simply to create symlinks so that files named `.1` are found by the loader.
 
 To find which libraries are not being found run `ldd <KSP directory>/GameData/Principia/Linux64/principia.so`. An example output on a Redhat based distro:
@@ -83,7 +85,12 @@ After creating the symlink and rerunning the `ldd` command, we get the following
 ```
 Showing that all Principia libraries have been found.
 
-Different distros seem to behave in different manners.  If you run into trouble, feel free to contribute a pull request.
+##### Steam
+
+Steam [only supports the most recent Ubuntu LTS](https://help.steampowered.com/en/faqs/view/1114-3F74-0B8A-B784).  Users on other distros have reported that Principia is not running when launched from Steam, and running fine when launched manually.  One user reported that:
+  > if you want Steam to count the hours and such you need to create a link to the KSP executable and then add the link to the launch options in steam ("absolute path to the link" %command%) 
+
+See [#4131](https://github.com/mockingbirdnest/Principia/issues/4131#issuecomment-2465574556) for details.
 
 ## <a name="existing_save"></a>My vessels are all over the place
 After installing Principia, you should start from a clean slate with all vessels on the ground.  If you try to reuse an existing save, you may or may not like the result. We will restart integration of the solar system since the origin (it will take a little while the first time you start the game with Principia) and we'll move the celestials to the positions that we have computed. As an example, the Moon is likely to move quite a bit, so if you were flying towards the Moon you may find yourself going towards the-moon-is-not-here-anymore.
