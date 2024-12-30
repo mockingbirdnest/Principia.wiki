@@ -1,3 +1,9 @@
+# [Kummer](https://en.wikipedia.org/wiki/Ernst_Kummer)
+
+No user-visible changes in this version.  We have been working on benchmarking and code analysis infrastructure.
+
+For more details see all [6](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2024-11-30T19:00:00..2024-12-30T19:59:59+sort%3Acreated-asc) pull requests between Kummer and Крылов.
+
 # [Крылов](https://en.wikipedia.org/wiki/Aleksey_Krylov)
 
 ## Bug fixes
