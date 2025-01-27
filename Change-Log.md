@@ -1,3 +1,9 @@
+# [Kuratowski](https://en.wikipedia.org/wiki/Kazimierz_Kuratowski)
+
+No user-visible changes in this version.
+
+For more details see all [9](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2024-12-30T20:00:00..2025-01-27T19:59:59+sort%3Acreated-asc) pull requests between Kuratowski and Kummer.
+
 # [Kummer](https://en.wikipedia.org/wiki/Ernst_Kummer)
 
 No user-visible changes in this version.  We have been working on benchmarking and code analysis infrastructure.
