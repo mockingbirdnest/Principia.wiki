@@ -1,4 +1,5 @@
 ### Versions
+* [Kuratowski](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#kuratowski)
 * [Kummer](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#kummer)
 * [Крылов](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#%D0%BA%D1%80%D1%8B%D0%BB%D0%BE%D0%B2)
 * [Kronecker](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#kronecker)
