@@ -7,7 +7,9 @@ See the [README](https://github.com/mockingbirdnest/Principia/blob/master/README
 # Installing Principia
 The binaries for Windows, macOS, and Ubuntu x64 can be found in the [README](https://github.com/mockingbirdnest/Principia/blob/master/README.md).  Unzip the archive and copy the `Principia` folder into the `GameData` folder of your installation of KSP.
 
-Don't reuse an existing save after installing Principia for the first time, create a new one ([see below](#existing_save)).  When upgrading to a new version of Principia it's fine to reuse an existing save as we maintain backward compatibility. **Additionally, never add/remove celestial bodies to an existing save, as this will corrupt your save file.** Create a new save instead.
+Don't reuse an existing save after installing Principia for the first time, create a new one ([see below](#existing_save)).  When upgrading to a new version of Principia it's fine to reuse an existing save as we maintain backward compatibility.
+
+**Additionally, never add/remove celestial bodies to an existing save, as this will corrupt your save file.** Create a new save instead.
 
 # Installing “Trappist-1 for Principia”
 “Trappist-1 for Principia” is a mini-mod that simulates the [TRAPPIST-1](https://en.wikipedia.org/wiki/TRAPPIST-1) extrasolar planetary system. TRAPPIST-1 is composed of seven tightly coupled Earth-like planets orbiting close to an ultracool dwarf star where *n*-body gravitation plays an important role, so it's an interesting application of Principia.
