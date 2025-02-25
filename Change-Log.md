@@ -1,5 +1,18 @@
 # [خوارزمی‎](https://en.wikipedia.org/wiki/Al-Khwarizmi)
 
+*This is a draft of the change log; خوارزمی‎ is not available yet.*
+
+## User-facing features
+
+* The "decluttering" feature has been reworked based on feedback from users ([#4155](https://github.com/mockingbirdnest/Principia/issues/4155)).  Specifically:
+  * The hiding of unpinned celestials and unpinned markers is preserved across scene changes.  The persistence is per-frame, so it's possible to have different settings (i.e., hide different graphic elements) depending on the frame.
+  * It is no longer possible to hide equipotentials in the Lagrange frames.  The entire purpose of these frames is to allow navigation to or around the Lagrange points, and doing this without displaying the equipotentials is just flying blind.
+* The computation of trajectories and equipotentials in the Lagrange frames has been made more efficient by reusing position computations; whether the improvement is perceptible will depend heavily on the bodies involved, but in our benchmarks we have measured a 2× speed-up on the Sun-Neptune Lagrange frame.
+
+## Bug fixes
+
+* Principia would sometimes crash when it was unable to compute the orbital recurrence displayed in orbit analyzer; this has been fixed by properly handling floating-point anomalies in this computation ([#3831](https://github.com/mockingbirdnest/Principia/issues/3831), [#4162](https://github.com/mockingbirdnest/Principia/issues/4162)).
+
 ## Known issues
 
 * Starting with Klein, users have reported crashes very early in the game, when loading a save or entering the tracking station.  This seems to be related to an incompatibility between old versions of the Visual C++ redistributable and our compiler (Visual Studio 17.10.5).  You can tell that you are running into this problem because (1) the game crashes without a `FATAL` file and (2) the stack in the `error.log` and `Player.log` files starts with a line similar to: `0x00007FFC64473020 (MSVCP140) Thrd_yield` (the actual address may differ).  If you run into this, please [upgrade to the latest version of the Visual C++ redistributable](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170#latest-microsoft-visual-c-redistributable-version).
