@@ -11,7 +11,7 @@
 
 ## Bug fixes
 
-* Principia would sometimes crash when it was unable to compute the orbital recurrence displayed in orbit analyzer; this has been fixed by properly handling floating-point anomalies in this computation ([#3831](https://github.com/mockingbirdnest/Principia/issues/3831), [#4162](https://github.com/mockingbirdnest/Principia/issues/4162)).
+* Principia would sometimes crash when it was unable to compute the orbital recurrence displayed in the orbit analyzer; this has been fixed by properly handling floating-point anomalies in this computation ([#3831](https://github.com/mockingbirdnest/Principia/issues/3831), [#4162](https://github.com/mockingbirdnest/Principia/issues/4162)).
 
 ## Known issues
 
