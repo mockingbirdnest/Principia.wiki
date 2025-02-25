@@ -1,4 +1,5 @@
 ### Versions
+* [خوارزمی‎](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#%D8%AE%D9%88%D8%A7%D8%B1%D8%B2%D9%85%DB%8C)
 * [Kuratowski](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#kuratowski)
 * [Kummer](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#kummer)
 * [Крылов](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#%D0%BA%D1%80%D1%8B%D0%BB%D0%BE%D0%B2)
