@@ -1,10 +1,14 @@
-# [Kuratowski](https://en.wikipedia.org/wiki/Kazimierz_Kuratowski)
-
-No user-visible changes in this version.
+# [خوارزمی‎](https://en.wikipedia.org/wiki/Al-Khwarizmi)
 
 ## Known issues
 
 * Starting with Klein, users have reported crashes very early in the game, when loading a save or entering the tracking station.  This seems to be related to an incompatibility between old versions of the Visual C++ redistributable and our compiler (Visual Studio 17.10.5).  You can tell that you are running into this problem because (1) the game crashes without a `FATAL` file and (2) the stack in the `error.log` and `Player.log` files starts with a line similar to: `0x00007FFC64473020 (MSVCP140) Thrd_yield` (the actual address may differ).  If you run into this, please [upgrade to the latest version of the Visual C++ redistributable](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170#latest-microsoft-visual-c-redistributable-version).
+
+For more details see all [8](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2025-01-27T20:00:00..2025-02-25T18:59:59+sort%3Acreated-asc) pull requests between خوارزمی‎ and Kuratowski.
+
+# [Kuratowski](https://en.wikipedia.org/wiki/Kazimierz_Kuratowski)
+
+No user-visible changes in this version.
 
 For more details see all [9](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2024-12-30T20:00:00..2025-01-27T19:59:59+sort%3Acreated-asc) pull requests between Kuratowski and Kummer.
 
