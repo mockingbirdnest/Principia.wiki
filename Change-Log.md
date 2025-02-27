@@ -1,7 +1,5 @@
 # [خوارزمی‎](https://en.wikipedia.org/wiki/Al-Khwarizmi)
 
-*This is a draft of the change log; خوارزمی‎ is not available yet.*
-
 ## User-facing features
 
 * The "decluttering" feature has been reworked based on feedback from users ([#4155](https://github.com/mockingbirdnest/Principia/issues/4155)).  Specifically:
