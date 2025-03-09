@@ -11,9 +11,8 @@ Don't reuse an existing save after installing Principia for the first time, crea
 
 **Additionally, never add/remove celestial bodies to an existing save, as this will corrupt your save file.** Create a new save instead.
 
-is this info right if i were to put it on the faq?
-> # Uninstalling Principia
-> You will need to delete the [your KSP instance]/GameData/Principia folder. You can also remove the [your KSP instance]/glog folder if it is taking up a lot of space, although you do not have to.
+# Uninstalling Principia
+You will need to delete the [your KSP instance]/GameData/Principia folder. You can also remove the [your KSP instance]/glog folder if it is taking up a lot of space, although you do not have to.
 
 # Installing “Trappist-1 for Principia”
 “Trappist-1 for Principia” is a mini-mod that simulates the [TRAPPIST-1](https://en.wikipedia.org/wiki/TRAPPIST-1) extrasolar planetary system. TRAPPIST-1 is composed of seven tightly coupled Earth-like planets orbiting close to an ultracool dwarf star where *n*-body gravitation plays an important role, so it's an interesting application of Principia.
