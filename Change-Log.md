@@ -37,7 +37,7 @@ For more details see all [6](https://github.com/mockingbirdnest/Principia/pulls?
 
 * Some mods seem to have faulty terrain models which cause Principia to misbehave because of exceptions raised when evaluating altitude; a check to detect such mods and to emit an error was added in Kleene, but that check does not appear to catch all cases; it has been improved and should hopefully catch all issues ([#4135](https://github.com/mockingbirdnest/Principia/issues/4135)).
 
-* Principia would sometimes crash when plotting in the surface frame a trajectory that was far enough from the surface; this was due to a subtle race condition in the code that calls C# from C++ to compute terrain altitude ([#4139](https://github.com/mockingbirdnest/Principia/pull/4139)).
+* Principia would sometimes crash when plotting in the surface frame a trajectory that was far enough from the surface; this was due to a subtle race condition in the code that calls C# from C++ to compute terrain altitude ([#4136](https://github.com/mockingbirdnest/Principia/pull/4136)).
 
 For more details see all [3](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2024-10-29T18:30:00..2024-11-30T18:59:59+sort%3Acreated-asc) pull requests between Крылов and Kronecker.
 
