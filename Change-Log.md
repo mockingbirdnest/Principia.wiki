@@ -1,3 +1,15 @@
+# [Lagny](https://en.wikipedia.org/wiki/Thomas_Fantet_de_Lagny)
+
+## User-facing features
+
+* On Windows, the runtime library is now statically linked; this ensures that the behaviour of Principia is not affected by the version of the SDK installed on the user's machine: we have seen cases where a save would not yield the same numerical results after a Windows update ([#4190](https://github.com/mockingbirdnest/Principia/pull/4190)).
+
+* The integrator used for computing equipotentials was tuned to be properly converged in most cases: previously the integrator, which is adaptive, would sometimes go "too fast" and miss features of the equipotential or fail to produce a closed curve, resulting in visual artifacts.  This makes the computation of equipotentials more costly, but since it happens asynchronously this should not affect the interactivity of the game.  Note that the fix is not sufficient in all cases, and we are aware of issues around L₁ and L₂ in the Pluto-Charon system.  ([#4202](https://github.com/mockingbirdnest/Principia/pull/4202).)
+
+* The delineation of the peaks and well of the potential would sometimes get confused when drawing equipotentials made of multiple curves, and would draw some of the segments multiple times.  This manifested itself visually as some equipotentials being brighter than others.  This has been fixed by properly identifying the various curves making up an equipotential.  ([#4204](https://github.com/mockingbirdnest/Principia/pull/4204).)
+
+For more details see all [13](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2025-03-26T23:00:00..2025-04-25T17:59:59+sort%3Acreated-asc) pull requests between Lagny and خیام‎.
+
 # [خیام](https://en.wikipedia.org/wiki/Omar_Khayyam)
 
 No user-visible changes in this version.
