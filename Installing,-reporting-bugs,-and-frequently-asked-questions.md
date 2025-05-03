@@ -114,7 +114,7 @@ Many mods do that, and they are as a consequence all incompatible with Principia
 ### RealSolarSystem
 Principia comes with initial state and gravity models configs for all celestial bodies in RealSolarSystem as of 2023-06-22, plus Eris.
 
-*No other celestial bodies are supported*: if RealSolarSystem is installed and unsupported celestials are found (for instance, coming from an extension pack), the game will crash.
+*No other celestial bodies are supported*: if RealSolarSystem is installed and unsupported celestials are found without the above configs (for instance, coming from an extension pack), the game will crash.
 
 ### Kopernicus or Parallax
 If you are trying to build your own solar system, you might run into stability problems. This manifests itself by a pop-up message like "Apocalypse occurred at..." and an error in the logs.  To solve the problem, you might need to simulate your solar system in an external tool and find its regions of stability.
@@ -225,7 +225,7 @@ Yes, see for instance https://goo.gl/photos/6AQCcNyskfsHG9xF7.
 You can get into an eccentric orbit with inclination 63.4° even without Principia, but with Principia the inclination is crucial: with other inclinations the orbit will suffer from apsidal precession.
 
 ## Can I observe astronomical events (RSS)?
-Eclipses can be observed (there is a toggle to disable the Sun's lens flare to help with that), however as mentioned in the "known bugs" section they lose a few minutes of accuracy after a decade or so. They're quite fun to watch.
+Eclipses can be observed (there is a toggle to disable the Sun's lens flare to help with that), however as mentioned in the "known bugs" section they lose a few minutes of accuracy after a century or so. They're quite fun to watch.
 
 For instance, this is the solar eclipse of 1952-02-25, as seen from Semnan:
 ![](http://i.imgur.com/DJy03zo.png)
