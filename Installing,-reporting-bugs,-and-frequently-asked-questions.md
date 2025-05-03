@@ -121,7 +121,7 @@ If you are trying to build your own solar system, you might run into stability p
 
 In particular, if you simply add bodies to the existing Kerbal system, even if they are themselves stable and do not perturb the Kerbal system significantly, issues will appear in the existing Jool system, whose stock version is unstable: when no modifications are made to the solar system we detect that and change the Jool system, but as soon as you have a custom system, you need to deal with Jool yourself too.
 
-The use of Parallax, while it primarily affects graphics, changes terrain altitudes, and therefore counts as a modification of the solar system for these purposes.
+The use of Parallax, while it primarily affects graphics, changes terrain altitudes, and therefore counts as a modification of the solar system and Principia will not fix the Jool system for you automatically.
 
 A possible solution to the Jool problem specifically is to increase the size of the orbits of the Joolian moons, while making Bop's orbit retrograde. [This Kopernicus configuration](https://gist.githubusercontent.com/eggrobin/31f6d0c246ecbe50423488f867fe7051/raw/55b814cd14b3c9fdd63119cee96dacb847e2e9ea/retrobop.cfg) will do this, like Principia does on a stock system. A word of warning: if your mod rescales the stock system, that config will not do the job; make a big (or small) retrobop yourself.
 
