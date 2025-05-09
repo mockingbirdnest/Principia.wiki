@@ -31,7 +31,7 @@ For more details see all [9](https://github.com/mockingbirdnest/Principia/pulls?
 * The "decluttering" feature has been reworked based on feedback from users ([#4155](https://github.com/mockingbirdnest/Principia/issues/4155)).  Specifically:
   * The hiding of unpinned celestials and unpinned markers is preserved across scene changes.  The persistence is per-frame, so it's possible to have different settings (i.e., hide different graphic elements) depending on the frame.
   * It is no longer possible to hide equipotentials in the Lagrange frames.  The entire purpose of these frames is to allow navigation to or around the Lagrange points, and doing this without displaying the equipotentials is just flying blind.
-* The computation of trajectories and equipotentials in the Lagrange frames has been made more efficient by reusing position computations; whether the improvement is perceptible will depend heavily on the bodies involved, but in our benchmarks we have measured a 2× speed-up on the Sun-Neptune Lagrange frame.
+* The computation of trajectories and equipotentials in the Lagrange frames has been made more efficient by reusing position computations; whether the improvement is perceptible will depend heavily on the bodies involved, but in our benchmarks we have measured a 2× speed-up on the Sun-Neptune Lagrange frame ([#4171](https://github.com/mockingbirdnest/Principia/pull/4171)).
 
 ## Bug fixes
 
