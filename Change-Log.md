@@ -1,3 +1,9 @@
+# [Lagrange](https://en.wikipedia.org/wiki/Joseph-Louis_Lagrange)
+
+*This is a draft of the Change Log; Lagrange is not available yet.*
+
+For more details see all [14](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2025-04-25T18:00:00..2025-05-25T22:59:59+sort%3Acreated-asc) pull requests between Lagrange and Lagny‎.
+
 # [Lagny](https://en.wikipedia.org/wiki/Thomas_Fantet_de_Lagny)
 
 ## User-facing features
