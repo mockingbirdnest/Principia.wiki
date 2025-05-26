@@ -1,7 +1,5 @@
 # [Lagrange](https://en.wikipedia.org/wiki/Joseph-Louis_Lagrange)
 
-*This is a draft of the Change Log; Lagrange is not available yet.*
-
 ## User-facing features
 
 * After a couple of months of experiments, we were able to significantly improve the code that computes the curves displayed for trajectories and equipotentials.  By picking the points that make up the curves more intelligently we were able to halve their number without perceptible degradation of the graphic quality.  This results in a 2× speedup that we were able to confirm both in benchmarks and in game (in our experiments with the stock system we saw the frame rate increase from 20 to 40 fps in the Lagrange frames).  ([#4213](https://github.com/mockingbirdnest/Principia/pull/4213).)
