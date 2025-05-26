@@ -2,6 +2,18 @@
 
 *This is a draft of the Change Log; Lagrange is not available yet.*
 
+## User-facing features
+
+* After a couple of months of experiments, we were able to significantly improve the code that computes the lines being displayed for trajectories and equipotentials.  By picking the points that make up the curves more intelligently we were able to halve their number without perceptible degradation of the graphic quality.  This results in a 2× speedup that we were able to confirm both in benchmarks and in game (in our experiments with the stock system we saw the frame rate increase from 20 to 40 fps in the Lagrange frames).
+
+## Bug fixes
+
+* In some cases where the integrator would reach its maximum step count, Principia would display in the flight plan window a cryptic message starting with `The computation failed with error 8`; this has been fixed by emitting a proper message in that case ([#4209](https://github.com/mockingbirdnest/Principia/pull/4209)).
+
+## Known issues
+
+* Starting with Klein, users have reported crashes very early in the game, when loading a save or entering the tracking station.  This seems to be related to an incompatibility between old versions of the Visual C++ redistributable and our compiler (Visual Studio 17.13.4).  You can tell that you are running into this problem because (1) the game crashes without a `FATAL` file and (2) the stack in the `error.log` and `Player.log` files starts with a line similar to: `0x00007FFC64473020 (MSVCP140) Thrd_yield` (the actual address may differ).  If you run into this, please [upgrade to the latest version of the Visual C++ redistributable](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170#latest-microsoft-visual-c-redistributable-version).
+
 For more details see all [14](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2025-04-25T18:00:00..2025-05-25T22:59:59+sort%3Acreated-asc) pull requests between Lagrange and Lagny‎.
 
 # [Lagny](https://en.wikipedia.org/wiki/Thomas_Fantet_de_Lagny)
@@ -13,10 +25,6 @@ For more details see all [14](https://github.com/mockingbirdnest/Principia/pulls
 * The integrator used for computing equipotentials was tuned to be properly converged in most cases: previously the integrator, which is adaptive, would sometimes go "too fast" and miss features of the equipotential or fail to produce a closed curve, resulting in visual artifacts.  This makes the computation of equipotentials more costly, but since it happens asynchronously it should not affect the interactivity of the game.  Note that the fix is not sufficient in all cases, and we are aware of issues around L₁ and L₂ in the Pluto-Charon system.  ([#4202](https://github.com/mockingbirdnest/Principia/pull/4202).)
 
 * The delineation of the peaks and wells of the potential would sometimes get confused when drawing equipotentials made of multiple curves, and would draw some of the curves multiple times.  This manifested itself visually as some equipotentials being brighter than others.  This has been fixed by properly identifying the various connected components making up an equipotential.  ([#4204](https://github.com/mockingbirdnest/Principia/pull/4204).)
-
-## Known issues
-
-* Starting with Klein, users have reported crashes very early in the game, when loading a save or entering the tracking station.  This seems to be related to an incompatibility between old versions of the Visual C++ redistributable and our compiler (Visual Studio 17.13.4).  You can tell that you are running into this problem because (1) the game crashes without a `FATAL` file and (2) the stack in the `error.log` and `Player.log` files starts with a line similar to: `0x00007FFC64473020 (MSVCP140) Thrd_yield` (the actual address may differ).  If you run into this, please [upgrade to the latest version of the Visual C++ redistributable](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170#latest-microsoft-visual-c-redistributable-version).
 
 For more details see all [13](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2025-03-26T23:00:00..2025-04-25T17:59:59+sort%3Acreated-asc) pull requests between Lagny and خیام‎.
 
