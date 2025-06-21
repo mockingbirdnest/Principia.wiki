@@ -1,3 +1,20 @@
+# [Laguerre](https://en.wikipedia.org/wiki/Edmond_Laguerre)
+
+*This is a draft of the change log.  Laguerre is not yet available.*
+
+## User-facing features
+
+* When a flight plan was changed, the related orbit analyser would complete its computation before taking the change into account; for analyses that are time-consuming, this forced the user to wait in between adjustments of the flight plan; this has been fixed by interrupting the analysis (and starting a new one) on every flight plan change ([#4216](https://github.com/mockingbirdnest/Principia/issues/4216)).
+
+* A button has been added to the plotting frame selection to quickly move the focus to a celestial; this avoids the routine of zooming out, clicking on the desired celestial, zooming in ([#4191](https://github.com/mockingbirdnest/Principia/issues/4191)).
+
+## Known issues
+
+* Starting with Klein, users have reported crashes very early in the game, when loading a save or entering the tracking station.  This seems to be related to an incompatibility between old versions of the Visual C++ redistributable and our compiler (Visual Studio 17.13.4).  You can tell that you are running into this problem because (1) the game crashes without a `FATAL` file and (2) the stack in the `error.log` and `Player.log` files starts with a line similar to: `0x00007FFC64473020 (MSVCP140) Thrd_yield` (the actual address may differ).  If you run into this, please [upgrade to the latest version of the Visual C++ redistributable](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170#latest-microsoft-visual-c-redistributable-version).
+
+For more details see all [6](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2025-05-25T23:00:00..2025-06-21T10:59:59+sort%3Acreated-asc) pull requests between Laguerre and Lagrange.
+
+
 # [Lagrange](https://en.wikipedia.org/wiki/Joseph-Louis_Lagrange)
 
 ## User-facing features
@@ -7,10 +24,6 @@
 ## Bug fixes
 
 * In some cases where the integrator would reach its maximum step count, Principia would display in the flight plan window a cryptic message starting with `The computation failed with error 8`; this has been fixed by emitting a proper message in that case ([#4209](https://github.com/mockingbirdnest/Principia/pull/4209)).
-
-## Known issues
-
-* Starting with Klein, users have reported crashes very early in the game, when loading a save or entering the tracking station.  This seems to be related to an incompatibility between old versions of the Visual C++ redistributable and our compiler (Visual Studio 17.13.4).  You can tell that you are running into this problem because (1) the game crashes without a `FATAL` file and (2) the stack in the `error.log` and `Player.log` files starts with a line similar to: `0x00007FFC64473020 (MSVCP140) Thrd_yield` (the actual address may differ).  If you run into this, please [upgrade to the latest version of the Visual C++ redistributable](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170#latest-microsoft-visual-c-redistributable-version).
 
 For more details see all [14](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2025-04-25T18:00:00..2025-05-25T22:59:59+sort%3Acreated-asc) pull requests between Lagrange and Lagny‎.
 
