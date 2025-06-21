@@ -4,9 +4,11 @@
 
 ## User-facing features
 
-* When a flight plan was changed, the related orbit analyser would complete its computation before taking the change into account; for analyses that are time-consuming, this forced the user to wait in between adjustments of the flight plan; this has been fixed by interrupting the analysis (and starting a new one) on every flight plan change ([#4216](https://github.com/mockingbirdnest/Principia/issues/4216)).
+* When a flight plan was changed, the related orbit analyser would complete its computation before taking the change into account; for analyses that are time-consuming, this forced the user to wait in between adjustments to the flight plan; this has been fixed by interrupting the analysis (and starting a new one) on every flight plan change ([#4216](https://github.com/mockingbirdnest/Principia/issues/4216)).
 
-* A button has been added to the plotting frame selection to quickly move the focus to a celestial; this avoids the routine of zooming out, clicking on the desired celestial, zooming in ([#4191](https://github.com/mockingbirdnest/Principia/issues/4191)).
+* A button <img src="https://github.com/user-attachments/assets/837fdc8f-b19f-4cd1-abad-76c759caaf92" width="20" height="20"> has been added to the plotting frame selection to quickly move the focus to a celestial; this avoids the routine of zooming out, clicking on the desired celestial, and zooming in ([#4191](https://github.com/mockingbirdnest/Principia/issues/4191)).
+
+* The `0` button has been removed from the slider used to define the final time of a flight plan; this button never made any sense because a flight plan of length 0 is impossible ([#4153](https://github.com/mockingbirdnest/Principia/issues/4153)).
 
 ## Known issues
 
