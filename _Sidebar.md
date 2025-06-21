@@ -1,4 +1,5 @@
 ### Versions
+* [Laguerre](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#laguerre)
 * [Lagrange](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#lagrange)
 * [Lagny](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#lagny)
 * [خیام](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#%D8%AE%DB%8C%D8%A7%D9%85)
