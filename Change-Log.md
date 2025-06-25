@@ -1,7 +1,5 @@
 # [Laguerre](https://en.wikipedia.org/wiki/Edmond_Laguerre)
 
-*This is a draft of the change log.  Laguerre is not yet available.*
-
 ## User-facing features
 
 * When a flight plan was changed, the related orbit analyser would complete its computation before taking the change into account; for analyses that are time-consuming, this forced the user to wait in between adjustments to the flight plan; this has been fixed by interrupting the analysis (and starting a new one) on every flight plan change ([#4216](https://github.com/mockingbirdnest/Principia/issues/4216)).
