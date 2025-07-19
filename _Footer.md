@@ -1,0 +1,1 @@
+Principia for Kerbal Space Program. For support, join the [IRC](https://esper.irclog.whitequark.org/principia), or go to the [KSP-RO discord server](https://discord.gg/gz2sbBGMK7) and go to the [respective channel](https://discord.com/channels/319857228905447436/480397772248580098).
