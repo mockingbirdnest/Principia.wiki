@@ -1,3 +1,15 @@
+# [Lambert](https://en.wikipedia.org/wiki/Johann_Heinrich_Lambert)
+
+## Bug fixes
+
+* Principia would crash with low probability (once every few hours on average) due to an internal inconsistency in the handling of trajectories which resulted in two positions being computed for the same time; this has been fixed by picking the "most trustworthy" position ([#4239](https://github.com/mockingbirdnest/Principia/issues/4239)).
+
+## Known issues
+
+* Starting with Klein, users have reported crashes very early in the game, when loading a save or entering the tracking station.  This seems to be related to an incompatibility between old versions of the Visual C++ redistributable and our compiler (Visual Studio 17.13.4).  You can tell that you are running into this problem because (1) the game crashes without a `FATAL` file and (2) the stack in the `error.log` and `Player.log` files starts with a line similar to: `0x00007FFC64473020 (MSVCP140) Thrd_yield` (the actual address may differ).  If you run into this, please [upgrade to the latest version of the Visual C++ redistributable](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170#latest-microsoft-visual-c-redistributable-version).
+
+For more details see all [11](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2025-06-21T11:00:00..2025-07-23T15:59:59+sort%3Acreated-asc) pull requests between Lambert and Laguerre.
+
 # [Laguerre](https://en.wikipedia.org/wiki/Edmond_Laguerre)
 
 ## User-facing features
@@ -8,12 +20,7 @@
 
 * The `0` button has been removed from the slider used to define the final time of a flight plan; this button never made any sense because a flight plan of length 0 is impossible ([#4153](https://github.com/mockingbirdnest/Principia/issues/4153)).
 
-## Known issues
-
-* Starting with Klein, users have reported crashes very early in the game, when loading a save or entering the tracking station.  This seems to be related to an incompatibility between old versions of the Visual C++ redistributable and our compiler (Visual Studio 17.13.4).  You can tell that you are running into this problem because (1) the game crashes without a `FATAL` file and (2) the stack in the `error.log` and `Player.log` files starts with a line similar to: `0x00007FFC64473020 (MSVCP140) Thrd_yield` (the actual address may differ).  If you run into this, please [upgrade to the latest version of the Visual C++ redistributable](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170#latest-microsoft-visual-c-redistributable-version).
-
 For more details see all [6](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2025-05-25T23:00:00..2025-06-21T10:59:59+sort%3Acreated-asc) pull requests between Laguerre and Lagrange.
-
 
 # [Lagrange](https://en.wikipedia.org/wiki/Joseph-Louis_Lagrange)
 
