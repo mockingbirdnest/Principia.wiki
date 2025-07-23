@@ -2,7 +2,7 @@
 
 ## Bug fixes
 
-* Principia would crash with low probability (once every few hours on average) due to an internal inconsistency in the handling of trajectories which resulted in two positions being computed for the same time; this has been fixed by picking the "most trustworthy" position ([#4239](https://github.com/mockingbirdnest/Principia/issues/4239)).
+* Principia would crash with low probability (once every few hours on average) due to an internal inconsistency in the handling of trajectories which resulted in two positions being computed for the same time; this has been fixed by only retaining the "most trustworthy" position ([#4239](https://github.com/mockingbirdnest/Principia/issues/4239)).
 
 ## Known issues
 
