@@ -1,4 +1,5 @@
 ### Versions
+* [Lambert](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#lambert)
 * [Laguerre](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#laguerre)
 * [Lagrange](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#lagrange)
 * [Lagny](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#lagny)
