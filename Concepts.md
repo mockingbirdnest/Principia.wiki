@@ -140,7 +140,7 @@ The controls that let you plan your flight won't allow you to tune your Δv or y
 
 ## Flight planning user interface
 
-Now on to flight planning. A flight plan is made of a number of *manœuvres*, which are segments where your engine is burning. These segments are painted in solid orange red. In between manœuvres, your vessel is *coasting*, i.e., is just moving under the influence of gravity. The coasting segments are painted in dashed baby blue.
+Now on to flight planning. A flight plan is made of a number of *manœuvres*, which are segments where your engine is burning. These segments are painted in solid pink ![](http://via.placeholder.com/10/ff81c0?text=%20). In between manœuvres, your vessel is *coasting*, i.e., is just moving under the influence of gravity. The coasting segments are painted in dashed periwinkle blue ![](http://via.placeholder.com/10/8f99fb?text=%20).
 
 To create a flight plan, click `Flight plan...` on the main Principia UI. This opens the flight plan editor. At the top you can specify the overall `Plan length`. No burn can be beyond the end of the flight plan, so in order to add burns in the distant future you may have to increase the plan length. The parameters `Maximal step count per segment` and `Tolerance` control the accuracy of the computation of each segment (burn or coasting) of your plan. As explained above, a long flight plan with very accurate computations might make the game feel sluggish.
 
