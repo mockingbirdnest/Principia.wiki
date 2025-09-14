@@ -24,7 +24,7 @@ A trajectory is a line depicting the positions of a vessel. In stock KSP, all tr
 For the active vessel, Principia may display three trajectories:
 * The *history*, painted in lime ![](http://placehold.co/10/aaff32/aaff32), shows where your vessel was in the past.
 * The *prediction*, painted in fuchsia ![](http://placehold.co/10/ed0dd9/ed0dd9), shows where your vessel will go if you just sit on your hands: no engine burns, no separations, no nothing.
-* The *flight plan*, painted in alternating segments of solid pink ![](http://placehol.co/10/ff81c0/ff81c0) and dashed periwinkle blue ![](http://placehold.co/10/8f99fb/8f99fb), shows where your vessel will go if you execute the planned flight plan with no errors (more on flight planning later).
+* The *flight plan*, painted in alternating segments of solid pink ![](http://placehold.co/10/ff81c0/ff81c0) and dashed periwinkle blue ![](http://placehold.co/10/8f99fb/8f99fb), shows where your vessel will go if you execute the planned flight plan with no errors (more on flight planning later).
 
 If there is a target vessel and the selected frame is not centred on the target, the trajectory of the target is also displayed:
 * its history is shown in goldenrod ![](http://placeholder.co/10/fac205/fac205).
