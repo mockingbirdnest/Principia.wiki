@@ -64,7 +64,7 @@ install_name_tool -change /usr/local/opt/llvm/lib/unwind/libunwind.1.dylib \
 
 ##### Location of the shared library
 
-Some users have reported that they had to copy the shared library from `/Applications/KSP_osx/GameData/Principia/MacOS64/principia.so` to `/Applications/KSP_osx/KSP.app/Contents/Frameworks/principia.so`.  The reason why the library is not found at the normal place is unclear.  See #4130.
+Some users have reported that they had to copy the shared library from `/Applications/KSP_osx/GameData/Principia/MacOS64/principia.so` to `/Applications/KSP_osx/KSP.app/Contents/Frameworks/principia.so`.  The reason why the library is not found at the normal place is unclear.  See [#4130](https://github.com/mockingbirdnest/Principia/issues/4130).
 
 #### Linux users
 
