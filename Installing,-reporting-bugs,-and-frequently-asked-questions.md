@@ -36,7 +36,35 @@ Make sure you put the DLL in the right place. The Principia DLL should be at `<K
 If you get the message "Dependencies, namely the Microsoft Visual C++ 2015-2019 Redistributable, were not found", well, you need to install the [x64 Microsoft Visual C++ 2015-2019 Redistributable](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170#latest-microsoft-visual-c-redistributable-version).
 
 #### Mac users
-You need Sierra or later.
+
+You need Ventura or later.
+
+##### ARM hardware
+
+For machines with ARM processors (Apple M1 to Apple M4 and variants) some extra steps are required to make sure that the Principia shared library can be loaded: that library targets `x86_64` so the necessary dependencies may not exist on your system:
+```
+/usr/bin/arch -x86_64 /bin/bash -lc '/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"'
+
+/usr/bin/arch -x86_64 /bin/bash -lc 'brew install llvm@17 || brew install llvm'
+
+chmod u+w "/Applications/KSP_osx/GameData/Principia/MacOS64/principia.so"
+
+install_name_tool -change /usr/local/opt/llvm/lib/c++/libc++.1.dylib \
+  /usr/lib/libc++.1.dylib \
+  "/Applications/KSP_osx/GameData/Principia/MacOS64/principia.so"
+
+install_name_tool -change /usr/local/opt/llvm/lib/c++/libc++abi.1.dylib \
+  /usr/lib/libc++abi.dylib \
+  "/Applications/KSP_osx/GameData/Principia/MacOS64/principia.so"
+
+install_name_tool -change /usr/local/opt/llvm/lib/unwind/libunwind.1.dylib \
+  /usr/local/opt/llvm@17/lib/libunwind.1.dylib \
+  "/Applications/KSP_osx/GameData/Principia/MacOS64/principia.so"
+```
+
+##### Location of the shared library
+
+Some users have reported that they had to copy the shared library from `/Applications/KSP_osx/GameData/Principia/MacOS64/principia.so` to `/Applications/KSP_osx/KSP.app/Contents/Frameworks/principia.so`.  The reason why the library is not found at the normal place is unclear.  See #4130.
 
 #### Linux users
 
