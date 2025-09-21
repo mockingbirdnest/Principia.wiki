@@ -1,3 +1,15 @@
+# [Lánczos](https://en.wikipedia.org/wiki/Cornelius_Lanczos)
+
+No user-visible changes in this version.  There were however significant changes to the internals of the library which will be foundational for future improvements.
+
+## Library changes
+
+* Principia now uses our own correctly-rounded implementation of the `Sin` and `Cos` functions instead of the platform library implementation.  This is a first step towards making the saves portable across different operating systems and different versions of an operating system.  Our implementation falls back to the [CORE-MATH](https://gitlab.inria.fr/core-math/core-math) library to handle difficult cases.
+
+* The mechanism used for loading the Principia DLL has been changed so that, in the future, it will be possible to load different DLLs depending on the capabilities of the underlying processor.  This will enable the use of more advanced instruction sets while still supporting legacy hardware.
+
+For more details see all [29](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2025-08-20T17:00:00..2025-09-21T10:59:59+sort%3Acreated-asc) pull requests between Lánczos and Lamé.
+
 # [Lamé](https://en.wikipedia.org/wiki/Gabriel_Lam%C3%A9)
 
 No user-visible changes in this version.
