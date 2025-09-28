@@ -12,7 +12,7 @@ Don't reuse an existing save after installing Principia for the first time, crea
 **Additionally, never add/remove celestial bodies to an existing save, as this will corrupt your save file.** Create a new save instead.
 
 # Uninstalling Principia
-You will need to delete the `[your KSP instance]/GameData/Principia` folder. You can also remove the `[your KSP instance]/glog` folder if it is taking up a lot of space, although you do not have to.
+You will need to delete the `[your KSP instance]/GameData/Principia` folder. You can also remove the `[your KSP instance]/glog` folder if it is taking up a lot of space, although you do not have to. If in an ([existing save](#existing_save)), your vessels might be all over the place after uninstalling.
 
 # Installing “Trappist-1 for Principia”
 “Trappist-1 for Principia” is a mini-mod that simulates the [TRAPPIST-1](https://en.wikipedia.org/wiki/TRAPPIST-1) extrasolar planetary system. TRAPPIST-1 is composed of seven tightly coupled Earth-like planets orbiting close to an ultracool dwarf star where *n*-body gravitation plays an important role, so it's an interesting application of Principia.
@@ -126,7 +126,7 @@ Steam [only supports the most recent Ubuntu LTS](https://help.steampowered.com/e
 See [#4131](https://github.com/mockingbirdnest/Principia/issues/4131#issuecomment-2465574556) for details.
 
 ## <a name="existing_save"></a>My vessels are all over the place
-After installing Principia, you should start from a clean slate with all vessels on the ground.  If you try to reuse an existing save, you may or may not like the result. We will restart integration of the solar system since the origin (it will take a little while the first time you start the game with Principia) and we'll move the celestials to the positions that we have computed. As an example, the Moon is likely to move quite a bit, so if you were flying towards the Moon you may find yourself going towards the-moon-is-not-here-anymore.
+After installing (or uninstalling) Principia, you should start from a clean slate with all vessels on the ground.  If you try to reuse an existing save, you may or may not like the result. We will restart integration of the solar system since the origin (it will take a little while the first time you start the game with Principia) and we'll move the celestials to the positions that we have computed. As an example, the Moon is likely to move quite a bit, so if you were flying towards the Moon you may find yourself going towards the-moon-is-not-here-anymore.
 
 # Usage recommendations
 ## Timewarping
