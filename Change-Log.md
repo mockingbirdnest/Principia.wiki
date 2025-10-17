@@ -4,7 +4,7 @@
 
 No user-visible changes in this version.  We have been working on optimizing code for processors that support AVX, but this is not ready for release yet.
 
-For more details see all [xx](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2025-09-21T11:00:00..2025-10-17T17:59:59+sort%3Acreated-asc) pull requests between Landau and Lánczos.
+For more details see all [16](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2025-09-21T11:00:00..2025-10-17T17:59:59+sort%3Acreated-asc) pull requests between Landau and Lánczos.
 
 # [Lánczos](https://en.wikipedia.org/wiki/Cornelius_Lanczos)
 
