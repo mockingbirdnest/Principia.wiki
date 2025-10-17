@@ -1,3 +1,9 @@
+# [Laplace](https://en.wikipedia.org/wiki/Pierre-Simon_Laplace)
+
+*This is a draft of the change log; Laplace is not available yet.*
+
+For more details see all [xx](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2025-09-21T11:00:00..2025-10-17T17:59:59+sort%3Acreated-asc) pull requests between Laplace and Lánczos.
+
 # [Lánczos](https://en.wikipedia.org/wiki/Cornelius_Lanczos)
 
 No user-visible changes in this version.  There were however significant changes to the internals of the library which will be foundational for future improvements.
