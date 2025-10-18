@@ -275,14 +275,6 @@ If you wish to ask questions, you may want to ask questions on the #principia ch
 Bear in mind however that there isn't always someone around who can answer your question right away; if no-one is around, you may want to stay on the channel for a while.
 
 # Random user comments
-## I don't like your navballs!
-The `<KSP directory>\Principia\assets\navball_compass.png` file can be removed and it will revert to the stock navball.
-The other textures cannot be removed (this would cause a crash), but you can replace them by any `png` you like, including the stock navball which can be found, e.g., in the [forums](http://forum.kerbalspaceprogram.com/index.php?/topic/138490-request-navball-map/#comment-2549941).  Note that you may have to rotate the stock navball for some of our reference frames.
-
-There are also useful threads in the [forums](http://forum.kerbalspaceprogram.com/index.php?/topic/63113-making-high-contrast-nav-ball/&page=8) where users publish custom navballs.
-
-If you are simply dissatisfied with the colours, but like the general style, this repository contains *Mathematica* [code](https://github.com/mockingbirdnest/Principia/blob/master/mathematica/navball.wl) to generate navballs, that you can tweak to your liking.
-
 ## Why don't you keep the planets on rails, it would improve performance?
 While "rails" (Keplerian evolution) is not entirely unrelated to something that *could* improve performance, it would do the exact opposite with the current choice of integrator. One still needs to compute the positions of all bodies every time the force on a spacecraft is needed, so the Keplerian evolution would have to be computed instead of the forces on the bodies. Given that the computation of Keplerian evolution is costly (one needs to solve [Kepler's equation](http://en.wikipedia.org/wiki/Kepler%27s_equation), which requires a big lookup table or a handful of trigonometric function evaluations) the quadratic-to-linear change is completely dwarfed by this cost for 20 or so massive bodies.
 
@@ -302,9 +294,9 @@ It all depends on whether your system was sanely designed. If it has 50 Duna-siz
 ## Couldn't you gain performance by ignoring the influence of far-away bodies or by using a nonsymplectic integrator instead?
 We have thought about these options, and we will implement those that might yield improvements in due time in order to get as much accuracy as we can out of a given computational cost.
 
-## What is oblateness / $J_2$ / $C_n^m$?
-The Earth is not a point mass nor a homogeneous sphere: it is an extended body. This has an effect on its gravitational field [that can be described by coefficients corresponding to spherical harmonics](https://en.wikipedia.org/wiki/Geopotential_model#The_deviations_of_Earth.27s_gravitational_field_from_that_of_a_homogeneous_sphere). Notably, the earth has an equatorial bulge, which corresponds to the $J_2$ coefficient---the $J_2$ coefficient can be referred to in terms of the related $C_2^0$ coefficient.  $C_n^m$ for higher values of $n$ and $m$ describe finer features of the geopotential: together, the $C_n^m$ for the Moon describe the mass concentrations ([mascons](https://en.wikipedia.org/wiki/Mass_concentration_(astronomy))).
-The $J_2$ coefficient strongly affects orbits around the Earth, causing apsidal and [nodal precession](https://en.wikipedia.org/wiki/Nodal_precession). For instance, [молния orbits minimize apsidal precession by having an inclination of 63.4°](https://en.wikipedia.org/wiki/Molniya_orbit#Properties), and [heliosynchronous](https://en.wikipedia.org/wiki/Sun-synchronous_orbit) orbits [exploit nodal precession](https://en.wikipedia.org/wiki/Sun-synchronous_orbit#Technical_details) to stay aligned with the sun.
+## What is oblateness / $\ J_2$ / $C_n^m$?
+The Earth is not a point mass nor a homogeneous sphere: it is an extended body. This has an effect on its gravitational field [that can be described by coefficients corresponding to spherical harmonics](https://en.wikipedia.org/wiki/Geopotential_model#The_deviations_of_Earth.27s_gravitational_field_from_that_of_a_homogeneous_sphere). Notably, the earth has an equatorial bulge, which corresponds to the $\ J_2$ coefficient—the $\ J_2$ coefficient can be referred to in terms of the related $C_2^0$ coefficient.  $C_n^m$ for higher values of $n$ and $m$ describe finer features of the geopotential: together, the $C_n^m$ for the Moon describe the mass concentrations ([mascons](https://en.wikipedia.org/wiki/Mass_concentration_(astronomy))).
+The $\ J_2$ coefficient strongly affects orbits around the Earth, causing apsidal and [nodal precession](https://en.wikipedia.org/wiki/Nodal_precession). For instance, [молния orbits minimize apsidal precession by having an inclination of 63.4°](https://en.wikipedia.org/wiki/Molniya_orbit#Properties), and [heliosynchronous](https://en.wikipedia.org/wiki/Sun-synchronous_orbit) orbits [exploit nodal precession](https://en.wikipedia.org/wiki/Sun-synchronous_orbit#Technical_details) to stay aligned with the sun.
 
 ## What is the epoch of the RSS initial state, and what timescale is used?
 The initial state config gives the solar system its state as given by the JPL HORIZONS service for 1950-01-01T00:00:00 *Temps Dynamique Barycentrique*. The state is however integrated before the game starts, so that the
