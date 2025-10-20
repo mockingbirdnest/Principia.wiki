@@ -1,3 +1,5 @@
+**IMPORTANT:** [Landau](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#landau) is the last version to support an external API for other KSP mods.  Starting with the November version, Laplace, the API entry points will return `unimplemented`.  Starting with the December version, Laurent, they will be removed.
+
 Principia provides an API that allows other mods to take its effects into account.
 
 Mods should use the interface by reflection.
