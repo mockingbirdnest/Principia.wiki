@@ -1,7 +1,5 @@
 # [Landau](https://en.wikipedia.org/wiki/Edmund_Landau)
 
-*This is a draft of the change log; Landau is not available yet.*
-
 **IMPORTANT:** Landau is the last version to support an [external API for other KSP mods](https://github.com/mockingbirdnest/Principia/wiki/Interface-for-other-KSP-mods).  Starting with the November version, Laplace, the API entry points will return `unimplemented`.  Starting with the December version, Laurent, they will be removed.
 
 No user-visible changes in this version.  We have been working on optimizing code for processors that support AVX, but this is not ready for release yet.
