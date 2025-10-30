@@ -265,9 +265,6 @@ For instance, this is the solar eclipse of 1952-02-25, as seen from Semnan:
 ## Can I do rendezvous?
 Yes; we have a plotting frame for that, target-centred local-vertical, local-horizontal, which is a fan favourite. See [this guide](https://github.com/mockingbirdnest/Principia/wiki/A-guide-to-performing-low-orbit-rendezvous).
 
-## Why isn't the stock cheat menu working for setting my orbit/position?
-You'll need to turn on hack gravity for the cheat menu to properly set your orbit/position, otherwise Principia will override it. You can turn off hack gravity after you set your orbit/position.
-
 # Getting Help
 ## #principia
 If you wish to ask questions, you may want to ask questions on the #principia channel, which is accessible via:
@@ -304,3 +301,6 @@ The $\ J_2$ coefficient strongly affects orbits around the Earth, causing apsida
 ## What is the epoch of the RSS initial state, and what timescale is used?
 The initial state config gives the solar system its state as given by the JPL HORIZONS service for 1950-01-01T00:00:00 *Temps Dynamique Barycentrique*. The state is however integrated before the game starts, so that the
 game starts at 1951-01-01T00:00:00 *Temps Dynamique Barycentrique*.
+
+## Why isn't the stock cheat menu working for setting my orbit/position?
+You'll need to turn on hack gravity for the cheat menu to properly set your orbit/position, otherwise Principia will override it. You can turn off hack gravity after you set your orbit/position.
