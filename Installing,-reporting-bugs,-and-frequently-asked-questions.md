@@ -45,7 +45,7 @@ For machines with ARM processors (Apple M1 to Apple M4 and variants) some extra 
 ```
 /usr/bin/arch -x86_64 /bin/bash -lc '/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"'
 
-/usr/bin/arch -x86_64 /bin/bash -lc 'brew install llvm@17 || brew install llvm'
+/usr/bin/arch -x86_64 /bin/bash -lc 'brew install llvm@20 || brew install llvm'
 
 chmod u+w "/Applications/KSP_osx/GameData/Principia/MacOS64/principia.so"
 
@@ -58,7 +58,7 @@ install_name_tool -change /usr/local/opt/llvm/lib/c++/libc++abi.1.dylib \
   "/Applications/KSP_osx/GameData/Principia/MacOS64/principia.so"
 
 install_name_tool -change /usr/local/opt/llvm/lib/unwind/libunwind.1.dylib \
-  /usr/local/opt/llvm@17/lib/libunwind.1.dylib \
+  /usr/local/opt/llvm@20/lib/libunwind.1.dylib \
   "/Applications/KSP_osx/GameData/Principia/MacOS64/principia.so"
 ```
 
