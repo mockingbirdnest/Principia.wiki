@@ -1,3 +1,21 @@
+# [Laplace](https://en.wikipedia.org/wiki/Pierre-Simon_Laplace)
+
+**IMPORTANT:** Starting with this version, the entry points of the [external API for other KSP mods](https://github.com/mockingbirdnest/Principia/wiki/Interface-for-other-KSP-mods) all return `unimplemented`.  Starting with the December version, Laurent, they will be removed.
+
+## User-facing features
+
+* The Principia windows used to be semi-transparent, which was hampering legibility when many visual elements were displayed in the background; this has been fixed by making them opaque ([#4333](https://github.com/mockingbirdnest/Principia/issues/4333)).
+
+* The main Principia window was always shown, using up screen real estate even in cases where it was not immediately needed; it can now be closed independently ([#4344](https://github.com/mockingbirdnest/Principia/issues/4344)), and the new interaction model is as follows:
+  * the main window may be hidden either by using its close button or by clicking on the Principia icon;
+  * when it is hidden, other windows remain visible;
+  * these other windows may be closed individually by using their close button;
+  * the main window can be reopened by clicking on the Principia icon again;
+  * other windows may be brought up from the buttons in the main window, no changes here.
+
+
+For more details see all [8](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2025-10-17T18:00:00..2025-11-19T11:59:59+sort%3Acreated-asc) pull requests between Laplace and Landau.
+
 # [Landau](https://en.wikipedia.org/wiki/Edmund_Landau)
 
 **IMPORTANT:** Landau is the last version to support an [external API for other KSP mods](https://github.com/mockingbirdnest/Principia/wiki/Interface-for-other-KSP-mods).  Starting with the November version, Laplace, the API entry points will return `unimplemented`.  Starting with the December version, Laurent, they will be removed.
