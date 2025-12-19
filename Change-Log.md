@@ -11,6 +11,8 @@ For more details see all [7](https://github.com/mockingbirdnest/Principia/pulls?
 
 # [Laplace](https://en.wikipedia.org/wiki/Pierre-Simon_Laplace)
 
+**IMPORTANT:** Starting with this version, the entry points of the [external API for other KSP mods](https://github.com/mockingbirdnest/Principia/wiki/Interface-for-other-KSP-mods) all return `unimplemented`. Starting with the December version, Laurent, they will be removed.
+
 ## User-facing features
 
 * The Principia windows used to be semi-transparent, which was hampering legibility when many visual elements were displayed in the background; this has been fixed by making them opaque ([#4333](https://github.com/mockingbirdnest/Principia/issues/4333)).
