@@ -1,4 +1,5 @@
 ### Versions
+* [Laurent](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#laurent)
 * [Laplace](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#laplace)
 * [Landau](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#landau)
 * [Lánczos](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#l%C3%A1nczos)
