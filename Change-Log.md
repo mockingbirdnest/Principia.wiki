@@ -1,6 +1,15 @@
-# [Laplace](https://en.wikipedia.org/wiki/Pierre-Simon_Laplace)
 
-**IMPORTANT:** Starting with this version, the entry points of the [external API for other KSP mods](https://github.com/mockingbirdnest/Principia/wiki/Interface-for-other-KSP-mods) all return `unimplemented`.  Starting with the December version, Laurent, they will be removed.
+# [Laurent](https://en.wikipedia.org/wiki/Pierre_Alphonse_Laurent)
+
+**IMPORTANT:** Starting with this version, the entry points of the [external API for other KSP mods](https://github.com/mockingbirdnest/Principia/wiki/Interface-for-other-KSP-mods) have been removed.
+
+## User-facing features
+
+* A button <img src="https://github.com/user-attachments/assets/837fdc8f-b19f-4cd1-abad-76c759caaf92" width="20" height="20"> has been added to the plotting frame selection when a target vessel is selected; it makes it possible to quickly move the focus to that vessel; this is a follow-up to the work that was done in [Laguerre](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#laguerre) to support focusing on a celestial ([#4355](https://github.com/mockingbirdnest/Principia/issues/4355)).
+
+For more details see all [7](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2025-11-19T12:00:00..2025-12-18T13:59:39+sort%3Acreated-asc) pull requests between Laurent and Laplace.
+
+# [Laplace](https://en.wikipedia.org/wiki/Pierre-Simon_Laplace)
 
 ## User-facing features
 
@@ -12,7 +21,6 @@
   * these other windows may be closed individually by using their close button;
   * the main window can be reopened by clicking on the Principia icon again;
   * other windows may be brought up from the buttons in the main window, no changes here.
-
 
 For more details see all [8](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2025-10-17T18:00:00..2025-11-19T11:59:59+sort%3Acreated-asc) pull requests between Laplace and Landau.
 
