@@ -2,6 +2,16 @@
 
 *This is a draft of the change log; Lebesgue is not available yet.*
 
+## User-facing features
+
+* For each supported operating system (Windows, Ubuntu, macOS) Principia is now comprised of two distinct binaries: one for "recent" processors with FMA and AVX support (added in Piledriver in 2012 and Haswell in 2013); and one for legacy processors without FMA and AVX.  The choice of the binary to use is made automatically based on the CPU flags.  This separation makes it possible to take advantage of 256-bit SIMD instructions and of FMA, while still supporting users with ancient machines.  In particular, we expect significant performance improvements when running on Linux with recent processors.  Note that Apple ARM-based processors rely on Rosetta 2 for emulation, and the emulator does not claim to support FMA and AVX, so Principia will go through the legacy code paths.  Going forward we will focus our optimization on recent processors.  ([#3019](https://github.com/mockingbirdnest/Principia/issues/3019).)
+
+* Evaluation of polynomial has been optimized somewhat.
+
+## Bug fixes
+
+* Principia would crash when trying to create a new save on a pre-Haswell or pre-K10 processor, because of an attempt to execute the missing `lzcnt` instruction; this has been fixed by falling back to a software implementation when the instruction is missing ([#4384](https://github.com/mockingbirdnest/Principia/issues/4384)).
+
 For more details see all [39](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2025-12-18T14:00:00..2026-01-08T20:59:59+sort%3Acreated-asc) pull requests between Lebesgue and Laurent.
 
 # [Laurent](https://en.wikipedia.org/wiki/Pierre_Alphonse_Laurent)
