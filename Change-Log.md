@@ -1,3 +1,8 @@
+# [Lebesgue](https://en.wikipedia.org/wiki/Henri_Lebesgue)
+
+*This is a draft of the change log; Lebesgue is not available yet.*
+
+For more details see all [39](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2025-12-18T14:00:00..2026-01-08T20:59:59+sort%3Acreated-asc) pull requests between Lebesgue and Laurent.
 
 # [Laurent](https://en.wikipedia.org/wiki/Pierre_Alphonse_Laurent)
 
