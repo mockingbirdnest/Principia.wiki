@@ -1,7 +1,5 @@
 # [Lebesgue](https://en.wikipedia.org/wiki/Henri_Lebesgue)
 
-*This is a draft of the change log; Lebesgue is not available yet.*
-
 ## User-facing features
 
 * For each supported operating system (Windows, Ubuntu, macOS) Principia now comprises two distinct binaries: one for "recent" processors with FMA and AVX support (added in Piledriver in 2012 and Haswell in 2013); and one for legacy processors without FMA and AVX.  The choice of the binary to use is made automatically based on the CPU flags.  This separation makes it possible to take advantage of 256-bit SIMD instructions and of FMA, while still supporting users with ancient machines.  In particular, we expect significant performance improvements when running on Linux with recent processors.  Note that Apple ARM-based processors rely on Rosetta 2 for emulation, and the emulator does not claim to support FMA and AVX, so Principia will go through the legacy code paths.  Going forward we will focus our optimization on recent processors.  ([#3019](https://github.com/mockingbirdnest/Principia/issues/3019).)
