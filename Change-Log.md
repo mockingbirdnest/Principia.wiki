@@ -1,3 +1,11 @@
+# [Лефшец](https://en.wikipedia.org/wiki/Solomon_Lefschetz)
+
+## User-facing features
+
+* The representation of vessel trajectories has been made somewhat more compact and faster ([#4405](https://github.com/mockingbirdnest/Principia/pull/4405), [#4415](https://github.com/mockingbirdnest/Principia/pull/4415)).
+
+For more details see all [24](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2026-01-08T21:00:00..2026-02-15T15:59:59+sort%3Acreated-asc) pull requests between Лефшец and Lebesgue.
+
 # [Lebesgue](https://en.wikipedia.org/wiki/Henri_Lebesgue)
 
 ## User-facing features
