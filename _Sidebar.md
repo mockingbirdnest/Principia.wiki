@@ -1,4 +1,5 @@
 ### Versions
+* [Лефшец](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#%D0%BB%D0%B5%D1%84%D1%88%D0%B5%D1%86)
 * [Lebesgue](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#lebesgue)
 * [Laurent](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#laurent)
 * [Laplace](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#laplace)
