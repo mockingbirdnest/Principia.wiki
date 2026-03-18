@@ -1,3 +1,21 @@
+# [Legendre](https://en.wikipedia.org/wiki/Adrien-Marie_Legendre)
+
+## User-facing features
+
+* In the frame selection window, it was not possible to pin the sun, and therefore its trajectory would always disappear when hiding unpinned celestials.  This has been fixed by making the sun pinnable just like the other celestials.  The button <img width="20" height="20" alt="pinned" src="https://github.com/user-attachments/assets/e7698fb9-fe9a-49a3-98b8-491c35f47fbe" />
+ indicates that a celestial is pinned and the button <img width="20" height="20" alt="unpinned" src="https://github.com/user-attachments/assets/2d1e9d59-dedf-48fd-9d99-906f96cf928c" /> indicates that it is unpinned.  ([#4410](https://github.com/mockingbirdnest/Principia/issues/4410).)
+
+* When the orbit analyser detects a collision with a celestial or a reentry in the atmosphere, it now display the time until the collision or reentry ([#4206](https://github.com/mockingbirdnest/Principia/issues/4206)).
+
+## Bug fixes
+
+* Principia used to do a considerable amount of memory allocations and deallocations when drawing trajectories.  We suspect that this could cause performance problems in heavily modded games where memory may be at a premium.  This has been fixed by reusing the same data structures across drawing operations.  ([#4448](https://github.com/mockingbirdnest/Principia/issues/4448).)
+
+* When a vessel was orbiting at low altitude (100 km on Kerbin), moving the mouse over a Principia window would cause the camera to spin; this has been fixed by correctly maintaining the camera orientation even when the camera controls are locked ([#4413](https://github.com/mockingbirdnest/Principia/issues/4413)).
+
+
+For more details see all [27](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2026-02-15T16:00:00..2026-03-16T17:59:59+sort%3Acreated-asc) pull requests between Legendre and Лефшец.
+
 # [Лефшец](https://en.wikipedia.org/wiki/Solomon_Lefschetz)
 
 ## User-facing features
