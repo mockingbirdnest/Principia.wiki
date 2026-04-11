@@ -30,7 +30,7 @@ Our mini-mod comes as a patch on top of [@GregroxMun](https://github.com/Gregrox
 ## It's not starting!
 32-bit platforms are no longer supported, you must be on a 64-bit platform.
 
-Make sure you put the DLL in the right place. The Principia DLL should be at `<KSP directory>\GameData\Principia\{Linux64,MacOS64,x64}\principia.dll`.
+Make sure you put the DLL in the right place. The Principia DLL should be at `<KSP directory>\GameData\Principia\{Linux,macOS,Windows}\{x64,x64_AVX_FMA}\principia.dll`.
 
 #### Windows users
 If you get the message "Dependencies, namely the Microsoft Visual C++ 2015-2019 Redistributable, were not found", well, you need to install the [x64 Microsoft Visual C++ 2015-2019 Redistributable](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170#latest-microsoft-visual-c-redistributable-version).
@@ -47,24 +47,25 @@ For machines with ARM processors (Apple M1 to Apple M4 and variants) some extra 
 
 /usr/bin/arch -x86_64 /bin/bash -lc 'brew install llvm@20 || brew install llvm'
 
-chmod u+w "/Applications/KSP_osx/GameData/Principia/MacOS64/principia.so"
+chmod u+w "/Applications/KSP_osx/GameData/Principia/macOS/x64/principia.so"
 
 install_name_tool -change /usr/local/opt/llvm/lib/c++/libc++.1.dylib \
   /usr/lib/libc++.1.dylib \
-  "/Applications/KSP_osx/GameData/Principia/MacOS64/principia.so"
+  "/Applications/KSP_osx/GameData/Principia/macOS/x64/principia.so"
 
 install_name_tool -change /usr/local/opt/llvm/lib/c++/libc++abi.1.dylib \
   /usr/lib/libc++abi.dylib \
-  "/Applications/KSP_osx/GameData/Principia/MacOS64/principia.so"
+  "/Applications/KSP_osx/GameData/Principia/macOS/x64/principia.so"
 
 install_name_tool -change /usr/local/opt/llvm/lib/unwind/libunwind.1.dylib \
   /usr/local/opt/llvm@20/lib/libunwind.1.dylib \
-  "/Applications/KSP_osx/GameData/Principia/MacOS64/principia.so"
+  "/Applications/KSP_osx/GameData/Principia/macOS/x64/principia.so"
 ```
+and similarly for the `x64_AVX_FMA` libraries.
 
 ##### Location of the shared library
 
-Some users have reported that they had to copy the shared library from `/Applications/KSP_osx/GameData/Principia/MacOS64/principia.so` to `/Applications/KSP_osx/KSP.app/Contents/Frameworks/principia.so`.  The reason why the library is not found at the normal place is unclear.  See [#4130](https://github.com/mockingbirdnest/Principia/issues/4130).
+Some users have reported that they had to copy the shared library from `/Applications/KSP_osx/GameData/Principia/macOS/x64/principia.so` to `/Applications/KSP_osx/KSP.app/Contents/Frameworks/principia.so`.  The reason why the library is not found at the normal place is unclear.  See [#4130](https://github.com/mockingbirdnest/Principia/issues/4130).
 
 #### Linux users
 
