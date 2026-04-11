@@ -79,7 +79,7 @@ Also, your working directory *needs* to be `<KSP directory>`, otherwise `princip
 
 Principia is linked against libraries named `libc++.so.1`, `libc++abi.so.1`, and `libunwind.so.1`.  Users of Arch Linux have reported problems because apparently the libraries don't have the `.1` suffix on their system.  The fix is simply to create symlinks so that files named `.1` are found by the loader.
 
-To find which libraries are not being found run `ldd <KSP directory>/GameData/Principia/Linux64/principia.so`. An example output on a Redhat based distro:
+To find which libraries are not being found run `ldd <KSP directory>/GameData/Principia/Linux/x64/principia.so`. An example output on a Redhat based distro:
 ```
 	linux-vdso.so.1 (0x00007ffc3cd42000)
 	libpthread.so.0 => /lib64/libpthread.so.0 (0x00007f4befb43000)
