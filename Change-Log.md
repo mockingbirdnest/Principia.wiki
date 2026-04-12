@@ -1,3 +1,11 @@
+# [Lehmer](https://en.wikipedia.org/wiki/D._H._Lehmer)
+
+## Bug fixes
+
+* When a vessel with a planned manœuvre was deleted, the marker for the manœuvre (a trihedron) would sometimes remain visible, and clicking on that marker would crash Principia; this has been fixed by correctly deleting the markers when the vessel gets deleted ([#4350](https://github.com/mockingbirdnest/Principia/issues/4350)).
+
+For more details see all [41](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2026-03-16T18:00:00..2026-04-12T15:29:59+sort%3Acreated-asc) pull requests between Lehmer and Legendre.
+
 # [Legendre](https://en.wikipedia.org/wiki/Adrien-Marie_Legendre)
 
 ## User-facing features
@@ -12,7 +20,6 @@
 * Principia used to do a considerable amount of memory allocations and deallocations when drawing trajectories.  We suspect that this could cause performance problems in heavily modded games where memory may be at a premium.  This has been fixed by reusing the same data structures across drawing operations.  ([#4448](https://github.com/mockingbirdnest/Principia/issues/4448).)
 
 * When a vessel was orbiting at low altitude (100 km on Kerbin) or landed, moving the mouse over a Principia window would cause the camera to spin; this has been fixed by correctly maintaining the camera orientation even when the camera controls are locked ([#4231](https://github.com/mockingbirdnest/Principia/issues/4231), [#4413](https://github.com/mockingbirdnest/Principia/issues/4413)).
-
 
 For more details see all [27](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2026-02-15T16:00:00..2026-03-16T17:59:59+sort%3Acreated-asc) pull requests between Legendre and Лефшец.
 
