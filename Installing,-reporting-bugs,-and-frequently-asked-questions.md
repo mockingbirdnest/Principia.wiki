@@ -186,6 +186,10 @@ F0806 20:09:52.450951 17528 ksp_plugin_adapter.cs:733] Terrain system returned N
 ```
 It seems that this problem only exists for some versions of RSS-Reborn, although it's hard to say which one as there seem to be several lurking around.  The bottom line is: if RSS-Reborn works for you, great; if it doesn't, we won't be able to support you.
 
+### Sol
+
+We have had two reports of the same terrain problems that plagued RSS-Reborn, see [#4417](https://github.com/mockingbirdnest/Principia/issues/4417) and [#4520](https://github.com/mockingbirdnest/Principia/issues/4520).  More broadly, quite a few users have reported strange problems with Sol, for instance [#4320](https://github.com/mockingbirdnest/Principia/issues/4320), [#4493](https://github.com/mockingbirdnest/Principia/issues/4493), [#4547](https://github.com/mockingbirdnest/Principia/issues/4547) and [Sol issue #14](https://github.com/RSS-Reborn/Sol-Configs/issues/14).  So our support policy is the same as for RSS-Reborn: if Sol works for you, great; if it doesn't, we won't be able to support you.
+
 ### AutomatedScreenshots
 
 This mod thinks that it can do saves from a thread other than the main thread.  KSP is fundamentally not thread-safe, so crashes are sure to happen.
