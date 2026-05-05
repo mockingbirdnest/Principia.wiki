@@ -64,7 +64,7 @@ Besides describing the general look and feel of the orbit, the elements can be u
 
 For a stable orbit, the variation of the semimajor axis and inclination will remain small.
 
-Most orbits will experience a precession (long-term drift) of Ω and ω (nodal and apsidal precession). When orbiting an oblate body, the nodal precession can only be eliminated if the orbit is strictly polar.
+Most orbits will experience a precession (long-term drift) of $Ω$ and $ω$ (nodal and apsidal precession). When orbiting an oblate body, the nodal precession can only be eliminated if the orbit is strictly polar.
 
 #### Frozen orbits
 
@@ -78,13 +78,13 @@ These can be classified (following the terminology of Ulrich Walter) in type I a
 
 ##### Type I frozen orbits: the critical inclination.
 
-If the inclination is i = 63°.43, the *critical inclination*, apsidal precession due to the geopotential is eliminated. This means that ω will remain constant, i.e., the apoapsis will remain in the same place on the orbit, regardless of the eccentricity and semimajor axis (note that, because of higher degree terms, the exact value of the critical inclination actually depends slightly on the semimajor axis).
+If the inclination is $i = 63°.43$, the *critical inclination*, apsidal precession due to the geopotential is eliminated. This means that ω will remain constant, i.e., the apoapsis will remain in the same place on the orbit, regardless of the eccentricity and semimajor axis (note that, because of higher degree terms, the exact value of the critical inclination actually depends slightly on the semimajor axis).
 
 This property is used by the [orbit of the Молния satellites](https://en.wikipedia.org/wiki/Molniya_orbit), in order to keep the apoapsis over the northern latitudes that they service.
 
 ##### Type II frozen orbits: frozen eccentricity.
 
-The other kind of frozen orbit requires ω = 90° or ω = 270°, i.e., apsides over the poles. In that case, the eccentricity must have a specific value, the *frozen eccentricity*, which depends on the inclination and the semimajor axis, as well as the gravitational field of the primary body.
+The other kind of frozen orbit requires $ω = 90°$ or $ω = 270°$, i.e., apsides over the poles. In that case, the eccentricity must have a specific value, the *frozen eccentricity*, which depends on the inclination and the semimajor axis, as well as the gravitational field of the primary body.
 
 The dependence of the frozen eccentricity on the inclination and semimajor axis can be complex; we recommend studying the literature on the subject, and, in practice, experimenting to see which values of the eccentricity keep the eccentricity and argument of periapsis under control for a given orbit.
 
@@ -122,18 +122,18 @@ Low Earth Orbit satellites also tend to have a ground track recurrence, especial
 The orbital analysis tool attempts to determine a cycle which is a good match to the current orbit.  While this works reasonably well once the satellite is on the intended orbit, the tool cannot infer your intentions; if you would like to use it to align your orbit to a particular recurrence cycle, you should uncheck the `Auto-detect` box, and type in the appropriate numbers of revolutions and days per cycle.
 
 #### The recurrence triple
-The recurrence triple consists of three numbers [ν<sub>o</sub>; D<sub>T<sub>o</sub></sub>; C<sub>T<sub>o</sub></sub>].
+The recurrence triple consists of three numbers $[ν_o; D_{T_o}; C_{T_o}]$.
 
-C<sub>T<sub>o</sub></sub> is the number of days per cycle.
+$C_{T_o}$ is the number of days per cycle.
 
-ν<sub>o</sub> is the number of orbits per day, rounded to the nearest integer.
+$ν_o$ is the number of orbits per day, rounded to the nearest integer.
 
-D<sub>T<sub>o</sub></sub> is the number of orbits per cycle in excess of ν<sub>o</sub> C<sub>T<sub>o</sub></sub>.
-In other words, the number of orbits per day is ν<sub>o</sub> + D<sub>T<sub>o</sub></sub> / C<sub>T<sub>o</sub></sub>.
+$D_{T_o}$ is the number of orbits per cycle in excess of $ν_o$ $C_{T_o}$.
+In other words, the number of orbits per day is $ν_o + \frac{D_{T_o}}{C_{T_o}}$.
 
-This means that orbits that have similar periods will have similar values of ν<sub>o</sub>, the approximate number of orbits in a single day: even though а ГЛОНАСС satellite has an 8-day, 17-revolution cycle, a Galileo satellite has a 10-day, 17-revolution cycle, a GPS satellite has a 2-day, 1-revolution cycle, and a 北斗 MEO satellite has a 7-day, 13-revolution cycle, all have ν<sub>o</sub> = 2, i.e., they are close to semisynchronous.
+This means that orbits that have similar periods will have similar values of ν<sub>o</sub>, the approximate number of orbits in a single day: even though а ГЛОНАСС satellite has an 8-day, 17-revolution cycle, a Galileo satellite has a 10-day, 17-revolution cycle, a GPS satellite has a 2-day, 1-revolution cycle, and a 北斗 MEO satellite has a 7-day, 13-revolution cycle, all have $ν_o = 2$, i.e., they are close to semisynchronous.
 
-If D<sub>T<sub>o</sub></sub> = 0, there is an integer number of orbits per day; the orbit is synchronous or sub-synchronous. Note that this induces stronger resonances with the geopotential, so such orbits are less stable than similar orbits with a longer cycle.
+If $D_{T_o} = 0$, there is an integer number of orbits per day; the orbit is synchronous or sub-synchronous. Note that this induces stronger resonances with the geopotential, so such orbits are less stable than similar orbits with a longer cycle.
 
 #### The equatorial shift, grid interval, and subcycle
 
