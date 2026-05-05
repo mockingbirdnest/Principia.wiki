@@ -22,10 +22,12 @@ The tool indicates the lowest altitude that will be reached over the mission dur
 Three periods are given.
 
 - The sidereal period is the period of the mean longitude $Ω+ω+M$. 
-- The nodal period is the period of the (mean) mean argument of latitude $ω+M$. This approximately corresponds to the time between successive ascending nodes.
-- The anomalistic period is the period of the (mean) mean anomaly $M$. This approximately corresponds to the time between successive periapsides.
+- The nodal period is the period of the (mean*) mean argument of latitude $ω+M$. This approximately corresponds to the time between successive ascending nodes.
+- The anomalistic period is the period of the (mean*) mean anomaly $M$. This approximately corresponds to the time between successive periapsides.
 
 In a Kepler orbit, the longitude of the ascending node $Ω$ and the argument of the periapsis ω are constant, so that all these periods are the same; this is not the case when the orbit is perturbed, and both $Ω$ and $ω$ vary.
+
+\* These elements are a moving average over one sidereal period of the orbital elements called the *mean argument of latitude* $ω+M$ and the *mean anomaly* $M$, so they are mean versions of these elements.
 
 ### Mean elements
 
