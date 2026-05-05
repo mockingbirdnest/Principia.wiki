@@ -13,6 +13,8 @@ Below the progress bar is the orbit analysis report from the last computation.
 
 The tool indicates the lowest altitude that will be reached over the mission duration, and indicates whether the spacecraft will reenter, risk collision (that is, reach an altitude lower than that of the highest terrain), or certainly collide within the mission duration.
 
+<img width="549" height="121" alt="image" src="https://github.com/user-attachments/assets/dc21c6c6-02fc-4f5c-b98b-c7f8024d5cfe" />
+
 ## Orbital elements
 
 ### Periods
