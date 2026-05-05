@@ -8,6 +8,13 @@ The computation occurs in the background; it is tracked by a progress bar.
 
 Below the progress bar is the orbit analysis report from the last computation.
 
+### Contents
+
+* [Lowest altitude](#lowest-altitude)
+* [Orbital elements](#orbital-elements)
+* [Graphs](#graphs)
+* [Recurrence properties](#recurrence-properties)
+
 <!--Added in Gallai-->
 ## Lowest altitude
 
@@ -58,7 +65,7 @@ The precession rate of $Ω$ (the rate of [nodal precession](https://en.wikipedia
 
 <!--Added in Gallai-->
 
-The ranges of the altitudes of the mean periapsis and mean apoapsis are also shown. Note that these are not the ranges of the actual lowest altitudes and highest altitudes reached over the course of an orbit; instead those are the ranges of the quantities $h_{\text{pe}}=(1-e)a-r_{\text{planet}}$ and $h_{\text{ap}}=(1+e)a-r_{\text{planet}}$, where $e$ and $a$ are the mean elements above. They can be useful to get an intuition of shape and size of the orbit: “a 425 km × 445 km orbit” is a more practical characterization than “an orbit with semimajor axis of 6806 km and eccentricity of 0.00147”. However, these numbers should not be relied on to determine whether the orbit risks reentering or running into terrain; instead the [Lowest altitude] (#lowest-latitude) indicator should be used.
+The ranges of the altitudes of the mean periapsis and mean apoapsis are also shown. Note that these are not the ranges of the actual lowest altitudes and highest altitudes reached over the course of an orbit; instead those are the ranges of the quantities $h_{\text{pe}}=(1-e)a-r_{\text{planet}}$ and $h_{\text{ap}}=(1+e)a-r_{\text{planet}}$, where $e$ and $a$ are the mean elements above. They can be useful to get an intuition of shape and size of the orbit: “a 425 km × 445 km orbit” is a more practical characterization than “an orbit with semimajor axis of 6806 km and eccentricity of 0.00147”. However, these numbers should not be relied on to determine whether the orbit risks reentering or running into terrain; instead the [Lowest altitude](#lowest-latitude) indicator should be used.
 
 > Example on an eccentric lunar orbit in RSS:
 > 
@@ -67,7 +74,7 @@ The ranges of the altitudes of the mean periapsis and mean apoapsis are also sho
 ### Graphs
 *This section is a draft describing a feature which is not yet available. It will be released in Leibniz.*
 
-A button <img width="53" height="50" alt="image" src="https://github.com/user-attachments/assets/d482f436-0650-4765-a983-64a0d793a070" /> next to the words `Mean orbital elements` toggles the displaying of graphs. When graphs are shown, a graph of the elements over time is shown to the right of the range of that element for each of $a$, $e$, $i$, $ω$, as well as for the altitudes $h_{\text{pe}}$ and $h_{\text{ap}}$ (see [*Mean elements*](#mean-elements) above).
+A button <img width="25" alt="image" src="https://github.com/user-attachments/assets/d482f436-0650-4765-a983-64a0d793a070" /> next to the words `Mean orbital elements` toggles the displaying of graphs. When graphs are shown, a graph of the elements over time is shown to the right of the range of that element for each of $a$, $e$, $i$, $ω$, as well as for the altitudes $h_{\text{pe}}$ and $h_{\text{ap}}$ (see [*Mean elements*](#mean-elements) above).
 
 In addition, two larger graphs are shown: The locus of the eccentricity vector and of the Лидов parameters over the course of the mission duration.
 
