@@ -8,7 +8,8 @@ The computation occurs in the background; it is tracked by a progress bar.
 
 Below the progress bar is the orbit analysis report from the last computation.
 
-## Lowest altitude <!--Added in Gallai-->
+<!--Added in Gallai-->
+## Lowest altitude
 
 The tool indicates the lowest altitude that will be reached over the mission duration, and indicates whether the spacecraft will reenter, risk collision (that is, reach an altitude lower than that of the highest terrain), or certainly collide within the mission duration.
 
