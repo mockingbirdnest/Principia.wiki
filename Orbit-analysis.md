@@ -8,17 +8,21 @@ The computation occurs in the background; it is tracked by a progress bar.
 
 Below the progress bar is the orbit analysis report from the last computation.
 
+## Lowest altitude <!--Added in Gallai-->
+
+The tool indicates the lowest altitude that will be reached over the mission duration, and indicates whether the spacecraft will reenter, risk collision (that is, reach an altitude lower than that of the highest terrain), or certainly collide within the mission duration.
+
 ## Orbital elements
 
 ### Periods
 
 Three periods are given.
 
-- The sidereal period is the period of the mean longitude Ω+ω+M. 
-- The nodal period is the period of the (mean) mean argument of latitude ω+M. This approximately corresponds to the time between successive ascending nodes.
-- The anomalistic period is the period of the (mean) mean anomaly M. This approximately corresponds to the time between successive periapsides.
+- The sidereal period is the period of the mean longitude $Ω+ω+M$. 
+- The nodal period is the period of the (mean) mean argument of latitude $ω+M$. This approximately corresponds to the time between successive ascending nodes.
+- The anomalistic period is the period of the (mean) mean anomaly $M$. This approximately corresponds to the time between successive periapsides.
 
-In a Kepler orbit, the longitude of the ascending node Ω and the argument of the periapsis ω are constant, so that all these periods are the same; this is not the case when the orbit is perturbed, and both Ω and ω vary.
+In a Kepler orbit, the longitude of the ascending node $Ω$ and the argument of the periapsis ω are constant, so that all these periods are the same; this is not the case when the orbit is perturbed, and both $Ω$ and $ω$ vary.
 
 ### Mean elements
 
@@ -29,23 +33,40 @@ While short-period variations are eliminated, long-period and secular variations
 In order to express the magnitude of these variations, the elements are given as a range expressed as `midpoint`±`half-width`, indicating that the mean element remains within `half-width` of `midpoint` over the mission duration.
 
 The following elements are displayed:
-- the mean semimajor axis a;
-- the mean eccentricity e;
-- the mean inclination i;
-- the mean longitude of the ascending node Ω;
-- the mean argument of the periapsis ω.
+- the mean semimajor axis $a$;
+- the mean eccentricity $e$;
+- the mean inclination $i$;
+- the mean longitude of the ascending node $Ω$;
+- the mean argument of the periapsis $ω$.
 
-In addition, the precession rate of Ω (the rate of [nodal precession](https://en.wikipedia.org/wiki/Nodal_precession), i.e., how fast ascending node moves along the equator) is shown. Indeed, in most situations, the nodes will precess at a mostly constant rate.
+The precession rate of $Ω$ (the rate of [nodal precession](https://en.wikipedia.org/wiki/Nodal_precession), i.e., how fast ascending node moves along the equator) is shown. Indeed, in most situations, the nodes will precess at a mostly constant rate.
+
+<!--Added in Gallai-->The ranges of the altitudes of the mean periapsis and mean apoapsis are also shown. Note that these are not the ranges of the actual lowest altitudes and highest altitudes reached over the course of an orbit; instead those are the ranges of the quantities $h_p=(1-e)a-r_{\text{planet}}$ and $h_a=(1+e)a-r_{\text{planet}}$, where $e$ and $a$ are the mean elements above. They can be useful to get an intuition of shape and size of the orbit: “a 425 km × 445 km orbit” is a more practical characterization than “an orbit a with semimajor axis of 6806 km and eccentricity of 0.00147”. However, these numbers should not be relied on to determine whether the orbit risks reentering or running into terrain; instead the Lowest Altitude 
+
+### Graphs
+*This section is a draft describing a feature which is not yet available. It will be released in Leibniz.*
+
+A button <img width="53" height="50" alt="image" src="https://github.com/user-attachments/assets/d482f436-0650-4765-a983-64a0d793a070" /> next to the words `Mean orbital elements` toggles the displaying of graphs. When graphs are shown, a graph of the elements over time is shown to the right of the range of that element for each of $a$, $e$, $i$, $ω$, as well as for the altitudes $h_p$ and $h_a$ (see [*Mean elements*](#mean-elements) above).
+
+In addition, two larger graphs are shown: The locus of the eccentricity vector and of the Лидов parameters over the course of the mission duration.
+
+#### Eccentricity vector
+
+TODO(egg): Document.
+
+#### Лидов parameters
+
+TODO(egg): Document.
 
 ### Orbit stability
 
-Besides describing the general look and feel of the orbit, these numbers can be used to determine whether an orbit is stable.
+Besides describing the general look and feel of the orbit, the elements can be used to determine whether an orbit is stable.
 
 For a stable orbit, the variation of the semimajor axis and inclination will remain small.
 
 Most orbits will experience a precession (long-term drift) of Ω and ω (nodal and apsidal precession). When orbiting an oblate body, the nodal precession can only be eliminated if the orbit is strictly polar.
 
-### Frozen orbits
+#### Frozen orbits
 
 It is often interesting to eliminate the apsidal precession and the variation of the eccentricity, as this means that the satellite will fly over the same latitudes at the same height. This is useful for communications or navigation satellites on eccentric orbits, such as Молния or QZSS, in order to keep the apoapsis (where the satellite spends the most time) above the latitudes being serviced. It is also useful for low Earth orbit observation satellites, as it means that the same locations will be imaged in the same conditions: the satellite being at the same altitude, it will have the same field of view.
 
@@ -55,13 +76,13 @@ Orbits that have no apsidal precession and roughly constant eccentricity are cal
 
 These can be classified (following the terminology of Ulrich Walter) in type I and type II frozen orbits.
 
-#### Type I frozen orbits: the critical inclination.
+##### Type I frozen orbits: the critical inclination.
 
 If the inclination is i = 63°.43, the *critical inclination*, apsidal precession due to the geopotential is eliminated. This means that ω will remain constant, i.e., the apoapsis will remain in the same place on the orbit, regardless of the eccentricity and semimajor axis (note that, because of higher degree terms, the exact value of the critical inclination actually depends slightly on the semimajor axis).
 
 This property is used by the [orbit of the Молния satellites](https://en.wikipedia.org/wiki/Molniya_orbit), in order to keep the apoapsis over the northern latitudes that they service.
 
-#### Type II frozen orbits: frozen eccentricity.
+##### Type II frozen orbits: frozen eccentricity.
 
 The other kind of frozen orbit requires ω = 90° or ω = 270°, i.e., apsides over the poles. In that case, the eccentricity must have a specific value, the *frozen eccentricity*, which depends on the inclination and the semimajor axis, as well as the gravitational field of the primary body.
 
