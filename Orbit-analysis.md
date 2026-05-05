@@ -43,7 +43,7 @@ The precession rate of $Ω$ (the rate of [nodal precession](https://en.wikipedia
 
 <!--Added in Gallai-->
 
-The ranges of the altitudes of the mean periapsis and mean apoapsis are also shown. Note that these are not the ranges of the actual lowest altitudes and highest altitudes reached over the course of an orbit; instead those are the ranges of the quantities $h_{\text{pe}}=(1-e)a-r_{\text{planet}}$ and $h_{\text{ap}}=(1+e)a-r_{\text{planet}}$, where $e$ and $a$ are the mean elements above. They can be useful to get an intuition of shape and size of the orbit: “a 425 km × 445 km orbit” is a more practical characterization than “an orbit with semimajor axis of 6806 km and eccentricity of 0.00147”. However, these numbers should not be relied on to determine whether the orbit risks reentering or running into terrain; instead the Lowest Altitude 
+The ranges of the altitudes of the mean periapsis and mean apoapsis are also shown. Note that these are not the ranges of the actual lowest altitudes and highest altitudes reached over the course of an orbit; instead those are the ranges of the quantities $h_{\text{pe}}=(1-e)a-r_{\text{planet}}$ and $h_{\text{ap}}=(1+e)a-r_{\text{planet}}$, where $e$ and $a$ are the mean elements above. They can be useful to get an intuition of shape and size of the orbit: “a 425 km × 445 km orbit” is a more practical characterization than “an orbit with semimajor axis of 6806 km and eccentricity of 0.00147”. However, these numbers should not be relied on to determine whether the orbit risks reentering or running into terrain; instead the [Lowest Altitude](#lowest-latitude) should be used.
 
 ### Graphs
 *This section is a draft describing a feature which is not yet available. It will be released in Leibniz.*
