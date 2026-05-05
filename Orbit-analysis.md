@@ -13,9 +13,9 @@ Below the progress bar is the orbit analysis report from the last computation.
 
 The tool indicates the lowest altitude that will be reached over the mission duration, and indicates whether the spacecraft will reenter, risk collision (that is, reach an altitude lower than that of the highest terrain), or certainly collide within the mission duration.
 
-Example on an orbit that comes dangerously low:
-
-<img width="579" height="119" alt="image" src="https://github.com/user-attachments/assets/1fa69467-95f5-42d4-a08d-2584e1b51124" />
+> Example on an orbit that comes dangerously low:
+> 
+> <img width="579" height="119" alt="image" src="https://github.com/user-attachments/assets/1fa69467-95f5-42d4-a08d-2584e1b51124" />
 
 ## Orbital elements
 
@@ -31,9 +31,9 @@ In a Kepler orbit, the longitude of the ascending node $Ω$ and the argument of 
 
 \* These elements are a moving average over one sidereal period of the orbital elements called the *mean argument of latitude* $ω+M$ and the *mean anomaly* $M$, so they are mean versions of these elements.
 
-Example on a Молния orbit with RSS:
-
-<img width="552" height="129" alt="image" src="https://github.com/user-attachments/assets/58147559-fa99-4379-9941-33748677ae53" />
+> Example on a Молния orbit with RSS:
+> 
+> <img width="552" height="129" alt="image" src="https://github.com/user-attachments/assets/58147559-fa99-4379-9941-33748677ae53" />
 
 ### Mean elements
 
@@ -52,17 +52,17 @@ The following elements are displayed:
 
 The precession rate of $Ω$ (the rate of [nodal precession](https://en.wikipedia.org/wiki/Nodal_precession), i.e., how fast ascending node moves along the equator) is shown. Indeed, in most situations, the nodes will precess at a mostly constant rate.
 
-Example on a Молния orbit with RSS:
-
-<img width="572" height="257" alt="image" src="https://github.com/user-attachments/assets/28c2a40f-bae9-41e6-b344-5c1915bc15a7" />
+> Example on a Молния orbit with RSS:
+> 
+> <img width="572" height="257" alt="image" src="https://github.com/user-attachments/assets/28c2a40f-bae9-41e6-b344-5c1915bc15a7" />
 
 <!--Added in Gallai-->
 
 The ranges of the altitudes of the mean periapsis and mean apoapsis are also shown. Note that these are not the ranges of the actual lowest altitudes and highest altitudes reached over the course of an orbit; instead those are the ranges of the quantities $h_{\text{pe}}=(1-e)a-r_{\text{planet}}$ and $h_{\text{ap}}=(1+e)a-r_{\text{planet}}$, where $e$ and $a$ are the mean elements above. They can be useful to get an intuition of shape and size of the orbit: “a 425 km × 445 km orbit” is a more practical characterization than “an orbit with semimajor axis of 6806 km and eccentricity of 0.00147”. However, these numbers should not be relied on to determine whether the orbit risks reentering or running into terrain; instead the [Lowest altitude] (#lowest-latitude) indicator should be used.
 
-Example on an eccentric lunar orbit in RSS:
-
-<img width="478" height="80" alt="image" src="https://github.com/user-attachments/assets/f29f86a6-5496-4302-93aa-27a0814a0844" />
+> Example on an eccentric lunar orbit in RSS:
+> 
+> <img width="478" height="80" alt="image" src="https://github.com/user-attachments/assets/f29f86a6-5496-4302-93aa-27a0814a0844" />
 
 ### Graphs
 *This section is a draft describing a feature which is not yet available. It will be released in Leibniz.*
