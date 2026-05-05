@@ -107,7 +107,7 @@ These can be classified (following the terminology of Ulrich Walter) in type I a
 
 ###### Type I frozen orbits: the critical inclination.
 
-If the inclination is $i = 63\rlap{°}.43$, the *critical inclination*, apsidal precession due to the geopotential is eliminated. This means that ω will remain constant, i.e., the apoapsis will remain in the same place on the orbit, regardless of the eccentricity and semimajor axis (note that, because of higher degree terms, the exact value of the critical inclination actually depends slightly on the semimajor axis).
+If the inclination is $i = 63\rlap{°}.43$, the *critical inclination*, apsidal precession due to the geopotential is eliminated. This means that $ω$ will remain constant, i.e., the apoapsis will remain in the same place on the orbit, regardless of the eccentricity and semimajor axis (note that, because of higher degree terms, the exact value of the critical inclination actually depends slightly on the semimajor axis).
 
 This property is used by the [orbit of the Молния satellites](https://en.wikipedia.org/wiki/Molniya_orbit), in order to keep the apoapsis over the northern latitudes that they service.
 
