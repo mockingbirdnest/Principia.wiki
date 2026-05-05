@@ -12,7 +12,8 @@ Below the progress bar is the orbit analysis report from the last computation.
 
 * [Lowest altitude](#lowest-altitude)
 * [Orbital elements](#orbital-elements)
-* [Graphs](#graphs)
+  * [Graphs](#graphs)
+  * [Orbit stability](#orbit-stability)
 * [Recurrence properties](#recurrence-properties)
 
 <!--Added in Gallai-->
@@ -71,22 +72,22 @@ The ranges of the altitudes of the mean periapsis and mean apoapsis are also sho
 > 
 > <img width="478" height="80" alt="image" src="https://github.com/user-attachments/assets/f29f86a6-5496-4302-93aa-27a0814a0844" />
 
-### Graphs
+#### Graphs
 *This section is a draft describing a feature which is not yet available. It will be released in Leibniz.*
 
 A button <img width="25" alt="image" src="https://github.com/user-attachments/assets/d482f436-0650-4765-a983-64a0d793a070" /> next to the words `Mean orbital elements` toggles the displaying of graphs. When graphs are shown, a graph of the elements over time is shown to the right of the range of that element for each of $a$, $e$, $i$, $ω$, as well as for the altitudes $h_{\text{pe}}$ and $h_{\text{ap}}$ (see [*Mean elements*](#mean-elements) above).
 
 In addition, two larger graphs are shown: The locus of the eccentricity vector and of the Лидов parameters over the course of the mission duration.
 
-#### Eccentricity vector
+##### Eccentricity vector
 
 TODO(egg): Document.
 
-#### Лидов parameters
+##### Лидов parameters
 
 TODO(egg): Document.
 
-### Orbit stability
+#### Orbit stability
 
 Besides describing the general look and feel of the orbit, the elements can be used to determine whether an orbit is stable.
 
@@ -94,7 +95,7 @@ For a stable orbit, the variation of the semimajor axis and inclination will rem
 
 Most orbits will experience a precession (long-term drift) of $Ω$ and $ω$ (nodal and apsidal precession). When orbiting an oblate body, the nodal precession can only be eliminated if the orbit is strictly polar.
 
-#### Frozen orbits
+##### Frozen orbits
 
 It is often interesting to eliminate the apsidal precession and the variation of the eccentricity, as this means that the satellite will fly over the same latitudes at the same height. This is useful for communications or navigation satellites on eccentric orbits, such as Молния or QZSS, in order to keep the apoapsis (where the satellite spends the most time) above the latitudes being serviced. It is also useful for low Earth orbit observation satellites, as it means that the same locations will be imaged in the same conditions: the satellite being at the same altitude, it will have the same field of view.
 
@@ -104,7 +105,7 @@ Orbits that have no apsidal precession and roughly constant eccentricity are cal
 
 These can be classified (following the terminology of Ulrich Walter) in type I and type II frozen orbits.
 
-##### Type I frozen orbits: the critical inclination.
+###### Type I frozen orbits: the critical inclination.
 
 If the inclination is $i = 63°.43$, the *critical inclination*, apsidal precession due to the geopotential is eliminated. This means that ω will remain constant, i.e., the apoapsis will remain in the same place on the orbit, regardless of the eccentricity and semimajor axis (note that, because of higher degree terms, the exact value of the critical inclination actually depends slightly on the semimajor axis).
 
