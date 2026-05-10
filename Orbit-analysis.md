@@ -140,7 +140,7 @@ Most orbits will experience a precession (long-term drift) of $Ω$ and $ω$ (nod
 
 When orbiting an oblate body, the nodal precession can only be eliminated if the orbit is strictly polar.
 
-> Example: a low polar Earth orbit. The longitude of the ascending node does not drift, there is no nodal precession. There is a negative apsidal precession, accompanied by a variation in eccentricity with the same period.
+> Example: a low polar Earth orbit. The longitude of the ascending node does not drift, there is no nodal precession. There is a negative apsidal precession, accompanied by a variation in eccentricity.
 >
 > <img width="581" height="527" alt="image" src="https://github.com/user-attachments/assets/95f5afc2-f0a2-4da9-b44a-6411ad0a55f3" />
 
