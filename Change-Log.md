@@ -7,9 +7,9 @@
 
 ## Bug fixes
 
-* A regression was introduced in the [[Лефшец](https://en.wikipedia.org/wiki/Solomon_Lefschetz)](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#%D0%BB%D0%B5%D1%84%D1%88%D0%B5%D1%86) release that caused saves to become large (> 100 MiB) and scene changes to become very slow.  When such a save is opened in Leibniz, it will be reprocessed to make it smaller and faster.  [#4490](https://github.com/mockingbirdnest/Principia/issues/4490).
+* A regression was introduced in the [Лефшец](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#%D0%BB%D0%B5%D1%84%D1%88%D0%B5%D1%86) release that caused saves to become large (> 100 MiB) and scene changes to become very slow; when such a save is opened in Leibniz, it will be reprocessed to make it smaller and faster ([#4490](https://github.com/mockingbirdnest/Principia/issues/4490)).
 
-  Beware! The rewriting process may be very slow (several minutes on powerful machines, probably as long as an hour on smaller machines like laptops).  During the migration, Principia freezes the game and displays a modal window with indications of progress.  Do not try to interrupt this process, it would destroy your save.  Note that after the migration, Principia will remain slow for a few minutes as we clean up the remnants of the old save.
+  **Beware! The rewriting process may be very slow (several minutes on powerful machines, probably as long as an hour on smaller machines like laptops).  During the migration, Principia freezes the game and displays a modal window with indications of progress.  Do not try to interrupt this process, it would destroy your save.  Note that after the migration, Principia will remain slow for a few minutes as we clean up the remnants of the old save.**
 
 * Craft jitters [#4166](https://github.com/mockingbirdnest/Principia/issues/4166), [#4531](https://github.com/mockingbirdnest/Principia/issues/4531)
 
