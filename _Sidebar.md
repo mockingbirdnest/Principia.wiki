@@ -1,4 +1,5 @@
 ### Versions
+* [Leibniz](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#leibniz)
 * [Lehmer](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#lehmer)
 * [Legendre](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#legendre)
 * [Лефшец](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#%D0%BB%D0%B5%D1%84%D1%88%D0%B5%D1%86)
