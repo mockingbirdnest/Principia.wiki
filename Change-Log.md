@@ -11,9 +11,9 @@
 
   **Beware! The rewriting process may be very slow (several minutes on powerful machines, probably as long as an hour on smaller machines like laptops).  During the migration, Principia freezes the game and displays a modal window with indications of progress.  Do not try to interrupt this process, it would destroy your save.  Note that after the migration, Principia will remain slow for a few minutes as we clean up the remnants of the old save.**
 
-* Craft jitters [#4166](https://github.com/mockingbirdnest/Principia/issues/4166), [#4531](https://github.com/mockingbirdnest/Principia/issues/4531)
+* When using stock aerodynamics (as opposed to FAR/FARc) vessels would sometimes jitter at high speed and low altitude, to the point of disintegrating.  This was first reported in February 2025, but we didn't have a good reproduction until last month.  Principia tries to emulate the aerodynamics implemented by the stock game, but it turns out that we misinterpreted [the documentation](https://documentation.help/NVIDIA-PhysX-SDK-Guide/RigidDynamics.html#damping) of `angularDrag`: when the documentation says "torque" it doesn't mean "torque" but "direct change to the angular velocity irrespective of the moments of inertia".  We have changed our computation of the drag torque to achieve the same effect as PhysX.  ([#4166](https://github.com/mockingbirdnest/Principia/issues/4166), [#4531](https://github.com/mockingbirdnest/Principia/issues/4531).)
 
-* Terrain discontinuities [#4545](https://github.com/mockingbirdnest/Principia/pull/4545)
+* Principia would sometimes crash with a stack overflow when the future trajectory of a vessel was flying into terrain with sudden changes of altitude (this mostly happened with planes);  this has been fixed by detecting the terrain discontinuity and returning with a somewhat less precise estimate of the collision point ([#4545](https://github.com/mockingbirdnest/Principia/pull/4545)).
 
 For more details see all [33](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2026-04-12T16:00:00..2026-05-10T16:59:59+sort%3Acreated-asc) pull requests between Leibniz and Lehmer.
 
