@@ -75,17 +75,49 @@ The ranges of the altitudes of the mean periapsis and mean apoapsis are also sho
 #### Graphs
 *This section is a draft describing a feature which is not yet available. It will be released in Leibniz.*
 
-A button <img width="25" alt="image" src="https://github.com/user-attachments/assets/d482f436-0650-4765-a983-64a0d793a070" /> next to the words `Mean orbital elements` toggles the displaying of graphs. When graphs are shown, a graph of the elements over time is shown to the right of the range of that element for each of $a$, $e$, $i$, $ω$, as well as for the altitudes $h_{\text{pe}}$ and $h_{\text{ap}}$ (see [*Mean elements*](#mean-elements) above).
+A button <img width="32" height="30" alt="image" src="https://github.com/user-attachments/assets/e4fdf09f-b530-481b-8404-c63b481d4dfb" /> next to the words `Mean orbital elements` toggles the displaying of graphs. When graphs are shown, a graph of the elements over time is shown to the right of the range of that element for each of $a$, $e$, $i$, $Ω$, $ω$, as well as for the altitudes $h_{\text{pe}}$ and $h_{\text{ap}}$ (see [*Mean elements*](#mean-elements) above).
+
+The horizontal range of these graphs is the analysed period, given at the top of the report, starting from the current time.
+For $e$, $i$, $Ω$, and $ω$, the vertical range is the range of values of each element given to the left of the graph.
+For $a$, $h_{\text{pe}}$, and $h_{\text{ap}}$, the vertical range corresponds to the distances attained over the course of the analysed period:
+* for $a$, the vertical range is $[\min r_{\text{pe}}, \max r_{\text{ap}}]$;
+* for $h_{\text{pe}}$, and $h_{\text{ap}}$, it is $[\min h_{\text{pe}}, \max h_{\text{ap}}]$.
+
+The graphs for 
+
+> Example on a frozen low lunar orbit in RSS:
+>
+> <img width="579" height="230" alt="image" src="https://github.com/user-attachments/assets/45739c48-c9b7-4351-99ee-434c1af7e78a" />
+
 
 In addition, two larger graphs are shown: The locus of the eccentricity vector and of the Лидов parameters over the course of the mission duration.
 
 ##### Eccentricity vector
 
-TODO(egg): Document.
+This graph shows the locus of $(e\ \cos\  ω, e\ \sin\  ω)$ over the course of the analysed period. It can be used to find frozen orbits.
+
+
+> Example on a frozen low lunar orbit in RSS:
+>
+> <img width="261" height="280" alt="image" src="https://github.com/user-attachments/assets/8be6abcd-b84b-4270-8cd4-7f91200ac0f3" />
 
 ##### Лидов parameters
 
-TODO(egg): Document.
+This graph shows the locus of the parameters $(c_2, c_1)$ over the course of the analysed period; these parameters are defined as in [[Лид61]](https://github.com/mockingbirdnest/Principia/blob/master/documentation/bibliography.pdf):
+* $c_2 := e^2 (\frac25-\sin^2\ i\ \sin^2\ ω)$;
+* $c_1 := (1-e^2) \cos^2\ i$.
+
+It can be used to understand the expected inclination–eccentricity exchange due to third bodies (the von Zeipel–<ruby>Лидов<rp>(</rp><rt>Lidov</rt><rp>)</rp></ruby>–<ruby>古<rp>(</rp><rt>Ko</rt><rp>)</rp>在<rp>(</rp><rt>zai</rt><rp>)</rp></ruby> mechanism).
+
+Two sets of lines can be shown: the lines of minimum inclination and maximum inclination corresponding to points in $(c_2, c_1)$ space, or the lines of maximum inclination and minimum eccentricity.
+
+> Example on a stable eccentric lunar orbit in RSS:
+>
+> <img width="259" height="370" alt="image" src="https://github.com/user-attachments/assets/0aa9684f-33b4-403f-b729-ebbcb3a2204e" /> 
+> <img width="259" height="368" alt="image" src="https://github.com/user-attachments/assets/6c591622-1f41-407b-adb5-d3c7e0b1c9e7" />
+> <img width="259" height="367" alt="image" src="https://github.com/user-attachments/assets/c16c60e1-8762-4895-ae45-0dc6a03496a5" />
+
+
 
 #### Orbit stability
 
@@ -119,7 +151,7 @@ The dependence of the frozen eccentricity on the inclination and semimajor axis 
 
 ## Recurrence properties
 
-The treatment of that subject in the orbit analysis tooling, and in particular the notation of the recurrence triple, is heavily inspired by Michel Capderou (2012), *Satellites : de Kepler au GPS*. The figures in this section are produced using Capderou's tool [Ἰξίων](https://climserv.ipsl.polytechnique.fr/ixion/).
+The treatment of that subject in the orbit analysis tooling, and in particular the notation of the recurrence triple, is heavily inspired by Michel Capderou (2012), *Satellites : de Kepler au GPS* [[Cap12]](https://github.com/mockingbirdnest/Principia/blob/master/documentation/bibliography.pdf). The figures in this section are produced using Capderou's tool [Ἰξίων](https://climserv.ipsl.polytechnique.fr/ixion/).
 
 ### Background on ground track recurrence
 
