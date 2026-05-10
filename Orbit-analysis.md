@@ -14,6 +14,7 @@ Below the progress bar is the orbit analysis report from the last computation.
 * [Orbital elements](#orbital-elements)
   * [Graphs](#graphs)
   * [Orbit stability](#orbit-stability)
+    * [Frozen orbits about an oblate body](#frozen-orbits-about-an-oblate-body)
 * [Recurrence properties](#recurrence-properties)
 
 <!--Added in Gallai-->
@@ -146,7 +147,7 @@ When orbiting an oblate body, the nodal precession can only be eliminated if the
 > <img width="581" height="527" alt="image" src="https://github.com/user-attachments/assets/95f5afc2-f0a2-4da9-b44a-6411ad0a55f3" />
 
 
-##### Frozen orbits
+##### Frozen orbits about an oblate body
 
 _TODO(egg): Add a discussion of the graphs._
 
