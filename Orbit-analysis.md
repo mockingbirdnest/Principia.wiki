@@ -66,7 +66,12 @@ The precession rate of $Ω$ (the rate of [nodal precession](https://en.wikipedia
 
 <!--Added in Gallai-->
 
-The ranges of the altitudes of the mean periapsis and mean apoapsis are also shown. Note that these are not the ranges of the actual lowest altitudes and highest altitudes reached over the course of an orbit; instead those are the ranges of the quantities $h_{\text{pe}}=(1-e)a-r_{\text{planet}}$ and $h_{\text{ap}}=(1+e)a-r_{\text{planet}}$, where $e$ and $a$ are the mean elements above. They can be useful to get an intuition of shape and size of the orbit: “a 425 km × 445 km orbit” is a more practical characterization than “an orbit with semimajor axis of 6806 km and eccentricity of 0.00147”. However, these numbers should not be relied on to determine whether the orbit risks reentering or running into terrain; instead the [Lowest altitude](#lowest-latitude) indicator should be used.
+The ranges of the altitudes of the mean periapsis and mean apoapsis are also shown. 
+
+These are not the ranges of the actual lowest altitudes and highest altitudes reached over the course of an orbit; instead those are the ranges of the quantities $h_{\text{pe}}=(1-e)a-r_{\text{planet}}$ and $h_{\text{ap}}=(1+e)a-r_{\text{planet}}$, where $e$ and $a$ are the mean elements above. They can be useful to get an intuition of shape and size of the orbit: “a 425 km × 445 km orbit” is a more practical characterization than “an orbit with semimajor axis of 6806 km and eccentricity of 0.00147”. 
+
+> [!IMPORTANT]
+> These numbers should not be relied on to determine whether the orbit risks reentering or running into terrain; instead the [Lowest altitude](#lowest-latitude) indicator should be used.
 
 > Example on an eccentric lunar orbit in RSS:
 > 
@@ -152,7 +157,9 @@ The other kind of frozen orbit requires $ω = 90°$ or $ω = 270°$, i.e., apsid
 The dependence of the frozen eccentricity on the inclination and semimajor axis can be complex; we recommend studying the literature on the subject, and, in practice, experimenting to see which values of the eccentricity keep the eccentricity and argument of periapsis under control for a given orbit.
 
 ##### The von Zeipel–Лидов–古在 mechanism
-A satellite under the influence of a third body, such as a satellite of the Earth perturbed by the Moon, a satellite of the Moon perturbed by the Earth, a satellite of Mercury perturbed by the Sun, etc., experiences a periodic exchange between its inclination and its eccentricity. This is known as the von Zeipel–<ruby>Лидов<rp>(</rp><rt>Lidov</rt><rp>)</rp></ruby>–<ruby>古<rp>(</rp><rt>Ko</rt><rp>)</rp>在<rp>(</rp><rt>zai</rt><rp>)</rp></ruby> mechanism.
+The orbit of satellite under the influence of a third body, such as a satellite of the Earth perturbed by the Moon, a satellite of the Moon perturbed by the Earth, a satellite of Mercury perturbed by the Sun, etc., experiences a periodic exchange between its inclination and its eccentricity. This is known as the von Zeipel–<ruby>Лидов<rp>(</rp><rt>Lidov</rt><rp>)</rp></ruby>–<ruby>古<rp>(</rp><rt>Ko</rt><rp>)</rp>在<rp>(</rp><rt>zai</rt><rp>)</rp></ruby> mechanism.
+
+The graph of Лидов parameters
 
 _TODO(egg): Add a discussion of the graph._
 
