@@ -164,7 +164,7 @@ If the inclination is $i = 63\rlap{°}.43$, the *critical inclination*, apsidal 
 
 This property is used by the [orbit of the Молния satellites](https://en.wikipedia.org/wiki/Molniya_orbit), in order to keep the apoapsis over the northern latitudes that they service.
 
-> Example: a Молния orbit. 
+> Example: a Молния orbit. The argument of perigee remains around 270°, so that the apogee remains at the northernmost point of the orbit.
 >
 > <img width="597" height="534" alt="image" src="https://github.com/user-attachments/assets/8f332ed8-4299-4247-87ba-a0ee320f0610" />
 
