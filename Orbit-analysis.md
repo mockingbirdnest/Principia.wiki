@@ -94,7 +94,7 @@ In addition, two larger graphs are shown: The locus of the eccentricity vector a
 
 ##### Eccentricity vector
 
-This graph shows the locus of $(e\ \cos\  ω, e\ \sin\  ω)$ over the course of the analysed period. It can be used to find frozen orbits.
+This graph shows the locus of $(e\ \cos\  ω, e\ \sin\  ω)$ over the course of the analysed period. It can be used to find [frozen orbits](https://github.com/mockingbirdnest/Principia/wiki/Orbit-analysis/_edit#frozen-orbits).
 
 
 > Example on a frozen low lunar orbit in RSS:
@@ -103,11 +103,11 @@ This graph shows the locus of $(e\ \cos\  ω, e\ \sin\  ω)$ over the course of 
 
 ##### Лидов parameters
 
-This graph shows the locus of the parameters $(c_2, c_1)$ over the course of the analysed period; these parameters are defined as in [[Лид61]](https://github.com/mockingbirdnest/Principia/blob/master/documentation/bibliography.pdf):
+This graph shows the locus of the <ruby>Лидов<rp>(</rp><rt>Lidov</rt><rp>)</rp></ruby> parameters $(c_2, c_1)$ over the course of the analysed period; these parameters are defined as in [[Лид61]](https://github.com/mockingbirdnest/Principia/blob/master/documentation/bibliography.pdf):
 * $c_2 := e^2 (\frac25-\sin^2\ i\ \sin^2\ ω)$;
 * $c_1 := (1-e^2) \cos^2\ i$.
 
-It can be used to understand the expected inclination–eccentricity exchange due to third bodies (the von Zeipel–<ruby>Лидов<rp>(</rp><rt>Lidov</rt><rp>)</rp></ruby>–<ruby>古<rp>(</rp><rt>Ko</rt><rp>)</rp>在<rp>(</rp><rt>zai</rt><rp>)</rp></ruby> mechanism).
+It can be used to understand the expected inclination–eccentricity exchange due to third bodies (the [von Zeipel–Лидов–古在 mechanism](#the-von-zeipelлидов古在-mechanism)).
 
 Two sets of lines can be shown: the lines of minimum inclination and maximum inclination corresponding to points in $(c_2, c_1)$ space, or the lines of maximum inclination and minimum eccentricity.
 
@@ -129,6 +129,8 @@ Most orbits will experience a precession (long-term drift) of $Ω$ and $ω$ (nod
 
 ##### Frozen orbits
 
+_TODO(egg): Add a discussion of the graphs._
+
 It is often interesting to eliminate the apsidal precession and the variation of the eccentricity, as this means that the satellite will fly over the same latitudes at the same height. This is useful for communications or navigation satellites on eccentric orbits, such as Молния or QZSS, in order to keep the apoapsis (where the satellite spends the most time) above the latitudes being serviced. It is also useful for low Earth orbit observation satellites, as it means that the same locations will be imaged in the same conditions: the satellite being at the same altitude, it will have the same field of view.
 
 On a more pragmatic note, curtailing the variation of the eccentricity also means that the periapsis will not change too much, and in particular will not go under the surface: an orbit with constant eccentricity will not wander into the ground over time.
@@ -148,6 +150,11 @@ This property is used by the [orbit of the Молния satellites](https://en.w
 The other kind of frozen orbit requires $ω = 90°$ or $ω = 270°$, i.e., apsides over the poles. In that case, the eccentricity must have a specific value, the *frozen eccentricity*, which depends on the inclination and the semimajor axis, as well as the gravitational field of the primary body.
 
 The dependence of the frozen eccentricity on the inclination and semimajor axis can be complex; we recommend studying the literature on the subject, and, in practice, experimenting to see which values of the eccentricity keep the eccentricity and argument of periapsis under control for a given orbit.
+
+##### The von Zeipel–Лидов–古在 mechanism
+An satellite under the influence of a third body, such as a satellite of the Earth perturbed by the Moon, a satellite of the Moon perturbed by the Earth, a satellite of Mercury perturbed by the Sun, etc., experiences a periodic exchange between its inclination and its eccentricity. This is known as the von Zeipel–<ruby>Лидов<rp>(</rp><rt>Lidov</rt><rp>)</rp></ruby>–<ruby>古<rp>(</rp><rt>Ko</rt><rp>)</rp>在<rp>(</rp><rt>zai</rt><rp>)</rp></ruby> mechanism.
+
+_TODO(egg): Add a discussion of the graph._
 
 ## Recurrence properties
 
