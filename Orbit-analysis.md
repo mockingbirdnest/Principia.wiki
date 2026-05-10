@@ -225,7 +225,7 @@ $ν_o$ is the number of orbits per day, rounded to the nearest integer.
 $D_{T_o}$ is the number of orbits per cycle in excess of $ν_o$ $C_{T_o}$.
 In other words, the number of orbits per day is $ν_o + \frac{D_{T_o}}{C_{T_o}}$.
 
-This means that orbits that have similar periods will have similar values of ν<sub>o</sub>, the approximate number of orbits in a single day: even though а ГЛОНАСС satellite has an 8-day, 17-revolution cycle, a Galileo satellite has a 10-day, 17-revolution cycle, a GPS satellite has a 2-day, 1-revolution cycle, and a 北斗 MEO satellite has a 7-day, 13-revolution cycle, all have $ν_o = 2$, i.e., they are close to semisynchronous.
+This means that orbits that have similar periods will have similar values of $ν_o$, the approximate number of orbits in a single day: even though а <ruby>ГЛОНАСС<rp>(</rp><rt>GLONASS</rt><rp>)</rp></ruby> satellite has an 8-day, 17-revolution cycle, a Galileo satellite has a 10-day, 17-revolution cycle, a GPS satellite has a 2-day, 1-revolution cycle, and a <ruby>北<rp>(</rp><rt>Běi</rt><rp>)</rp>斗<rp>(</rp>Dǒu<rt></rt><rp>)</rp></ruby> MEO satellite has a 7-day, 13-revolution cycle, all have $ν_o = 2$, i.e., they are close to semisynchronous.
 
 If $D_{T_o} = 0$, there is an integer number of orbits per day; the orbit is synchronous or sub-synchronous. Note that this induces stronger resonances with the geopotential, so such orbits are less stable than similar orbits with a longer cycle.
 
