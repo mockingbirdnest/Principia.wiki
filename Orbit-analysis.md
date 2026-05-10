@@ -15,6 +15,7 @@ Below the progress bar is the orbit analysis report from the last computation.
   * [Graphs](#graphs)
   * [Orbit stability](#orbit-stability)
     * [Frozen orbits about an oblate body](#frozen-orbits-about-an-oblate-body)
+    * [The von Zeipel–Лидов–古在 mechanism](#the-von-zeipelлидов古在-mechanism)
 * [Recurrence properties](#recurrence-properties)
 
 <!--Added in Gallai-->
