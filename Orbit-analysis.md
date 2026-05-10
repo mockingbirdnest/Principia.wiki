@@ -152,7 +152,7 @@ The other kind of frozen orbit requires $ω = 90°$ or $ω = 270°$, i.e., apsid
 The dependence of the frozen eccentricity on the inclination and semimajor axis can be complex; we recommend studying the literature on the subject, and, in practice, experimenting to see which values of the eccentricity keep the eccentricity and argument of periapsis under control for a given orbit.
 
 ##### The von Zeipel–Лидов–古在 mechanism
-An satellite under the influence of a third body lying roughly in the equatorial plane of its primary, such as a satellite of the Earth perturbed by the Moon, a satellite of the Moon perturbed by the Earth, a satellite of Mercury perturbed by the Sun, etc., experiences a periodic exchange between its inclination and its eccentricity. This is known as the von Zeipel–<ruby>Лидов<rp>(</rp><rt>Lidov</rt><rp>)</rp></ruby>–<ruby>古<rp>(</rp><rt>Ko</rt><rp>)</rp>在<rp>(</rp><rt>zai</rt><rp>)</rp></ruby> mechanism.
+A satellite under the influence of a third body lying roughly in the equatorial plane of its primary, such as a satellite of the Earth perturbed by the Moon, a satellite of the Moon perturbed by the Earth, a satellite of Mercury perturbed by the Sun, etc., experiences a periodic exchange between its inclination and its eccentricity. This is known as the von Zeipel–<ruby>Лидов<rp>(</rp><rt>Lidov</rt><rp>)</rp></ruby>–<ruby>古<rp>(</rp><rt>Ko</rt><rp>)</rp>在<rp>(</rp><rt>zai</rt><rp>)</rp></ruby> mechanism.
 
 _TODO(egg): Add a discussion of the graph._
 
