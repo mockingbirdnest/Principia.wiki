@@ -130,7 +130,20 @@ Besides describing the general look and feel of the orbit, the elements can be u
 
 For a stable orbit, the variation of the semimajor axis and inclination will remain small.
 
-Most orbits will experience a precession (long-term drift) of $Ω$ and $ω$ (nodal and apsidal precession). When orbiting an oblate body, the nodal precession can only be eliminated if the orbit is strictly polar.
+Most orbits will experience a precession (long-term drift) of $Ω$ and $ω$ (nodal and apsidal precession).
+
+> Example: a medium Earth orbit experiencing both nodal and apsidal precession.
+> The periapsis starts over the southernmost point of the orbit (bottom of the eccentricity vector graph), and over time moves drifts around the orbit with a positive apsidal precession of roughly one degree per day, to be over the equator on the ascending pass (right), then over the northernmost point of the orbit (top), over the equator on the descending pass (left), coming back south.
+> 
+> <img width="579" height="525" alt="image" src="https://github.com/user-attachments/assets/4f984a59-8f44-42d2-ab65-98c65714d80e" />
+
+
+When orbiting an oblate body, the nodal precession can only be eliminated if the orbit is strictly polar.
+
+> Example: a low polar Earth orbit. The longitude of the ascending node does not drift, there is no nodal precession. There is a negative apsidal precession, accompanied by a variation in eccentricity with the same period.
+>
+> <img width="581" height="527" alt="image" src="https://github.com/user-attachments/assets/95f5afc2-f0a2-4da9-b44a-6411ad0a55f3" />
+
 
 ##### Frozen orbits
 
