@@ -65,6 +65,7 @@ The precession rate of $Ω$ (the rate of [nodal precession](https://en.wikipedia
 > <img width="572" height="257" alt="image" src="https://github.com/user-attachments/assets/28c2a40f-bae9-41e6-b344-5c1915bc15a7" />
 
 <!--Added in Gallai-->
+### Mean apsis altitudes
 
 The ranges of the altitudes of the mean periapsis and mean apoapsis are also shown. 
 
