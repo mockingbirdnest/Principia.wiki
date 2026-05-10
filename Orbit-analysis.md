@@ -111,7 +111,7 @@ It can be used to understand the expected inclination–eccentricity exchange du
 
 Two sets of lines can be shown: the lines of minimum inclination and maximum inclination corresponding to points in $(c_2, c_1)$ space, or the lines of maximum inclination and minimum eccentricity.
 
-> Example on a stable eccentric lunar orbit in RSS:
+> Example on a stable eccentric lunar orbit in RSS; this orbit can be expected to remain at an inclination of 50° and an eccentricity of 0.5 under the perturbation of the Earth:
 >
 > <img width="259" height="370" alt="image" src="https://github.com/user-attachments/assets/0aa9684f-33b4-403f-b729-ebbcb3a2204e" /> 
 > <img width="259" height="368" alt="image" src="https://github.com/user-attachments/assets/6c591622-1f41-407b-adb5-d3c7e0b1c9e7" />
