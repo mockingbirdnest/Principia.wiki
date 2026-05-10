@@ -134,7 +134,7 @@ For a stable orbit, the variation of the semimajor axis and inclination will rem
 Most orbits will experience a precession (long-term drift) of $Ω$ and $ω$ (nodal and apsidal precession).
 
 > Example: a medium Earth orbit experiencing both nodal and apsidal precession.
-> The periapsis starts over the southernmost point of the orbit (bottom of the eccentricity vector graph), and over time moves drifts around the orbit with a positive apsidal precession of roughly one degree per day, to be over the equator on the ascending pass (right), then over the northernmost point of the orbit (top), over the equator on the descending pass (left), coming back south.
+> The periapsis starts over the southernmost point of the orbit (bottom of the eccentricity vector graph), and over time moves drifts around the orbit with a positive apsidal precession of roughly two degrees per day, to be over the equator on the ascending pass (right), then over the northernmost point of the orbit (top), over the equator on the descending pass (left), coming back south.
 > 
 > <img width="579" height="525" alt="image" src="https://github.com/user-attachments/assets/4f984a59-8f44-42d2-ab65-98c65714d80e" />
 
@@ -150,7 +150,7 @@ When orbiting an oblate body, the nodal precession can only be eliminated if the
 
 _TODO(egg): Add a discussion of the graphs._
 
-It is often interesting to eliminate the apsidal precession and the variation of the eccentricity, as this means that the satellite will fly over the same latitudes at the same height. This is useful for communications or navigation satellites on eccentric orbits, such as Молния or QZSS, in order to keep the apoapsis (where the satellite spends the most time) above the latitudes being serviced. It is also useful for low Earth orbit observation satellites, as it means that the same locations will be imaged in the same conditions: the satellite being at the same altitude, it will have the same field of view.
+It is often interesting to eliminate the apsidal precession and the variation of the eccentricity, as this means that the satellite will fly over the same latitudes at the same height. This is useful for communications satellites on eccentric orbits, such as Молния, in order to keep the apoapsis (where the satellite spends the most time) above the latitudes being serviced. It is also useful for low Earth orbit observation satellites, as it means that the same locations will be imaged in the same conditions: the satellite being at the same altitude, it will have the same field of view.
 
 On a more pragmatic note, curtailing the variation of the eccentricity also means that the periapsis will not change too much, and in particular will not go under the surface: an orbit with constant eccentricity will not wander into the ground over time.
 
@@ -167,6 +167,10 @@ This property is used by the [orbit of the Молния satellites](https://en.w
 > Example: a Молния orbit. The argument of perigee remains around 270°, so that the apogee remains at the northernmost point of the orbit.
 >
 > <img width="597" height="534" alt="image" src="https://github.com/user-attachments/assets/8f332ed8-4299-4247-87ba-a0ee320f0610" />
+
+> [!NOTE]
+> A type I frozen orbit is not necessary to use eccentric orbits that require stability in the location of their apsides. The Japanese QZSS uses a geosynchronous eccentric orbit with an argument of perigee $ω=270°$, but the apsidal precession is low enough ($6\rlap{°}.6 \mathrm{a}^-1$ that it is viable.
+> <img width="575" height="524" alt="image" src="https://github.com/user-attachments/assets/25105131-6e13-413c-8742-a19077cc93e7" />
 
 
 ##### Type II frozen orbits: frozen eccentricity.
