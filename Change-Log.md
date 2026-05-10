@@ -1,3 +1,19 @@
+# [Leibniz](https://en.wikipedia.org/wiki/Gottfried_Wilhelm_Leibniz)
+
+## User-facing features
+
+* Graphs in the orbit analyser [#4492](https://github.com/mockingbirdnest/Principia/pull/4492).
+
+## Bug fixes
+
+* Huge saves [#4490](https://github.com/mockingbirdnest/Principia/issues/4490).
+
+* Craft jitters [#4166](https://github.com/mockingbirdnest/Principia/issues/4166), [#4531](https://github.com/mockingbirdnest/Principia/issues/4531)
+
+* Terrain discontinuities [#4545](https://github.com/mockingbirdnest/Principia/pull/4545)
+
+For more details see all [33](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2026-04-12T16:00:00..2026-05-10T16:59:59+sort%3Acreated-asc) pull requests between Leibniz and Lehmer.
+
 # [Lehmer](https://en.wikipedia.org/wiki/D._H._Lehmer)
 
 ## Bug fixes
