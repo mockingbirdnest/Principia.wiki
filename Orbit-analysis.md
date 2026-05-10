@@ -155,13 +155,18 @@ On a more pragmatic note, curtailing the variation of the eccentricity also mean
 
 Orbits that have no apsidal precession and roughly constant eccentricity are called *frozen*.
 
-These can be classified (following the terminology of Ulrich Walter) in type I and type II frozen orbits.
+These can be classified (following the terminology of Ulrich Walter [[Wal18]](https://github.com/mockingbirdnest/Principia/blob/master/documentation/bibliography.pdf)) in type I and type II frozen orbits.
 
 ###### Type I frozen orbits: the critical inclination.
 
 If the inclination is $i = 63\rlap{°}.43$, the *critical inclination*, apsidal precession due to the geopotential is eliminated. This means that $ω$ will remain constant, i.e., the apoapsis will remain in the same place on the orbit, regardless of the eccentricity and semimajor axis (note that, because of higher degree terms, the exact value of the critical inclination actually depends slightly on the semimajor axis).
 
 This property is used by the [orbit of the Молния satellites](https://en.wikipedia.org/wiki/Molniya_orbit), in order to keep the apoapsis over the northern latitudes that they service.
+
+> Example: a Молния orbit. 
+>
+> <img width="597" height="534" alt="image" src="https://github.com/user-attachments/assets/8f332ed8-4299-4247-87ba-a0ee320f0610" />
+
 
 ##### Type II frozen orbits: frozen eccentricity.
 
