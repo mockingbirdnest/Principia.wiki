@@ -102,7 +102,7 @@ In addition, two larger graphs are shown: The locus of the eccentricity vector a
 
 ##### Eccentricity vector
 
-This graph shows the locus of $(e\ \cos\  ω, e\ \sin\  ω)$ over the course of the analysed period. It can be used to find [frozen orbits](#frozen-orbits).
+This graph shows the locus of $(e\ \cos\  ω, e\ \sin\  ω)$ over the course of the analysed period. It can be used to find [frozen orbits](#frozen-orbits-about-an-oblate-body).
 
 
 > Example on a frozen low lunar orbit in RSS:
