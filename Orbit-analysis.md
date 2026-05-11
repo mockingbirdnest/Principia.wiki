@@ -178,9 +178,23 @@ This property is used by the [orbit of the Молния satellites](https://en.w
 
 ##### Type II frozen orbits: frozen eccentricity.
 
-The other kind of frozen orbit requires $ω = 90°$ or $ω = 270°$, i.e., apsides over the poles. In that case, the eccentricity must have a specific value, the *frozen eccentricity*, which depends on the inclination and the semimajor axis, as well as the gravitational field of the primary body.
+The other kind of frozen orbit requires a frozen argument of periapsis $ω = 90°$ or $ω = 270°$, i.e., apsides over the poles. In that case, the eccentricity must have a specific value, the *frozen eccentricity*, which depends on the inclination and the semimajor axis, as well as the gravitational field of the primary body.
 
-The dependence of the frozen eccentricity on the inclination and semimajor axis can be complex; we recommend studying the literature on the subject, and, in practice, experimenting to see which values of the eccentricity keep the eccentricity and argument of periapsis under control for a given orbit.
+> [!NOTE]
+> The dependence of the frozen eccentricity on the inclination and semimajor axis can be complex; we recommend studying the literature on the subject, and, in practice, experimenting to see which values of the eccentricity result in a tight periodic pattern of the eccentricity vector for a given orbit.
+
+In the case of the Earth, with $J_3<0$, these orbits must have $ω = 90°$ (periapsis over the North pole), as shown in [[Cap12](https://github.com/mockingbirdnest/Principia/blob/master/documentation/bibliography.pdf), p. 497].  In the case of the Moon, whether a frozen orbit exists for $ω = 90°$ or $ω = 270°$ depends on inclination and semimajor axis, see [[Lar11](https://github.com/mockingbirdnest/Principia/blob/master/documentation/bibliography.pdf), [p. 193](https://ars.els-cdn.com/content/image/1-s2.0-S009457651100066X-gr2.jpg)]
+
+Both the frozen argument of periapsis and the frozen eccentricity are mean values _over the ground track cycle_; the mean values provided by the orbit analyser are over a single revolution, and will vary over the course of a ground track cycle.
+However, in these frozen orbits, the eccentricity vector will trace a periodic path whose period will be that of the ground track cycle; this can be used to find and refine a frozen orbit.
+
+> Example 1: a frozen orbit about the Earth.
+>
+> <img width="576" height="524" alt="image" src="https://github.com/user-attachments/assets/518b6998-8a5f-4edd-b062-27aa6504f6c4" />
+
+> Example 2: a frozen orbit about the Moon (Orbit C from [[RL06]](https://github.com/mockingbirdnest/Principia/blob/master/documentation/bibliography.pdf)).
+> 
+> <img width="581" height="526" alt="image" src="https://github.com/user-attachments/assets/0ed6497c-01d1-4d2d-9217-38f2c6787200" />
 
 ##### The von Zeipel–Лидов–古在 mechanism
 The orbit of satellite under the influence of a third body, such as a satellite of the Earth perturbed by the Moon, a satellite of the Moon perturbed by the Earth, a satellite of Mercury perturbed by the Sun, etc., experiences a periodic exchange between its inclination and its eccentricity. This is known as the von Zeipel–<ruby>Лидов<rp>(</rp><rt>Lidov</rt><rp>)</rp></ruby>–<ruby>古<rp>(</rp><rt>Ko</rt><rp>)</rp>在<rp>(</rp><rt>zai</rt><rp>)</rp></ruby> mechanism.
