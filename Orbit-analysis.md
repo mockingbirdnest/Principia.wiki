@@ -112,8 +112,8 @@ This graph shows the locus of $(e\ \cos\  ω, e\ \sin\  ω)$ over the course of 
 ##### Лидов parameters
 
 This graph shows, in red, the locus of the <ruby>Лидов<rp>(</rp><rt>Lidov</rt><rp>)</rp></ruby> parameters $(c_2, c_1)$ over the course of the analysed period; these parameters are defined as in [[Лид61]](https://github.com/mockingbirdnest/Principia/blob/master/documentation/bibliography.pdf):
-* $c_2 := e^2 (\frac25-\sin^2\ i\ \sin^2\ ω)$;
-* $c_1 := (1-e^2) \cos^2\ i$.
+* $c_2 ≔ e^2 (\frac25-\sin^2\ i\ \sin^2\ ω)$;
+* $c_1 ≔ (1-e^2) \cos^2\ i$.
 
 It can be used to understand the expected inclination–eccentricity exchange due to third bodies (the [von Zeipel–Лидов–古在 mechanism](#the-von-zeipelлидов古在-mechanism)).
 
