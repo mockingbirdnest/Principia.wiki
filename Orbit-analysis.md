@@ -111,13 +111,13 @@ This graph shows the locus of $(e\ \cos\  ω, e\ \sin\  ω)$ over the course of 
 
 ##### Лидов parameters
 
-This graph shows the locus of the <ruby>Лидов<rp>(</rp><rt>Lidov</rt><rp>)</rp></ruby> parameters $(c_2, c_1)$ over the course of the analysed period; these parameters are defined as in [[Лид61]](https://github.com/mockingbirdnest/Principia/blob/master/documentation/bibliography.pdf):
+This graph shows, in red, the locus of the <ruby>Лидов<rp>(</rp><rt>Lidov</rt><rp>)</rp></ruby> parameters $(c_2, c_1)$ over the course of the analysed period; these parameters are defined as in [[Лид61]](https://github.com/mockingbirdnest/Principia/blob/master/documentation/bibliography.pdf):
 * $c_2 := e^2 (\frac25-\sin^2\ i\ \sin^2\ ω)$;
 * $c_1 := (1-e^2) \cos^2\ i$.
 
 It can be used to understand the expected inclination–eccentricity exchange due to third bodies (the [von Zeipel–Лидов–古在 mechanism](#the-von-zeipelлидов古在-mechanism)).
 
-Two sets of lines can be shown: the lines of minimum inclination and maximum inclination corresponding to points in $(c_2, c_1)$ space, or the lines of maximum inclination and minimum eccentricity.
+Two grids can be shown: the lines of minimum inclination and maximum inclination corresponding to points in $(c_2, c_1)$ space, or the lines of maximum inclination and minimum eccentricity.
 
 > Example:  on a stable eccentric lunar orbit in RSS.
 >
@@ -197,7 +197,7 @@ However, in these frozen orbits, the eccentricity vector will trace a periodic p
 > <img width="581" height="526" alt="image" src="https://github.com/user-attachments/assets/0ed6497c-01d1-4d2d-9217-38f2c6787200" />
 
 ##### The von Zeipel–Лидов–古在 mechanism
-The orbit of satellite under the influence of a third body orbiting roughly in the equatorial plane, such as a satellite of the Moon perturbed by the Earth, a satellite of Mercury perturbed by the Sun, etc., experiences a periodic exchange between its inclination and its eccentricity: the eccentricity increases as the inclination decreases, up to a maximum of eccentricity and minimum of inclination, and vice-versa. This is known as the von Zeipel–<ruby>Лидов<rp>(</rp><rt>Lidov</rt><rp>)</rp></ruby>–<ruby>古<rp>(</rp><rt>Ko</rt><rp>)</rp>在<rp>(</rp><rt>zai</rt><rp>)</rp></ruby> mechanism. The [Лидов parameters](лидов parameters) can be used to describe this mechanism. When the orbit is only perturbed by a third body in the equatorial plane of the primary, these parameters remain constant.
+The orbit of satellite under the influence of a third body orbiting roughly in the equatorial plane, such as a satellite of the Moon perturbed by the Earth, a satellite of Mercury perturbed by the Sun, etc., experiences a periodic exchange between its inclination and its eccentricity: the eccentricity increases as the inclination decreases, up to a maximum of eccentricity and minimum of inclination, and vice-versa. This is known as the von Zeipel–<ruby>Лидов<rp>(</rp><rt>Lidov</rt><rp>)</rp></ruby>–<ruby>古<rp>(</rp><rt>Ko</rt><rp>)</rp>在<rp>(</rp><rt>zai</rt><rp>)</rp></ruby> mechanism. The [Лидов parameters](#лидов-parameters) can be used to describe this mechanism. When the orbit is only perturbed by a third body in the equatorial plane of the primary, these parameters remain constant.
 
 > [!NOTE]
 > In the following, the statements about the behaviour of an orbit are all made under the assumption that there are no perturbations other than the third body. In addition, the orbits are taken to be prograde ($i<90°$). For retrograde orbit, the statements about $i$ below apply to its complement $180°-i$ instead (thus $i≥\mathrm{arc} \cos\sqrt{3/5}≈39\rlap{°}.23$ for prograde orbits corresponds to $i≥180°-\mathrm{arc} \cos\sqrt{3/5}≈140\rlap{°}.77$ for retrograde orbits.
