@@ -119,7 +119,7 @@ It can be used to understand the expected inclination–eccentricity exchange du
 
 Two sets of lines can be shown: the lines of minimum inclination and maximum inclination corresponding to points in $(c_2, c_1)$ space, or the lines of maximum inclination and minimum eccentricity.
 
-> Example on a stable eccentric lunar orbit in RSS; this orbit can be expected to remain at an inclination of 50° and an eccentricity of 0.5 under the perturbation of the Earth:
+> Example:  on a stable eccentric lunar orbit in RSS.
 >
 > <img width="259" height="370" alt="image" src="https://github.com/user-attachments/assets/0aa9684f-33b4-403f-b729-ebbcb3a2204e" /> 
 > <img width="259" height="368" alt="image" src="https://github.com/user-attachments/assets/6c591622-1f41-407b-adb5-d3c7e0b1c9e7" />
@@ -197,11 +197,61 @@ However, in these frozen orbits, the eccentricity vector will trace a periodic p
 > <img width="581" height="526" alt="image" src="https://github.com/user-attachments/assets/0ed6497c-01d1-4d2d-9217-38f2c6787200" />
 
 ##### The von Zeipel–Лидов–古在 mechanism
-The orbit of satellite under the influence of a third body, such as a satellite of the Earth perturbed by the Moon, a satellite of the Moon perturbed by the Earth, a satellite of Mercury perturbed by the Sun, etc., experiences a periodic exchange between its inclination and its eccentricity. This is known as the von Zeipel–<ruby>Лидов<rp>(</rp><rt>Lidov</rt><rp>)</rp></ruby>–<ruby>古<rp>(</rp><rt>Ko</rt><rp>)</rp>在<rp>(</rp><rt>zai</rt><rp>)</rp></ruby> mechanism.
+The orbit of satellite under the influence of a third body orbiting roughly in the equatorial plane, such as a satellite of the Moon perturbed by the Earth, a satellite of Mercury perturbed by the Sun, etc., experiences a periodic exchange between its inclination and its eccentricity: the eccentricity increases as the inclination decreases, up to a maximum of eccentricity and minimum of inclination, and vice-versa. This is known as the von Zeipel–<ruby>Лидов<rp>(</rp><rt>Lidov</rt><rp>)</rp></ruby>–<ruby>古<rp>(</rp><rt>Ko</rt><rp>)</rp>在<rp>(</rp><rt>zai</rt><rp>)</rp></ruby> mechanism. The [Лидов parameters](лидов parameters) can be used to describe this mechanism. When the orbit is only perturbed by a third body in the equatorial plane of the primary, these parameters remain constant.
 
-The graph of Лидов parameters
+> [!NOTE]
+> In the following, the statements about the behaviour of an orbit are all made under the assumption that there are no perturbations other than the third body. In addition, the orbits are taken to be prograde ($i<90°$). For retrograde orbit, the statements about $i$ below apply to its complement $180°-i$ instead (thus $i≥\mathrm{arc} \cos\sqrt{3/5}≈39\rlap{°}.23$ for prograde orbits corresponds to $i≥180°-\mathrm{arc} \cos\sqrt{3/5}≈140\rlap{°}.77$ for retrograde orbits.
 
-_TODO(egg): Add a discussion of the graph._
+The space of Лидов parameters consists of two regions, separated by a the vertical axis $c_2=0$ on the graph. Adding to the graph the same letters used by  [[Лид61]](https://github.com/mockingbirdnest/Principia/blob/master/documentation/bibliography.pdf), we have a triangular region $ABO$ on the right, where $c_2>0$, and a region $DOE$ where $c_2<0$: 
+
+<img width="256" height="256" alt="image" src="https://github.com/user-attachments/assets/d43e2e0c-b5e5-4a90-bb2c-c8693cd6a75a" />
+
+For an orbit whose parameters are on the left, with $c_2<0$, the argument of periapsis $ω$ oscillates about a fixed value. For an orbit on the right, with $c_2>0$, the argument of periapsis precesses.
+
+The value of the Лидов parameters determines the amplitude of the eccentricity–inclination exchange; given values of $c_2$ and $c_1$ (i.e., given a point on the graph), the maximal eccentricity $e_{\text{max}}$ and minimal inclination $i_{\text{min}}$ (one extreme of the cycle), as well as the minimal eccentricity $e_{\text{min}}$ and maximal inclination $i_{\text{max}}$ (the other extreme) are known. These can be read off the graph by showing the corresponding lines.
+
+<img width="258" height="372" alt="image" src="https://github.com/user-attachments/assets/7ce17e20-5fc5-48bc-b215-90a38b5ecc04" />
+<img width="256" height="367" alt="image" src="https://github.com/user-attachments/assets/d821bc0c-55cb-45b4-8285-4ceea9047319" />
+
+These lines also allow us to identify some important parts of the graph:
+| Name | Description | Region |
+|---|---|---|
+| $AB$ | Both the $i_{\text{min}}=0$ and $i_{\text{max}}=0$ lines form the boundary on the right of the $c_2>0$ region, thus equatorial orbits lie on that line. | <img width="261" alt="image" src="https://github.com/user-attachments/assets/7444808b-703b-437c-b0ed-75b911e7557f" /> |
+| $EB$ | The $i_{\text{max}}=90°$ line is the bottom of the graph, thus polar orbits lie on that line; further, this is also the $e_{\text{max}}=1$ line, there is no limit to the increase in eccentricity of a polar orbit—it will eventually encounter the ground. | <img width="261" alt="image" src="https://github.com/user-attachments/assets/18576202-4bdc-4695-b77f-68469cf95f6b" /> |
+| $DE$ | On the curved boundary on the left of the graph, $e_{\text{min}}=e_{\text{max}}$ and $i_{\text{max}}=i_{\text{max}}$, thus orbits with these Лидов parameters do not experience any eccentricity–inclination exchange. These orbits all have $i≥\mathrm{arc} \cos\sqrt{3/5}≈39\rlap{°}.23$. | <img width="261" alt="image" src="https://github.com/user-attachments/assets/1a094950-6676-41be-8bfb-4fd2b7d0590a" /> |
+| $AO$ | The vertical line $c_2=0$ corresponds to $e_{\text{min}}=0$: all circular orbits lie here. | <img width="261" alt="image" src="https://github.com/user-attachments/assets/9df4f8bd-ee62-424c-a0e9-88d0ad2d9388" /> |
+| $AD$ | The top part of the $c_2=0$, $e_{\text{min}}=0$ line also has $e_{\text{max}}=0$ and $i_{\text{min}}=i{\text{max}}$: these are circular orbits with $i≤\mathrm{arc} \cos\sqrt{3/5}≈39\rlap{°}.23$. They do not experience any eccentricity–inclination exchange. (In contrast, any circular orbit with a larger inclination is subject to eccentricity–inclination exchange, and thus does not remain circular.) | <img width="261" alt="image" src="https://github.com/user-attachments/assets/476d4e8e-ec6c-471a-8920-da930232e3f6" /> |
+
+> [!TIP]
+> In practice, when orbiting an oblate body at low altitudes, the effects of the gravitational field of the primary average out those of the
+> von Zeipel– Лидов–古在 mechanism. Low polar orbits can therefore be stable, as shown in the section on
+> [Type II frozen orbits](#type-ii-frozen-orbits-frozen-eccentricity).
+
+> [!CAUTION]
+> When using stock KSP, there is no oblateness, so the von Zeipel–Лидов–古在 mechanism does not get averaged out; all polar orbits, no matter how low, eventually crash.
+
+> [!NOTE]
+> When the perturbing body does not lie in the equatorial plane, when the primary has a complex gravitational field, or when there are additional 
+> perturbations, the Лидов parameters do not remain exactly constant; however, so long as they roughly remain in the same area of the graph, they can
+> indicate the long-term impact of third-body effects.
+
+> Example 1: a stable eccentric lunar orbit; the parameters lie on $DE$, so this orbit does not experience eccentricity-inclination exchange under the influence of the Earth; it can be expected to remain at an inclination of 50° and an eccentricity of 0.5.
+>
+> <img width="851" height="527" alt="image" src="https://github.com/user-attachments/assets/2a514e08-d22b-454f-8eea-9b8a6bd4cb6a" />
+> <img width="259" height="368" alt="image" src="https://github.com/user-attachments/assets/6c591622-1f41-407b-adb5-d3c7e0b1c9e7" />
+
+> Example 2: A highly inclined orbit about Mercury with an initial eccentricity of 0.5. It is doomed.
+> 
+> <img width="849" height="526" alt="image" src="https://github.com/user-attachments/assets/a0fe1b5a-785c-430a-8748-94d8d3a6cf65" />
+
+> Example 3: An orbit about Venus with an initial eccentricity of 0.5 and an initial inclination of 45°. It experiences a periodic eccentricity-inclination exchange with apsidal precession.
+> 
+> <img width="851" height="526" alt="image" src="https://github.com/user-attachments/assets/5eed5ae0-7137-4102-8a84-1fa049ea9dc2" />
+
+> Example 4: Two high lunar orbits, both exhibiting a periodic eccentricity-inclination exchange. The first one has $c_2<0$ and has no apsidal precession, the second has $c_2>0$ and exhibits apsidal precession.
+> | $c_2<0$ | $c_2>0$ |
+> |---|---|
+> | <img width="844" alt="image" src="https://github.com/user-attachments/assets/0920c17c-08a7-4200-a63c-6c24621a794a" /> | <img width="855" alt="image" src="https://github.com/user-attachments/assets/48737532-cfa4-4689-9133-4e2eb434f807" /> |
 
 ## Recurrence properties
 
