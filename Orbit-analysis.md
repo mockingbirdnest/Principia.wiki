@@ -175,8 +175,7 @@ This property is used by the [orbit of the Молния satellites](https://en.w
 >
 > <img width="575" height="524" alt="image" src="https://github.com/user-attachments/assets/25105131-6e13-413c-8742-a19077cc93e7" />
 
-
-##### Type II frozen orbits: frozen eccentricity.
+###### Type II frozen orbits: frozen eccentricity.
 
 The other kind of frozen orbit requires a frozen argument of periapsis $ω = 90°$ or $ω = 270°$, i.e., apsides over the poles. In that case, the eccentricity must have a specific value, the *frozen eccentricity*, which depends on the inclination and the semimajor axis, as well as the gravitational field of the primary body.
 
