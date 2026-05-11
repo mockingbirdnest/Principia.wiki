@@ -15,7 +15,7 @@
 
 * Principia would sometimes crash with a stack overflow when the future trajectory of a vessel was flying into terrain with sudden changes of altitude (this mostly happened with planes);  this has been fixed by detecting the terrain discontinuity and returning with a somewhat less precise estimate of the collision point ([#4545](https://github.com/mockingbirdnest/Principia/pull/4545)).
 
-For more details see all [34](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2026-04-12T16:00:00..2026-05-10T16:59:59+sort%3Acreated-asc) pull requests between Leibniz and Lehmer.
+For more details see all [35](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2026-04-12T16:00:00..2026-05-11T16:59:59+sort%3Acreated-asc) pull requests between Leibniz and Lehmer.
 
 # [Lehmer](https://en.wikipedia.org/wiki/D._H._Lehmer)
 
