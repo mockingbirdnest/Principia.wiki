@@ -150,8 +150,6 @@ When orbiting an oblate body, the nodal precession can only be eliminated if the
 
 ##### Frozen orbits about an oblate body
 
-_TODO(egg): Add a discussion of the graphs._
-
 It is often interesting to eliminate the apsidal precession and the variation of the eccentricity, as this means that the satellite will fly over the same latitudes at the same height. This is useful for communications satellites on eccentric orbits, such as Молния, in order to keep the apoapsis (where the satellite spends the most time) above the latitudes being serviced. It is also useful for low Earth orbit observation satellites, as it means that the same locations will be imaged in the same conditions: the satellite being at the same altitude, it will have the same field of view.
 
 On a more pragmatic note, curtailing the variation of the eccentricity also means that the periapsis will not change too much, and in particular will not go under the surface: an orbit with constant eccentricity will not wander into the ground over time.
