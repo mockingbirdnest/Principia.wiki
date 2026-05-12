@@ -25,7 +25,7 @@ The tool indicates the lowest altitude that will be reached over the mission dur
 
 > Example on an orbit that comes dangerously low:
 > 
-> <img width="579" height="119" alt="image" src="https://github.com/user-attachments/assets/1fa69467-95f5-42d4-a08d-2584e1b51124" />
+> <img width="318" height="76" alt="image" src="https://github.com/user-attachments/assets/919854cc-b1d3-4ee7-893e-1d8db9f99120" />
 
 ## Orbital elements
 
@@ -103,8 +103,9 @@ In addition, two larger graphs are shown: The locus of the eccentricity vector a
 This graph shows the locus of $(e\ \cos\  ω, e\ \sin\  ω)$ over the course of the analysed period. It can be used to find [frozen orbits](#frozen-orbits-about-an-oblate-body).
 
 
-> Example on a frozen low lunar orbit in RSS:
+> Examples: the eccentricity vector plots of two low polar lunar orbits about the Moon in RSS, one unstable and one frozen:
 >
+> <img width="254" height="285" alt="image" src="https://github.com/user-attachments/assets/b3fdb477-160f-4229-afdd-3559e60def9a" />
 > <img width="261" height="280" alt="image" src="https://github.com/user-attachments/assets/8be6abcd-b84b-4270-8cd4-7f91200ac0f3" />
 
 ##### Лидов parameters
@@ -175,7 +176,7 @@ This property is used by the [orbit of the Молния satellites](https://en.w
 The other kind of frozen orbit requires a frozen argument of periapsis $ω = 90°$ or $ω = 270°$, i.e., apsides over the poles. In that case, the eccentricity must have a specific value, the *frozen eccentricity*, which depends on the inclination and the semimajor axis, as well as the gravitational field of the primary body.
 
 > [!NOTE]
-> The dependence of the frozen eccentricity on the inclination and semimajor axis can be complex; we recommend studying the literature on the subject, and, in practice, experimenting to see which values of the eccentricity result in a tight periodic pattern of the eccentricity vector for a given orbit.
+> The dependence of the frozen eccentricity on the inclination and semimajor axis can be complex; we recommend studying the literature on the subject, and, in practice, experimenting to see which changes to the orbit reduce the drift of the pattern of the eccentricity vector until it is periodic.
 
 In the case of the Earth, with $J_3<0$, these orbits must have $ω = 90°$ (periapsis over the North pole), as shown in [[Cap12](https://github.com/mockingbirdnest/Principia/blob/master/documentation/bibliography.pdf), p. 497].  In the case of the Moon, whether a frozen orbit exists for $ω = 90°$ or $ω = 270°$ depends on inclination and semimajor axis, see [[Lar11](https://github.com/mockingbirdnest/Principia/blob/master/documentation/bibliography.pdf), [p. 193](https://ars.els-cdn.com/content/image/1-s2.0-S009457651100066X-gr2.jpg)]
 
@@ -189,6 +190,11 @@ However, in these frozen orbits, the eccentricity vector will trace a periodic p
 > Example 2: a frozen orbit about the Moon (Orbit C from [[RL06]](https://github.com/mockingbirdnest/Principia/blob/master/documentation/bibliography.pdf)).
 > 
 > <img width="581" height="526" alt="image" src="https://github.com/user-attachments/assets/0ed6497c-01d1-4d2d-9217-38f2c6787200" />
+
+> Example 3: an unstable (not frozen) low polar orbit about the Moon. The eccentricity vector traces a pattern which does not repeat, but instead drifts away.
+>
+> <img width="580" height="529" alt="image" src="https://github.com/user-attachments/assets/e79d1513-1818-4d28-b39c-a4c878e1f5e5" />
+
 
 ##### The von Zeipel–Лидов–古在 mechanism
 The orbit of satellite under the influence of a third body orbiting roughly in the equatorial plane, such as a satellite of the Moon perturbed by the Earth, a satellite of Mercury perturbed by the Sun, etc., experiences a periodic exchange between its inclination and its eccentricity: the eccentricity increases as the inclination decreases, up to a maximum of eccentricity and minimum of inclination, and vice-versa. This is known as the von Zeipel–<ruby>Лидов<rp>(</rp><rt>Lidov</rt><rp>)</rp></ruby>–<ruby>古<rp>(</rp><rt>Ko</rt><rp>)</rp>在<rp>(</rp><rt>zai</rt><rp>)</rp></ruby> mechanism. The [Лидов parameters](#лидов-parameters) can be used to describe this mechanism. When the orbit is only perturbed by a third body in the equatorial plane of the primary, these parameters remain constant.
