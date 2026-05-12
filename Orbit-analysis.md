@@ -43,7 +43,7 @@ In a Kepler orbit, the longitude of the ascending node $Ω$ and the argument of 
 
 > Example on a Молния orbit with RSS:
 > 
-> <img width="552" height="129" alt="image" src="https://github.com/user-attachments/assets/58147559-fa99-4379-9941-33748677ae53" />
+> <img width="316" height="85" alt="image" src="https://github.com/user-attachments/assets/774d48c1-612b-4d8b-8ebf-1a6aef5ab365" />
 
 ### Mean elements
 
@@ -64,7 +64,7 @@ The precession rate of $Ω$ (the rate of [nodal precession](https://en.wikipedia
 
 > Example on a Молния orbit with RSS:
 > 
-> <img width="572" height="257" alt="image" src="https://github.com/user-attachments/assets/28c2a40f-bae9-41e6-b344-5c1915bc15a7" />
+> <img width="315" height="170" alt="image" src="https://github.com/user-attachments/assets/7556e1e8-6d7c-489a-88d4-3d989b2c0eb8" />
 
 <!--Added in Gallai-->
 ### Mean apsis altitudes
@@ -78,7 +78,7 @@ These are not the ranges of the actual lowest altitudes and highest altitudes re
 
 > Example on an eccentric lunar orbit in RSS:
 > 
-> <img width="478" height="80" alt="image" src="https://github.com/user-attachments/assets/f29f86a6-5496-4302-93aa-27a0814a0844" />
+> <img width="316" height="50" alt="image" src="https://github.com/user-attachments/assets/df072245-5009-4d54-814e-ce56969c0aac" />
 
 #### Graphs
 *This section is a draft describing a feature which is not yet available. It will be released in Leibniz.*
@@ -237,17 +237,19 @@ These lines also allow us to identify some important parts of the graph:
 
 > Example 2: A highly inclined orbit about Mercury with an initial eccentricity of 0.5. It is doomed.
 > 
-> <img width="1017" height="631" alt="image" src="https://github.com/user-attachments/assets/d3785774-2edf-4f08-9b6f-270c403bb352" />
+> <img width="855" height="525" alt="image" src="https://github.com/user-attachments/assets/b3c57dab-c69a-4861-a1ef-7d005f230ebf" />
+
 
 
 > Example 3: An orbit about Venus with an initial eccentricity of 0.5 and an initial inclination of 45°. It experiences a periodic eccentricity-inclination exchange with apsidal precession.
 > 
-> <img width="851" height="526" alt="image" src="https://github.com/user-attachments/assets/5eed5ae0-7137-4102-8a84-1fa049ea9dc2" />
+> <img width="859" height="529" alt="image" src="https://github.com/user-attachments/assets/3d3dbec5-22a1-4f2e-8013-d89dee70e855" />
+
 
 > Example 4: Two high lunar orbits, both exhibiting a periodic eccentricity-inclination exchange. The first one has $c_2<0$ and has no apsidal precession, the second has $c_2>0$ and exhibits apsidal precession.
 > | $c_2<0$ | $c_2>0$ |
 > |---|---|
-> | <img width="844" alt="image" src="https://github.com/user-attachments/assets/0920c17c-08a7-4200-a63c-6c24621a794a" /> | <img width="855" alt="image" src="https://github.com/user-attachments/assets/48737532-cfa4-4689-9133-4e2eb434f807" /> |
+> | <img width="852" alt="image" src="https://github.com/user-attachments/assets/98c7b21d-9ca8-4478-83dc-53cf805f439e" /> | <img width="852" alt="image" src="https://github.com/user-attachments/assets/0d79b809-9be3-4279-9ea3-e833b8492d29" /> |
 
 ## Recurrence properties
 
