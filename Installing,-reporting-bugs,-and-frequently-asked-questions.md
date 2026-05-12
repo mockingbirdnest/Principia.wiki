@@ -1,7 +1,7 @@
 > [!IMPORTANT]
 > **To obtain support and report bugs, please follow the instructions in [SUPPORT.md](https://github.com/mockingbirdnest/Principia/blob/master/SUPPORT.md)**.
 
-In these FAQ, `<KSP directory>` is the directory such that the KSP executable is found in `<KSP directory>/KSP.exe`.
+In these FAQ, `<KSP directory>` is the directory such that the KSP executable is found in `<KSP directory>/KSP_x64.exe`.
 
 See the [README](https://github.com/mockingbirdnest/Principia/blob/master/README.md) for the versions of KSP currently supported by Principia.
 
