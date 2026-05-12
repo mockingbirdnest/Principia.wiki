@@ -1,4 +1,5 @@
-**Read *all* of the frequently asked questions (and their answers), or you will incur the wrath of the egg.**
+> [!IMPORTANT]
+> **To obtain support and report bugs, please follow the instructions in [SUPPORT.md](https://github.com/mockingbirdnest/Principia/blob/master/SUPPORT.md)**.
 
 In these FAQ, `<KSP directory>` is the directory such that the KSP executable is found in `<KSP directory>/KSP.exe`.
 
@@ -197,29 +198,6 @@ This mod thinks that it can do saves from a thread other than the main thread.  
 ### Multiplayer mods
 
 Multiplayer mods are fundamentally incompatible with Principia: if another player moves one of their vessel, for instance by doing a burn, the multiplayer system will want to reflect that move in your copy of the game.  However, chances are that Principia will be unaware that a burn happened, so it think that the vessel is in free fall and will authoritatively reposition it based on its own computations.
-
-# Reporting bugs
-So, you crashed, or something similarly unpleasant happened.
-
-We would like to hear from this.  Please create a [github issue](https://github.com/mockingbirdnest/Principia/issues).  Be specific about the kind of failure you had: did you get an Unity dialog box? Did you get a Windows dialog box, or on *nix, did the process terminate by SIGABRT? What were you doing when the game crashed?  In addition, give us the specific crash files as explained below.  The more information the better, otherwise we might be unable to reproduce your problem.
-
-## Windows dialog box or SIGABRT
-You probably encountered a glog `CHECK` failure. Go to `<KSP directory>\glog`, check that there is a recent `FATAL` file.  Take the most recent `FATAL` and `INFO` files, upload them on gist.  Link the gist in your github issue.
-
-## Have a crash folder
-That's a folder whose name is the date in the `%USERPROFILE%\AppData\LocalLow\Squad\Kerbal Space Program\Crashes` or `%USERPROFILE%\AppData\Local\Temp\Squad\Kerbal Space Program\Crashes` directories.
-Put the contents of the folder on gist as well as the contents of the `%USERPROFILE%\AppData\LocalLow\Squad\Kerbal Space Program\output_log.txt` and `%USERPROFILE%\AppData\LocalLow\Squad\Kerbal Space Program\Player.log` files at the time of the crash. This may either be a stock KSP bug or a bug on our side, we will determine that by looking at the logs.  Also include the `KSP.log` file at the time of the crash found in your KSP installation directory. 
- Link the gist in your github issue.
-
-## Journaling
-In order to help us analyse the most complicated bugs, Principia includes a journaling mechanism that records all the interactions between KSP and Principia.  We will replay these interactions to understand what happened, e.g., in case of a crash.  If we ask you for a journal, please follow the following steps:
-1. open `Logging Settings` in the main Principia window;
-1. select `Record journal (starts on load)` at the bottom left;
-1. do a scene change to make sure that journaling is enabled (you should see `Journaling is ON` at the bottom right of the Principia window);
-1. try to reproduce the problem that you ran into (note that journaling makes the game slow as it writes lots of data to disk);
-1. if you are successful in reproducing the problem, send us the relevant `*.log` files and the `JOURNAL.*` file found in your `glog\Principia` directory.
-
-Don't forget to deselect `Record journal (starts on load)` or your game will be slow forever.  The journal does not contain any personally identifiable information other than the name of your machine, and the names and configuration of your vessels and celestials.
 
 # Known bugs
 
