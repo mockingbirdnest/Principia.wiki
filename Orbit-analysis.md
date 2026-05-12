@@ -222,7 +222,7 @@ These lines also allow us to identify some important parts of the graph:
 > [Type II frozen orbits](#type-ii-frozen-orbits-frozen-eccentricity).
 
 > [!CAUTION]
-> When using stock KSP, there is no oblateness, so the von Zeipel–Лидов–古在 mechanism does not get averaged out; all polar orbits, no matter how low, eventually crash.
+> When using the stock KSP solar system, there is no oblateness, so the von Zeipel–Лидов–古在 mechanism does not get averaged out; all polar orbits, no matter how low, eventually crash.
 
 > [!NOTE]
 > When the perturbing body does not lie in the equatorial plane, when the primary has a complex gravitational field, or when there are additional 
