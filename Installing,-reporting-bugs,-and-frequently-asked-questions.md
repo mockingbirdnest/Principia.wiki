@@ -3,17 +3,17 @@
 
 In these FAQ, `<KSP directory>` is the directory such that the KSP executable is found in `<KSP directory>/KSP_x64.exe`.
 
-See the [README](https://github.com/mockingbirdnest/Principia/blob/master/README.md) for the versions of KSP currently supported by Principia.
-
 # Installing Principia
 The binaries for Windows, macOS, and Ubuntu x64 can be found in the [README](https://github.com/mockingbirdnest/Principia/blob/master/README.md).  Unzip the archive and copy the `Principia` folder into the `GameData` folder of your installation of KSP.
+
+See the [README](https://github.com/mockingbirdnest/Principia/blob/master/README.md) for the versions of KSP currently supported by Principia.
 
 Don't reuse an existing save after installing Principia for the first time, create a new one ([see below](#existing_save)).  When upgrading to a new version of Principia it's fine to reuse an existing save as we maintain backward compatibility.
 
 **Additionally, never add/remove celestial bodies to an existing save, as this will corrupt your save file.** Create a new save instead.
 
 # Uninstalling Principia
-You will need to delete the `[your KSP instance]/GameData/Principia` folder. You can also remove the `[your KSP instance]/glog` folder if it is taking up a lot of space, although you do not have to. If in an [existing save](#existing_save), your vessels might be all over the place after uninstalling.
+You will need to delete the `<KSP Directory>/GameData/Principia` folder. You can also remove the `<KSP Directory>/glog` folder if it is taking up a lot of space, although you do not have to. If in an [existing save](#existing_save), your vessels might be all over the place after uninstalling.
 
 # Installing “Trappist-1 for Principia”
 “Trappist-1 for Principia” is a mini-mod that simulates the [TRAPPIST-1](https://en.wikipedia.org/wiki/TRAPPIST-1) extrasolar planetary system. TRAPPIST-1 is composed of seven tightly coupled Earth-like planets orbiting close to an ultracool dwarf star where *n*-body gravitation plays an important role, so it's an interesting application of Principia.
