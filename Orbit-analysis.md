@@ -91,8 +91,6 @@ For $a$, $h_{\text{pe}}$, and $h_{\text{ap}}$, the vertical range corresponds to
 * for $a$, the vertical range is $[\min r_{\text{pe}}, \max r_{\text{ap}}]$;
 * for $h_{\text{pe}}$, and $h_{\text{ap}}$, it is $[\min h_{\text{pe}}, \max h_{\text{ap}}]$.
 
-The graphs for 
-
 > Example on a frozen low lunar orbit in RSS:
 >
 > <img width="579" height="230" alt="image" src="https://github.com/user-attachments/assets/45739c48-c9b7-4351-99ee-434c1af7e78a" />
