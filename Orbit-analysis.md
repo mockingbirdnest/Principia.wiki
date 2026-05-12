@@ -121,10 +121,9 @@ Two grids can be shown: the lines of minimum inclination and maximum inclination
 
 > Example:  on a stable eccentric lunar orbit in RSS.
 >
-> <img width="259" height="370" alt="image" src="https://github.com/user-attachments/assets/0aa9684f-33b4-403f-b729-ebbcb3a2204e" /> 
-> <img width="259" height="368" alt="image" src="https://github.com/user-attachments/assets/6c591622-1f41-407b-adb5-d3c7e0b1c9e7" />
-> <img width="259" height="367" alt="image" src="https://github.com/user-attachments/assets/c16c60e1-8762-4895-ae45-0dc6a03496a5" />
-
+> <img width="259" height="374" alt="image" src="https://github.com/user-attachments/assets/822f2d73-c413-4dfa-90cd-c54d5fe75bd9" />
+> <img width="258" height="369" alt="image" src="https://github.com/user-attachments/assets/83fe8f76-e726-40dc-8bc2-b722e4b13858" />
+> <img width="257" height="368" alt="image" src="https://github.com/user-attachments/assets/99343c27-f776-4c12-8c42-95e3ea36c645" />
 
 
 #### Orbit stability
@@ -205,10 +204,10 @@ The space of Лидов parameters consists of two regions, separated by a the v
 
 For an orbit whose parameters are on the left, with $c_2<0$, the argument of periapsis $ω$ oscillates about a fixed value. For an orbit on the right, with $c_2>0$, the argument of periapsis precesses.
 
-The value of the Лидов parameters determines the amplitude of the eccentricity–inclination exchange; given values of $c_2$ and $c_1$ (i.e., given a point on the graph), the maximal eccentricity $e_{\text{max}}$ and minimal inclination $i_{\text{min}}$ (one extreme of the cycle), as well as the minimal eccentricity $e_{\text{min}}$ and maximal inclination $i_{\text{max}}$ (the other extreme) are known. These can be read off the graph by showing the corresponding lines.
+The value of the Лидов parameters determines the amplitude of the eccentricity–inclination exchange; given values of $c_2$ and $c_1$ (i.e., given a point on the graph), the maximal eccentricity $e_{\text{max}}$ and minimal inclination $i_{\text{min}}$ (one extreme of the cycle), as well as the minimal eccentricity $e_{\text{min}}$ and maximal inclination $i_{\text{max}}$ (the other extreme) are known. These can be read off the graph by showing the corresponding grids.
 
-<img width="258" height="372" alt="image" src="https://github.com/user-attachments/assets/7ce17e20-5fc5-48bc-b215-90a38b5ecc04" />
-<img width="256" height="367" alt="image" src="https://github.com/user-attachments/assets/d821bc0c-55cb-45b4-8285-4ceea9047319" />
+<img width="260" height="372" alt="image" src="https://github.com/user-attachments/assets/c937107f-3ac8-433c-b28f-92b9d2219ca3" />
+<img width="258" height="370" alt="image" src="https://github.com/user-attachments/assets/77e11781-375c-44de-8e74-e074b0af574e" />
 
 These lines also allow us to identify some important parts of the graph:
 | Name | Description | Region |
@@ -232,14 +231,16 @@ These lines also allow us to identify some important parts of the graph:
 > perturbations, the Лидов parameters do not remain exactly constant; however, so long as they roughly remain in the same area of the graph, they can
 > indicate the long-term impact of third-body effects.
 
-> Example 1: a stable eccentric lunar orbit; the parameters lie on $DE$, so this orbit does not experience eccentricity-inclination exchange under the influence of the Earth; it can be expected to remain at an inclination of 50° and an eccentricity of 0.5.
+> Example 1: a stable eccentric lunar orbit, Orbit B from [[RL06]](https://github.com/mockingbirdnest/Principia/blob/master/documentation/bibliography.pdf); the parameters lie on $DE$, so this orbit does not experience eccentricity-inclination exchange under the influence of the Earth; it can be expected to remain at an inclination of 50° and an eccentricity of 0.5.
 >
-> <img width="851" height="527" alt="image" src="https://github.com/user-attachments/assets/2a514e08-d22b-454f-8eea-9b8a6bd4cb6a" />
-> <img width="259" height="368" alt="image" src="https://github.com/user-attachments/assets/6c591622-1f41-407b-adb5-d3c7e0b1c9e7" />
+> <img width="841" height="526" alt="image" src="https://github.com/user-attachments/assets/833756f0-3923-4c67-b068-410d33f289ce" />
+> <img width="258" height="369" alt="image" src="https://github.com/user-attachments/assets/57d18e44-fcdb-4190-b186-0426bbccf0db" />
+
 
 > Example 2: A highly inclined orbit about Mercury with an initial eccentricity of 0.5. It is doomed.
 > 
-> <img width="849" height="526" alt="image" src="https://github.com/user-attachments/assets/a0fe1b5a-785c-430a-8748-94d8d3a6cf65" />
+> <img width="1017" height="631" alt="image" src="https://github.com/user-attachments/assets/d3785774-2edf-4f08-9b6f-270c403bb352" />
+
 
 > Example 3: An orbit about Venus with an initial eccentricity of 0.5 and an initial inclination of 45°. It experiences a periodic eccentricity-inclination exchange with apsidal precession.
 > 
