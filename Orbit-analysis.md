@@ -81,7 +81,7 @@ These are not the ranges of the actual lowest altitudes and highest altitudes re
 > <img width="316" height="50" alt="image" src="https://github.com/user-attachments/assets/df072245-5009-4d54-814e-ce56969c0aac" />
 
 #### Graphs
-*This section is a draft describing a feature which is not yet available. It will be released in Leibniz.*
+<!--New in Leibniz.-->
 
 A button <img width="32" height="30" alt="image" src="https://github.com/user-attachments/assets/e4fdf09f-b530-481b-8404-c63b481d4dfb" /> next to the words `Mean orbital elements` toggles the displaying of graphs. When graphs are shown, a graph of the elements over time is shown to the right of the range of that element for each of $a$, $e$, $i$, $Ω$, $ω$, as well as for the altitudes $h_{\text{pe}}$ and $h_{\text{ap}}$ (see [*Mean elements*](#mean-elements) above).
 
