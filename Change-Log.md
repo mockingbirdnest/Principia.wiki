@@ -3,7 +3,7 @@
 ## User-facing features
 
 * The orbit analyser can now display graphs of the evolution of orbital elements over time, as well as graphs helping understand the Лидов-古在 effect; click the 
-<img width="20" height="20" alt="graph" src="https://github.com/user-attachments/assets/248c1c5e-8af4-4ef8-9646-aced3ec39da0" /> button to open the side panel with the graphs ([#4492](https://github.com/mockingbirdnest/Principia/pull/4492)).
+<img width="20" height="20" alt="graph" src="https://github.com/user-attachments/assets/248c1c5e-8af4-4ef8-9646-aced3ec39da0" /> button to open the side panel with the graphs ([#4492](https://github.com/mockingbirdnest/Principia/pull/4492)).  Please read [the orbit analyser documentation](https://github.com/mockingbirdnest/Principia/wiki/Orbit-analysis) for further information about the graphs.
 
 ## Bug fixes
 
