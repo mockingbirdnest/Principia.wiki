@@ -167,7 +167,7 @@ This property is used by the [orbit of the Молния satellites](https://en.w
 > <img width="597" height="534" alt="image" src="https://github.com/user-attachments/assets/8f332ed8-4299-4247-87ba-a0ee320f0610" />
 
 > [!NOTE]
-> A frozen orbit is not necessary to use eccentric orbits that require stability in the location of their apsides. QZSS uses a geosynchronous eccentric orbit with an argument of perigee $ω=270°$ and an inclination in exccess of 40°, so that the apogee can be over Japan, but the apsidal precession is low enough ($6\rlap{°}.6$ per year) that it is viable.
+> A frozen orbit is not necessary to use eccentric orbits that require stability in the location of their apsides. QZSS uses a geosynchronous eccentric orbit with an argument of perigee $ω=270°$ and an inclination in excess of 40°, so that the apogee can be over Japan, but the apsidal precession is low enough ($6\rlap{°}.6$ per year) that it is viable.
 >
 > <img width="575" height="524" alt="image" src="https://github.com/user-attachments/assets/25105131-6e13-413c-8742-a19077cc93e7" />
 
