@@ -89,7 +89,7 @@ The horizontal range of these graphs is the analysed period, given at the top of
 For $e$, $i$, $Ω$, and $ω$, the vertical range is the range of values of each element given to the left of the graph.
 For $a$, $h_{\text{pe}}$, and $h_{\text{ap}}$, the vertical range corresponds to the distances attained over the course of the analysed period:
 * for $a$, the vertical range is $[\min r_{\text{pe}}, \max r_{\text{ap}}]$;
-* for $h_{\text{pe}}$, and $h_{\text{ap}}$, it is $[\min h_{\text{pe}}, \max h_{\text{ap}}]$.
+* for $h_{\text{pe}}$ and $h_{\text{ap}}$, it is $[\min h_{\text{pe}}, \max h_{\text{ap}}]$.
 
 > Example on a frozen low lunar orbit in RSS:
 >
