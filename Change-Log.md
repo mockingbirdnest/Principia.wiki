@@ -1,7 +1,5 @@
 # [Leibniz](https://en.wikipedia.org/wiki/Gottfried_Wilhelm_Leibniz)
 
-*This is a draft of the change log; Leibniz is not available yet.*
-
 ## User-facing features
 
 * The orbit analyser can now display graphs of the evolution of orbital elements over time, as well as graphs helping understand the Лидов-古在 effect; click the 
