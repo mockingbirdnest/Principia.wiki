@@ -1,4 +1,5 @@
 ### Versions
+* [Lejeune Dirichlet](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#lejeune-dirichlet)
 * [Leibniz](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#leibniz)
 * [Lehmer](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#lehmer)
 * [Legendre](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#legendre)
