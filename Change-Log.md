@@ -1,3 +1,7 @@
+# [Lejeune Dirichlet](https://en.wikipedia.org/wiki/Peter_Gustav_Lejeune_Dirichlet)
+
+For more details see all [xx](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2026-05-11T17:00:00..2026-06-14T14:59:59+sort%3Acreated-asc) pull requests between Lejeune Dirichlet and Leibniz.
+
 # [Leibniz](https://en.wikipedia.org/wiki/Gottfried_Wilhelm_Leibniz)
 
 ## User-facing features
