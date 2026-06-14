@@ -1,6 +1,14 @@
 # [Lejeune Dirichlet](https://en.wikipedia.org/wiki/Peter_Gustav_Lejeune_Dirichlet)
 
-For more details see all [xx](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2026-05-11T17:00:00..2026-06-14T14:59:59+sort%3Acreated-asc) pull requests between Lejeune Dirichlet and Leibniz.
+## Bug fixes
+
+* Changes to the handling of angular drag made in [Leibniz]() caused a regression for players using FAR: because an aerodynamic torque was applied by both FAR and Principia, nonphysical effects would sometimes appear; this has been fixed by applying no torque at all when the angular drag is zero, which is the case with FAR ([#4580](https://github.com/mockingbirdnest/Principia/issues/4580)).
+
+* KSP occasionally generates comets with a `flightId` set to zero, breaking the invariants expected by Principia and causing a crash; a similar problem had been seen before with Potatoroids, so the fix is identical, i.e., regenerate the `flightId` if it happens to be zero ([#2674](https://github.com/mockingbirdnest/Principia/issues/2674), [#4574](https://github.com/mockingbirdnest/Principia/issues/4574)).
+
+* The elliptic integral computations have been improved to avoid generating NaNs in situations where a part rotates very fast ([#4577](https://github.com/mockingbirdnest/Principia/pull/4577)).
+
+For more details see all [28](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2026-05-11T17:00:00..2026-06-14T14:59:59+sort%3Acreated-asc) pull requests between Lejeune Dirichlet and Leibniz.
 
 # [Leibniz](https://en.wikipedia.org/wiki/Gottfried_Wilhelm_Leibniz)
 
