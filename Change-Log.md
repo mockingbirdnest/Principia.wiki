@@ -1,6 +1,22 @@
 # [Leray](https://en.wikipedia.org/wiki/Jean_Leray)
 
-For more details see all [xx](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2026-06-14T15:00:00..2026-07-14T22:59:59+sort%3Acreated-asc) pull requests between Leray and Lejeune Dirichlet.
+## User-facing features
+
+* Some users complained that the migration from pre-Leibniz saves was difficult to perform on their machines because the RAM or paging space was too tight.  Flags are now available to limit the parallelism of the migration, thereby reducing the memory usage.  Of course, the duration of the migration is going to increase in proportion.  The flags can be set by creating a configuration file similar to:
+```
+principia_flags {
+  number_of_threads_for_checkpointer_deserialization = 1
+  number_of_threads_for_vessel_deserialization = 2
+}
+```
+>[!IMPORTANT] 
+>Once a save has been migrated to a post-Leibniz version, you should delete the flags above, otherwise scene changes are going to be slow for ever.
+
+## Bug fixes
+
+* Principia was incorrectly handling the parts that have `useZaxis = True`; this was noticed for the Gemini RCS, where small burns (around 1 m/s) would take hundreds of days; this has been fixed by properly computing the direction of the thrust ([#4610](https://github.com/mockingbirdnest/Principia/pull/4610)).
+
+For more details see all [9](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2026-06-14T15:00:00..2026-07-14T22:59:59+sort%3Acreated-asc) pull requests between Leray and Lejeune Dirichlet.
 
 # [Lejeune Dirichlet](https://en.wikipedia.org/wiki/Peter_Gustav_Lejeune_Dirichlet)
 
