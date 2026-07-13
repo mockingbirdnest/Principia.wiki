@@ -1,3 +1,7 @@
+# [Leray](https://en.wikipedia.org/wiki/Jean_Leray)
+
+For more details see all [xx](https://github.com/mockingbirdnest/Principia/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+merged%3A2026-06-14T15:00:00..2026-07-14T22:59:59+sort%3Acreated-asc) pull requests between Leray and Lejeune Dirichlet.
+
 # [Lejeune Dirichlet](https://en.wikipedia.org/wiki/Peter_Gustav_Lejeune_Dirichlet)
 
 ## Bug fixes
