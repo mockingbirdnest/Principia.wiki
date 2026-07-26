@@ -164,7 +164,7 @@ All the sliders in the flight plan editor are exponential sliders: the farther t
 *Spherical coordinates are not available yet.*
 
 The Δv is always expressed in the Frenet frame of the trajectory.  Principia supports two coordinate systems:
-* in the cartesian coordinate system, Δv is expressed as three separate speeds in the (tangent, normal, binormal) directions;
+* in the cartesian coordinate system, Δv is expressed as three separate speeds in the tangent, normal, and binormal directions;
 * in the spherical coordinates system, Δv is expressed as its norm ‖Δv‖ and two angles specifying the direction of the burn.
 
 The selection of the coordinate system is done using a dedicated button for each burn:
