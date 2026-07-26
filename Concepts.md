@@ -171,7 +171,7 @@ The selection of the coordinate system is done using a dedicated button for each
 
 <img width="641" height="276" alt="4608" src="https://github.com/user-attachments/assets/d20ff14f-26ba-4d90-9a5d-2dd35c285584" />
 
-The spherical coordinate system is convenient to verify that the Δv does not exceed the capacity of the current engines; it is also useful for solid engines where the speed cannot be controlled.
+The spherical coordinate system is convenient to maintain the Δv within the capacity of the current engines; it is also useful for solid engines where the speed cannot be controlled.
 
 The following figure explains the definition of the angles used in spherical coordinates.  The coloured vectors *T*, *N*, and *B* are the basis of the Frenet frame.  The past trajectory (a coast) is periwinkle blue, the future trajectory (a burn) is pink.  The Δv of the burn is the black vector:
 
