@@ -194,7 +194,17 @@ The following figure explains the definition of the angles used in spherical coo
 
 <img width="587" height="549" alt="angles" src="https://github.com/user-attachments/assets/d6e5d621-6981-4b6d-a643-a601bb9a328f" />
 
-The polar axis *z* of the spherical coordinate system is the binormal vector *B*, that is, the vector orthogonal to the osculatory plane of the trajectory.  The equatorial plane *x*, *y* of the spherical coordinate system is the osculatory plane of the trajectory defined by the tangent vector *T* and the normal vector *N*.  The *in-plane* angle *α* is the angle between *T* and the projection of Δv on the plane *x*, *y*.  The *out-of-plane* angle *β* is the angle between Δv and the plane *x*, *y*.
+The polar axis *z* of the spherical coordinate system is the binormal vector *B*, that is, the vector orthogonal to the osculatory plane of the trajectory.  The equatorial plane *x*, *y* of the spherical coordinate system is the osculatory plane of the trajectory defined by the tangent vector *T* and the normal vector *N*.  The *in-plane* angle *α* is the angle between *T* and the projection of Δv on the plane *x*, *y*.  The *out-of-plane* angle *β* is the angle between Δv and the plane *x*, *y*.  The in-plane angle ranges from -180° to 180° and is modular (that is, 181° is the same as -179°).  The out-of-plane angle ranges from -90° to 90°.  The following table shows special values of these angles that correspond to the basis vectors of the Frenet frame:
+
+|Stock KSP|Principia|Symbol|
+|---|---|---|
+|Prograde|Tangent|![tangent](http://wiki.kerbalspaceprogram.com/images/thumb/a/a4/Prograde.svg/64px-Prograde.svg.png)|
+|Retrograde|-Tangent|![-tangent](http://wiki.kerbalspaceprogram.com/images/thumb/0/02/Retrograde.svg/64px-Retrograde.svg.png)|
+|Radial In|Normal|![normal](http://wiki.kerbalspaceprogram.com/images/thumb/8/81/Radial-in.svg/64px-Radial-in.svg.png)|
+|Radial Out|-Normal|![-normal](http://wiki.kerbalspaceprogram.com/images/thumb/9/9a/Radial-out.svg/64px-Radial-out.svg.png)|
+|Normal|Binormal|![binormal](http://wiki.kerbalspaceprogram.com/images/thumb/0/01/Normal.svg/64px-Normal.svg.png)|
+|Anti-Normal|-Binormal|![-binormal](http://wiki.kerbalspaceprogram.com/images/thumb/1/19/Anti-normal.svg/64px-Anti-normal.svg.png)|
+
 
 ## Terminology
 
