@@ -176,6 +176,26 @@ Principia provides tooling to help fine-tune a flyby of a celestial:
 
 Principia then tries to adjust the intensity, timing, and direction of the manœuvre to get closer to the desired altitude and inclination.  It also tries to minimize Δv subject to the other constraints.  This process may take some time, during which the best flight plan found so far is displayed.  Note that the entire process is completely best-effort, and Principia may not be able to find a solution (in which case it leaves the manœuvre unchanged) or may find a bogus solution (e.g., one with a very high Δv).  When optimization is successful, though, it avoids spending significant time fiddling with minute corrections in the manœuvre.
 
+## Spherical Coordinates
+
+*Spherical coordinates are not available yet.*
+
+The Δv is always expressed in the Frenet frame of the trajectory.  Principia supports two coordinate systems:
+* in the cartesian coordinate system, Δv is expressed as three separate speeds in the (tangent, normal, binormal) directions;
+* in the spherical coordinates system, Δv is expressed as its norm ‖Δv‖ and two angles specifying the direction of the burn.
+
+The selection of the coordinate system is done using a dedicated button for each burn:
+
+<img width="641" height="276" alt="4608" src="https://github.com/user-attachments/assets/d20ff14f-26ba-4d90-9a5d-2dd35c285584" />
+
+The spherical coordinate system is convenient to verify that the Δv does not exceed the capacity of the current engines; it is also useful for solid engines where the speed cannot be controlled.
+
+The following figure explains the definition of the angles used in spherical coordinates:
+
+<img width="587" height="549" alt="angles" src="https://github.com/user-attachments/assets/d6e5d621-6981-4b6d-a643-a601bb9a328f" />
+
+The polar axis *z* of the spherical coordinate system is the binormal vector *B*, that is, the vector orthogonal to the osculatory plane of the trajectory.  The equatorial plane *x*, *y* of the spherical coordinate system is the osculatory plane of the trajectory defined by the tangent vector *T* and the normal vector *N*.  The *in-plane* angle *α* is the angle between *T* and the projection of Δv on the plane *x*, *y*.  The *out-of-plane* angle *β* is the angle between Δv and the plane *x*, *y*.
+
 ## Terminology
 
 Veteran players of stock KSP will be familiar with the terms *prograde*, *retrograde*, *radial*, and *normal*. This terminology makes sense for conics: prograde is a standard term, the next vector is the orthogonalisation of the inward radial vector (towards the planet), the third vector is normal to the orbital plane.
