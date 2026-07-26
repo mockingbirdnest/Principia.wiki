@@ -173,20 +173,20 @@ The selection of the coordinate system is done using a dedicated button for each
 
 The spherical coordinate system is convenient to maintain the Δv within the capacity of the current engines; it is also useful for solid engines where the speed cannot be controlled.
 
-The following figure explains the definition of the angles used in spherical coordinates.  The coloured vectors *T*, *N*, and *B* are the basis of the Frenet frame.  The past trajectory (a coast) is periwinkle blue ![](http://placehold.co/10/8f99fb/8f99fb), the future trajectory (a burn) is pink ![](http://placehold.co/10/ff81c0/ff81c0).  The Δv of the burn is the black vector:
+The following figure explains the definition of the angles used in spherical coordinates.  The coloured vectors $T$, $N$, and $B$ are the basis of the Frenet frame.  The past trajectory (a coast) is periwinkle blue ![](http://placehold.co/10/8f99fb/8f99fb), the future trajectory (a burn) is pink ![](http://placehold.co/10/ff81c0/ff81c0).  The $Δv$ of the burn is the black vector:
 
 <img width="587" height="549" alt="angles" src="https://github.com/user-attachments/assets/d6e5d621-6981-4b6d-a643-a601bb9a328f" />
 
-The polar axis *z* of the spherical coordinate system is the binormal vector *B*, that is, the vector orthogonal to the osculatory plane of the trajectory.  The equatorial plane (*x*, *y*) of the spherical coordinate system is the osculatory plane of the trajectory defined by the tangent vector *T* and the normal vector *N*.  The *in-plane* angle *α* is the angle between *T* and the projection of Δv on the plane *x*, *y*.  The *out-of-plane* angle *β* is the angle between Δv and the plane (*x*, *y*).  The in-plane angle ranges from -180° to 180° and is modular (that is, 181° is the same as -179°).  The out-of-plane angle ranges from -90° to 90°.  The following table shows special values of these angles that correspond to the basis vectors of the Frenet frame:
+The polar axis $z$ of the spherical coordinate system is the binormal vector $B$, that is, the vector orthogonal to the osculatory plane of the trajectory.  The equatorial plane $xy$ of the spherical coordinate system is the osculatory plane of the trajectory defined by the tangent vector $T$ and the normal vector $N$.  The *in-plane* angle $α$ is the angle between $T$ and the projection of $Δv$ on the plane $xy$.  The *out-of-plane* angle $β$ is the angle between Δv and the plane $xy$.  The in-plane angle ranges from $-180°$ to $180°$ and is modular (that is, $181°$ is the same as $-179°$).  The out-of-plane angle ranges from $-90°$ to $90°$.  The following table shows special values of these angles that correspond to the basis vectors of the Frenet frame:
 
 |Direction|In-plane angle|Out-of-plane angle|
 |---|---|---|
-|Tangent|0°|0°|
-|-Tangent|-180° or 180°|0°|
-|Normal|90°|0°|
-|-Normal|-90°|0°|
-|Binormal|any|90°|
-|-Binormal|any|-90°|
+|Tangent|$0°$|$0°$|
+|-Tangent|$-180°$ or $180°$|$0°$|
+|Normal|$90°$|$0°$|
+|-Normal|$-90°$|$0°$|
+|Binormal|any|$90°$|
+|-Binormal|any|$-90°$|
 
 ## Manœuvre optimization
 
