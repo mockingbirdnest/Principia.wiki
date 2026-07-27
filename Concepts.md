@@ -27,8 +27,8 @@ For the active vessel, Principia may display three trajectories:
 * The *flight plan*, painted in alternating segments of solid pink ![](http://placehold.co/10/ff81c0/ff81c0) and dashed periwinkle blue ![](http://placehold.co/10/8f99fb/8f99fb), shows where your vessel will go if you execute the planned flight plan with no errors (more on flight planning later).
 
 If there is a target vessel and the selected frame is not centred on the target, the trajectory of the target is also displayed:
-* its history is shown in goldenrod ![](http://placeholder.co/10/fac205/fac205).
-* its prediction is shown in light mauve ![](http://placeholder.co/10/c292a1/c292a1).
+* its history is shown in goldenrod ![](http://placehold.co/10/fac205/fac205).
+* its prediction is shown in light mauve ![](http://placehold.co/10/c292a1/c292a1).
 
 The main Principia UI let you control the length of the history (`Max history length`) and the settings of the prediction and flight plan (`Tolerance` and `Length` under `Prediction Settings`). There are trade-offs in using these parameters: keeping a long history is aesthetically pleasing but it may also be confusing and may consume a lot of memory. Computing a long prediction (or flight plan) with a low tolerance may end up consuming lots of CPU and make the game feel unresponsive. Use your judgement: you probably don't need a 1 metre tolerance when planning a multi-month trip to Jupiter, but you may need that when entering orbit.
 
