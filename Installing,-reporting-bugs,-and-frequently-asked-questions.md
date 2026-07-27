@@ -120,6 +120,14 @@ After creating the symlink and rerunning the `ldd` command, we get the following
 ```
 Showing that all Principia libraries have been found.
 
+##### nixOS
+
+Users have reported that the following was necessary to run on nixOS:
+```
+nix-shell -p patchelf --run "patchelf --set-rpath \$(nix build nixpkgs#llvmPackages.libcxx --print-out-paths --no-link)/lib:\$(nix build nixpkgs#llvmPackages.libunwind --print-out-paths --no-link)/lib GameData/Principia/Linux/x64/principia.so"
+nix-shell -p patchelf --run "patchelf --set-rpath \$(nix build nixpkgs#llvmPackages.libcxx --print-out-paths --no-link)/lib GameData/Principia/Linux/x64/principia.so"
+```
+
 ##### Steam
 
 Steam [only supports the most recent Ubuntu LTS](https://help.steampowered.com/en/faqs/view/1114-3F74-0B8A-B784).  Users on other distros have reported that Principia is not running when launched from Steam, and running fine when launched manually.  One user reported that:
