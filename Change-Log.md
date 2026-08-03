@@ -8,7 +8,7 @@
 
 ## Bug fixes
 
-* Principia used to incorrectly position the stations at the surface of celestials.  This was not visible close to the surface of the celestial, but it would manifest itself by the stations drifting when observed from a distant celestial, and it was causing trouble for Skopos as it made it very hard to maintain the SLA of communications.  This has been fixed by properly rotating the stations together with the celestial.  ([#4491](https://github.com/mockingbirdnest/Principia/issues/4491).)
+* Principia used to incorrectly position the stations at the surface of celestials.  This was not visible close to the surface of the celestial, but it would manifest itself by the stations drifting when observed from a distant celestial, and it was causing trouble for Σκοπός as it made it very hard to maintain the SLA of communications.  This has been fixed by properly rotating the stations together with the celestial.  ([#4491](https://github.com/mockingbirdnest/Principia/issues/4491).)
 
 For more details see all [11](https://github.com/mockingbirdnest/Principia/pulls?q=is%3Apr+is%3Aclosed+merged%3A2026-07-14T23%3A00%3A00..2026-08-03T15%3A59%3A59+sort%3Acreated-asc) pull requests between Levi-Civita and Leray.
 
