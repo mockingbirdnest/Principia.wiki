@@ -1,3 +1,18 @@
+# [Levi-Civita](https://en.wikipedia.org/wiki/Tullio_Levi-Civita)
+
+*Levi-Civita is not available yet.*
+
+## User-facing features
+
+* It is now possible to specify the intensity of burns in spherical coordinates.  This is convenient to maintain the Δv within the capacity of the current engines; it is also useful for solid engines where the speed cannot be controlled.  See the [documentation](https://github.com/mockingbirdnest/Principia/wiki/Concepts#spherical-coordinates) for details.  ([#4608](https://github.com/mockingbirdnest/Principia/issues/4608).)
+
+## Bug fixes
+
+* Principia used to incorrectly position the stations at the surface of celestials.  This was not visible close to the surface of the celestial, but it would manifest itself by the stations drifting when observed from a distant celestial, and it was causing trouble for Skopos as it made it very hard to maintain the SLA of communications.  This has been fixed by properly rotating the stations together with the celestial.  ([#4491](https://github.com/mockingbirdnest/Principia/issues/4491).)
+
+For more details see all [11](https://github.com/mockingbirdnest/Principia/pulls?q=is%3Apr+is%3Aclosed+merged%3A2026-07-14T23%3A00%3A00..2026-08-03T15%3A59%3A59+sort%3Acreated-asc) pull requests between Levi-Civita and Leray.
+
+
 # [Leray](https://en.wikipedia.org/wiki/Jean_Leray)
 
 ## User-facing features
