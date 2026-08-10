@@ -1,7 +1,5 @@
 # [Levi-Civita](https://en.wikipedia.org/wiki/Tullio_Levi-Civita)
 
-*Levi-Civita is not available yet.*
-
 ## User-facing features
 
 * It is now possible to specify the intensity of burns in spherical coordinates.  This is convenient to maintain the Δv within the capacity of the current engines; it is also useful for solid engines where the speed cannot be controlled.  See the [documentation](https://github.com/mockingbirdnest/Principia/wiki/Concepts#spherical-coordinates) for details.  ([#4608](https://github.com/mockingbirdnest/Principia/issues/4608).)
