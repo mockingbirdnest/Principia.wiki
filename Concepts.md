@@ -100,6 +100,14 @@ When the reference plane of the plotting frame is an orbital plane (that is, whe
 
 ## Plotting Time Range Control
 
+When in map view, the "Plotting frame selection" window has two controls at the bottom to specify the time range that should be plotted.  By default the entire trajectories are plotted:
+
+<img width="458" height="80" alt="4624" src="https://github.com/user-attachments/assets/2bb5e644-0072-417e-84e8-f9ec7a0caddb" />
+
+The first field specifies the midpoint of the plotted time range (expressed in mission elapsed time), the second its duration.  The button to the right of the first field makes it possible to quickly select "now" as the midpoint, the button to the right of the second field alternates between "0" (plot nothing) and "∞" (plot everything).  As usual, specific values may be entered by typing in the text field, mouse-scrolling on the digits, or dragging the scrollbar.
+
+The selected time range applies to *all* trajectories, that of the active vessel as well as those of the celestials.  The setting is specific to each pair (plotting frame, vessel) so that it's possible to "zoom" on different time ranges for different vessels and different choices of the plotting frame.
+
 # Navball
 
 In stock KSP your vessel is always within the *sphere of influence* of a single celestial. The navball is defined by that celestial: the blue/brown color separation is parallel to the surface and the line from the N marker to the 180 marker is parallel to the North/South axis.
