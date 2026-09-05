@@ -98,6 +98,8 @@ Similarly, for the reference frame that fixes the target vessel, the closest app
 
 When the reference plane of the plotting frame is an orbital plane (that is, when the plotting frame is the X-Y-Orbit frame, where X is either a celestial or the target and Y is the celestial around which X orbits), the nodes intersecting the orbital plane are shown. They are labelled with the AN and DN markers, for ascending node and descending node. The component of the velocity that is orthogonal to the orbital plane is shown (this corresponds to stock's angle display on nodes, but works for arbitrary trajectories).
 
+## Plotting Time Range Control
+
 # Navball
 
 In stock KSP your vessel is always within the *sphere of influence* of a single celestial. The navball is defined by that celestial: the blue/brown color separation is parallel to the surface and the line from the N marker to the 180 marker is parallel to the North/South axis.
