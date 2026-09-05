@@ -1,3 +1,7 @@
+# [Lévy](https://en.wikipedia.org/wiki/Paul_L%C3%A9vy_(mathematician))
+
+For more details see all [35](https://github.com/mockingbirdnest/Principia/pulls?q=is%3Apr+is%3Aclosed+merged%3A2026-08-03T16%3A00%3A00..2026-09-05T23:59:59+sort%3Acreated-asc) pull requests between Lévy and Levi-Civita.
+
 # [Levi-Civita](https://en.wikipedia.org/wiki/Tullio_Levi-Civita)
 
 ## User-facing features
