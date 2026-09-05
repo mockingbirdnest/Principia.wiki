@@ -2,7 +2,7 @@
 
 ## User-facing features
 
-* It is now possible only plot a limited time range of the trajectories (this includes all vessels as well as the celestials).  At the bottom of the "Plotting frame selection" window there are two new fields that make it possible to specify the midpoint of the plotted range (in mission elapsed time) and its duration.  See ...documentation... ([#4624](https://github.com/mockingbirdnest/Principia/issues/4624).)
+* It is now possible to only plot a limited time range of the trajectories (this includes all vessels as well as the celestials).  At the bottom of the "Plotting frame selection" window there are two new fields that make it possible to specify the midpoint of the plotted range (in mission elapsed time) and its duration.  See the [documentation](https://github.com/mockingbirdnest/Principia/wiki/Concepts#plotting-time-range-control) for details. ([#4624](https://github.com/mockingbirdnest/Principia/issues/4624).)
 
 ## Bug fixes
 
