@@ -6,7 +6,7 @@
 
 ## Bug fixes
 
-* When drawing the manœuvre markers of a flight plan, Principia used to unnecessarily perform a coordinate transform on the entire flight plan, when only the first point of each burn needed to be transform.  Because coordinate transforms can be fairly expensive, this could slow down rendering of the flight plan.  A speed-up as large as 1.5× has been observed in some experiments, although the actual performance improvement will greatly depend on the details of the flight plan.  ([#4661](https://github.com/mockingbirdnest/Principia/pull/4661).)
+* When drawing the manœuvre markers of a flight plan, Principia used to unnecessarily perform a coordinate transform on the entire flight plan, when only the first point of each burn needed to be transformed.  Because coordinate transforms can be fairly expensive, this could slow down rendering of the flight plan.  A speed-up as large as 1.5× has been observed in some experiments, although the actual performance improvement will greatly depend on the details of the flight plan.  ([#4661](https://github.com/mockingbirdnest/Principia/pull/4661).)
 
 * Principia would behave abnormally if the solar system known to KSP was different from the one known to the Principia save; this has been addressed by checking at startup that they are consistent: adding or removing celestials now causes an early failure ([#4666](https://github.com/mockingbirdnest/Principia/issues/4666)).
 
