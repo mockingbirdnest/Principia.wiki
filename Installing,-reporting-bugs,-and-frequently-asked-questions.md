@@ -38,7 +38,7 @@ If you get the message "Dependencies, namely the Microsoft Visual C++ 2015-2019 
 
 #### Mac users
 
-You need Ventura or later.
+You need Sonoma or later.
 
 ##### ARM hardware
 
