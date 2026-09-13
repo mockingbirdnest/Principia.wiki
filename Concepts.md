@@ -108,6 +108,8 @@ The first field specifies the midpoint of the plotted time range (expressed in m
 
 The selected time range applies to *all* trajectories, that of the active vessel as well as those of the celestials.  The setting is specific to each pair (plotting frame, vessel) so that it's possible to "zoom" on different time ranges for different vessels and different choices of the plotting frame.
 
+This functionality is *not* available for the plotting frame defined by a target vessel.
+
 # Navball
 
 In stock KSP your vessel is always within the *sphere of influence* of a single celestial. The navball is defined by that celestial: the blue/brown color separation is parallel to the surface and the line from the N marker to the 180 marker is parallel to the North/South axis.
