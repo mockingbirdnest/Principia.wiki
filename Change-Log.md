@@ -10,7 +10,7 @@
 
 * Principia would behave abnormally if the solar system known to KSP was different from the one known to the Principia save; this has been addressed by checking at startup that they are consistent: adding or removing celestials now causes an early failure ([#4666](https://github.com/mockingbirdnest/Principia/issues/4666)).
 
-For more details see all [35](https://github.com/mockingbirdnest/Principia/pulls?q=is%3Apr+is%3Aclosed+merged%3A2026-08-03T16%3A00%3A00..2026-09-05T23:59:59+sort%3Acreated-asc) pull requests between Lévy and Levi-Civita.
+For more details see all [42](https://github.com/mockingbirdnest/Principia/pulls?q=is%3Apr+is%3Aclosed+merged%3A2026-08-03T16%3A00%3A00..2026-09-13T17:29:59+sort%3Acreated-asc) pull requests between Lévy and Levi-Civita.
 
 # [Levi-Civita](https://en.wikipedia.org/wiki/Tullio_Levi-Civita)
 
