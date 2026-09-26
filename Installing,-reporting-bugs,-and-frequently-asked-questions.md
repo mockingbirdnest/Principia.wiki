@@ -260,6 +260,9 @@ For instance, this is the solar eclipse of 1952-02-25, as seen from Semnan:
 ## Can I do rendezvous?
 Yes; we have a plotting frame for that, target-centred local-vertical, local-horizontal, which is a fan favourite. See [this guide](https://github.com/mockingbirdnest/Principia/wiki/A-guide-to-performing-low-orbit-rendezvous).
 
+## Can I move planets with vessels?
+No. In Principia, only the gravity of celestial bodies can affect the trajectories of other celestial bodies or vessels.
+
 # Getting Help
 ## #principia
 If you wish to ask questions, you may want to ask questions on the #principia channel, which is accessible via:
