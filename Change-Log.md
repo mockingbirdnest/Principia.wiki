@@ -1,3 +1,18 @@
+# [Lichnerowicz](https://en.wikipedia.org/wiki/Andr%C3%A9_Lichnerowicz)
+
+## User-facing features
+
+* The user interface for specifying which *actuator* (active engines, RCS, or instant impulse) to use for a burn has been improved ([#4032](https://github.com/mockingbirdnest/Principia/issues/4032)):
+  * The actuator chosen is persisted across scene changes.
+  * A check mark next to the button indicates which actuator is currently in use.
+  * The buttons that cannot be used because there is no active engine or RCS are disabled.
+
+## Bug fixes
+
+* A regression had been introduced in Lévy in the code that performs the pre-Leibniz save migration: the solar system was accessed before the migration was complete, resulting in an exception; this has been fixed by delaying the code that verifies consistency of the solar system ([#4695](https://github.com/mockingbirdnest/Principia/issues/4695)).
+
+For more details see all [9](https://github.com/mockingbirdnest/Principia/pulls?q=is%3Apr+is%3Aclosed+merged%3A2026-09-13T18:00:00..2026-10-07T15:59:59+sort%3Acreated-asc) pull requests between Lichnerowicz and Lévy.
+
 # [Lévy](https://en.wikipedia.org/wiki/Paul_L%C3%A9vy_(mathematician))
 
 ## User-facing features
