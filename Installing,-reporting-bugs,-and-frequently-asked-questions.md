@@ -34,7 +34,7 @@ Our mini-mod comes as a patch on top of [@GregroxMun](https://github.com/Gregrox
 Make sure you put the DLL in the right place. The Principia DLL should be at `<KSP directory>\GameData\Principia\{Linux,macOS,Windows}\{x64,x64_AVX_FMA}\principia.dll`.
 
 #### Windows users
-If you get the message "Dependencies, namely the Microsoft Visual C++ 2015-2019 Redistributable, were not found", well, you need to install the [x64 Microsoft Visual C++ 2015-2019 Redistributable](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170#latest-microsoft-visual-c-redistributable-version).
+If you get the message "Dependencies, namely the Microsoft Visual C++ 2015-2022 Redistributable, were not found", well, you need to install the [x64 Microsoft Visual C++ 2015-2022 Redistributable](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170#latest-microsoft-visual-c-redistributable-version).
 
 #### Mac users
 
