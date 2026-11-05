@@ -4,7 +4,15 @@
 
 ## User-facing changes
 
-* Following the changes made in [Lichnerowicz]() to the user interface for selecting the actuator, we have removed the warning shown when the vessel has no engine or no RCS: the state of the buttons is sufficient to convey this information to the user ([#4718](https://github.com/mockingbirdnest/Principia/pull/4718)).
+* Following the changes made in [Lichnerowicz](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#lichnerowicz) to the user interface for selecting the actuator, we have removed the warning shown when the vessel has no engine or no RCS: the state of the buttons is sufficient to convey this information to the user ([#4718](https://github.com/mockingbirdnest/Principia/pull/4718)).
+
+## Bug fixes
+
+* Two regressions related to flight planning were introduced in [Lichnerowicz](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#lichnerowicz):
+  * The duration of a manœuvre would sometimes show up as `NaN` and the warning `All manœuvres are in the past` would be displayed.
+  * When creating a new manœuvre, no actuator (engines, RCS, or instant impulse) would be selected, making it impossible to specify a nonzero Δv.
+
+  These issues have been fixed by better detection of anomalies in the Циолко́вский equation and proper initialization of the actuator to `Active Engines`, respectively.  ([#4725](https://github.com/mockingbirdnest/Principia/issues/4725).)
 
 ## Modder-facing changes
 
