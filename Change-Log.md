@@ -2,9 +2,13 @@
 
 *This is a draft of the change log; Lie is not available yet.*
 
+## User-facing changes
+
+* Following the changes made in [Lichnerowicz]() to the user interface for selecting the actuator, we have removed the warning shown when the vessel has no engine or no RCS: the state of the buttons is sufficient to convey this information to the user ([#4718](https://github.com/mockingbirdnest/Principia/pull/4718)).
+
 ## Modder-facing changes
 
-* With this version, Principia has stopped using the `flightGlobalsIndex` of the `CelestialBody` objects.  In the future, designers of solar systems don't need to be concerned about celestials swapping places when configurations are modified.  However, since we cannot force users to upgrade Principia to Lie or later, we recommend that designers of solar system provide the field `requiredFlightGlobalsIndex` in their Kopernicus configurations to ensure compatibility.  ([#4704]https://github.com/mockingbirdnest/Principia/pull/4704.)
+* With this version, Principia has stopped using the field `flightGlobalsIndex` of `CelestialBody` objects.  In the future, designers of solar systems don't need to be concerned about celestials swapping places when configurations are modified.  However, since we cannot force users to upgrade Principia to Lie or later, we recommend that designers of solar systems provide the field `requiredFlightGlobalsIndex` in their Kopernicus configurations to ensure compatibility.  ([#4704](https://github.com/mockingbirdnest/Principia/pull/4704).)
 
 For more details see all [xx](https://github.com/mockingbirdnest/Principia/pulls?q=is%3Apr+is%3Aclosed+merged%3A2026-10-07T16:00:00..2026-11-07T13:59:59+sort%3Acreated-asc) pull requests between Lie and Lichnerowicz.
 
