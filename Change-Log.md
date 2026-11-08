@@ -1,7 +1,5 @@
 # [Lie](https://en.wikipedia.org/wiki/Sophus_Lie)
 
-*This is a draft of the change log; Lie is not available yet.*
-
 ## User-facing changes
 
 * Following the changes made in [Lichnerowicz](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#lichnerowicz) to the user interface for selecting the actuator, we have removed the warning shown when the vessel has no engine or no RCS: the state of the buttons is sufficient to convey this information to the user ([#4718](https://github.com/mockingbirdnest/Principia/pull/4718)).
