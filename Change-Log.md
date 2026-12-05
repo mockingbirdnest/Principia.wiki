@@ -1,3 +1,11 @@
+# [Lindelöf](https://en.wikipedia.org/wiki/Ernst_Leonard_Lindel%C3%B6f)
+
+## Bug fixes
+
+* Opening the Principia main window used to cause GC activity to the tune of 25 MiB/s; this has been fixed by allocating the regular expression used to parse time spans only once instead of on each frame [#4740](https://github.com/mockingbirdnest/Principia/issues/4740).
+
+For more details see all [35](https://github.com/mockingbirdnest/Principia/pulls?q=is%3Apr+is%3Aclosed+merged%3A2026-11-07T14:00:00..2026-12-05T18:59:59+sort%3Acreated-asc) pull requests between Lindelöf and Lie.
+
 # [Lie](https://en.wikipedia.org/wiki/Sophus_Lie)
 
 ## User-facing changes
