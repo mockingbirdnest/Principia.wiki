@@ -1,8 +1,14 @@
 # [Lindelöf](https://en.wikipedia.org/wiki/Ernst_Leonard_Lindel%C3%B6f)
 
+## User-facing changes
+
+* The graphs of the Orbit Analyzer are now drawn as curves instead of point clouds; this makes them easier to read.
+
 ## Bug fixes
 
-* Opening the Principia main window used to cause GC activity to the tune of 25 MiB/s; this has been fixed by allocating the regular expression used to parse time spans only once instead of on each frame [#4740](https://github.com/mockingbirdnest/Principia/issues/4740).
+* Opening the Principia main window used to cause GC activity to the tune of 25 MiB/s; this has been fixed by allocating the regular expression used to parse time spans only once instead of on each frame ([#4740](https://github.com/mockingbirdnest/Principia/issues/4740)).
+
+* When the Principia DLL failed to load on Windows, the error dialog box contained the cryptic message `Errors:` with no further explanations; this has been improved by displaying the Windows error message, which should help the user figure out the root cause ([#4763](https://github.com/mockingbirdnest/Principia/pull/4763)).
 
 For more details see all [35](https://github.com/mockingbirdnest/Principia/pulls?q=is%3Apr+is%3Aclosed+merged%3A2026-11-07T14:00:00..2026-12-05T18:59:59+sort%3Acreated-asc) pull requests between Lindelöf and Lie.
 
