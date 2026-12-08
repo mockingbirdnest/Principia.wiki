@@ -1,4 +1,5 @@
 ### Versions
+* [Lindelöf](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#lindel%C3%B6f)
 * [Lie](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#lie)
 * [Lichnerowicz](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#lichnerowicz)
 * [Lévy](https://github.com/mockingbirdnest/Principia/wiki/Change-Log#le%CC%81vy)
