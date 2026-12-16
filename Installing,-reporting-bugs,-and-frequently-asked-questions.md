@@ -46,7 +46,7 @@ For machines with ARM processors (Apple M1 to Apple M4 and variants) some extra 
 ```
 /usr/bin/arch -x86_64 /bin/bash -lc '/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"'
 
-/usr/bin/arch -x86_64 /bin/bash -lc 'brew install llvm@20 || brew install llvm'
+/usr/bin/arch -x86_64 /bin/bash -lc 'brew install llvm@21 || brew install llvm'
 
 chmod u+w "/Applications/KSP_osx/GameData/Principia/macOS/x64/principia.so"
 
@@ -59,7 +59,7 @@ install_name_tool -change /usr/local/opt/llvm/lib/c++/libc++abi.1.dylib \
   "/Applications/KSP_osx/GameData/Principia/macOS/x64/principia.so"
 
 install_name_tool -change /usr/local/opt/llvm/lib/unwind/libunwind.1.dylib \
-  /usr/local/opt/llvm@20/lib/libunwind.1.dylib \
+  /usr/local/opt/llvm@21/lib/libunwind.1.dylib \
   "/Applications/KSP_osx/GameData/Principia/macOS/x64/principia.so"
 ```
 and similarly for the `x64_AVX_FMA` libraries.
@@ -73,7 +73,7 @@ Some users have reported that they had to copy the shared library from `/Applica
 > [!NOTE]
 > We support three operating systems (Windows, macOS, and Ubuntu), not 50 operating systems (the same plus 47 weird distros of Linux).  If you use a distro other than Ubuntu, the information below might be useful to you, but if it is not, you're on your own for investigating and fixing any problems that you might encounter.
 
-You need `libc++1`, `libc++abi1`, and `libunwind` version 20 or later.
+You need `libc++1`, `libc++abi1`, and `libunwind` version 21 or later.
 
 Also, your working directory *needs* to be `<KSP directory>`, otherwise `principia.so` will not be found.
 
