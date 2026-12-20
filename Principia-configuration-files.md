@@ -299,12 +299,12 @@ Principia performs a strict check of the KSP version in use.  This means that, f
 
 The `principia_override_version_check` configuration consists of a list of `version` values indicating for which versions of KSP the check should be overridden.
 
-> *Example*: The following `principia_override_version_check` node overrides the version check when using Principia with KSP versions 0.24.2, 1.11.3 and 2.0.666 (if that ever exists).  Obviously, while 1.11.3 is a reasonable version to try to use, there is not a chance in hell of Principia working with KSP 0.24 or with KSP 2.
+> *Example*: The following `principia_override_version_check` node overrides the version check when using Principia with KSP versions 0.24.2, 1.11.3 and 1.13.1-alpha.7 (a pre-release of [KSP Retooled](https://github.com/KSP1Retooled/retooled/releases)):
 > ```ini
 > principia_override_version_check {
 >   version = 0.24.2
 >   version = 1.11.3
->   version = 2.0.666
+>   version = 1.13.1-alpha.7
 > }
 > ```
 
