@@ -1,4 +1,3 @@
-# Principia configuration files
 > [!NOTE]
 > Like all configuration files in KSP, the Principia configuration files must have the extension `.cfg` and be located somewhere in `GameData`.  Their name does not matter, although for sanity you might want to pick a name that reflects the contents of the file.
 
